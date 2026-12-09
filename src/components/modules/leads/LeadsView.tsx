@@ -185,7 +185,7 @@ function LeadHeatmap({ leads }: { leads: Lead[] }) {
 
       <div className="relative mb-3">
         <div className="flex items-center justify-center gap-2">
-          <span className="inline-flex items-center gap-1.5"><span className="text-sm font-semibold text-slate-100 uppercase tracking-wide">Actividad leads</span><InfoTip {...BINFO.actividad} /></span>
+          <InfoTip {...BINFO.actividad}><span className="text-sm font-semibold text-slate-100 uppercase tracking-wide">Actividad leads</span></InfoTip>
         </div>
       </div>
 
@@ -470,21 +470,19 @@ function RecentLeadsWidget({ leads }: { leads: Lead[] }) {
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/25 to-transparent pointer-events-none" />
       <div className="absolute -top-16 -right-16 w-40 h-40 rounded-full bg-violet-500/10 blur-3xl pointer-events-none" />
 
-      <div className="relative flex items-center justify-center mb-3">
-        <span className="text-sm font-semibold text-slate-100 uppercase tracking-wide">Últimas asignadas</span>
+      <div className="flex items-center justify-center mb-3">
+        <InfoTip {...BINFO.asignadas}><span className="text-sm font-semibold text-slate-100 uppercase tracking-wide">Últimas asignadas</span></InfoTip>
         {allRecent.length > 0 && (
           <button
             type="button"
             onClick={() => setExpanded(true)}
             title="Ver todas las asignadas"
-            className="absolute right-0 p-1 rounded-lg text-slate-500 hover:text-violet-400 hover:bg-white/[0.06] transition-colors"
+            className="absolute bottom-1.5 right-2 z-10 p-1 rounded-lg text-slate-500 hover:text-violet-400 hover:bg-white/[0.06] transition-colors"
           >
             <Maximize2 size={13} />
           </button>
         )}
       </div>
-      <InfoTip {...BINFO.asignadas} className="absolute bottom-1.5 right-2 z-10 text-slate-500 hover:text-slate-200" />
-
       {recent.length === 0 ? (
         <p className="text-xs text-slate-400 text-center py-4">Sin leads</p>
       ) : (
@@ -548,21 +546,19 @@ function RecentWonWidget({ leads }: { leads: Lead[] }) {
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/25 to-transparent pointer-events-none" />
       <div className="absolute -top-16 -right-16 w-40 h-40 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none" />
 
-      <div className="relative flex items-center justify-center mb-3">
-        <span className="text-sm font-semibold text-slate-100 uppercase tracking-wide whitespace-nowrap">Últimos ganados</span>
+      <div className="flex items-center justify-center mb-3">
+        <InfoTip {...BINFO.ganados}><span className="text-sm font-semibold text-slate-100 uppercase tracking-wide whitespace-nowrap">Últimos ganados</span></InfoTip>
         {allWon.length > 0 && (
           <button
             type="button"
             onClick={() => setExpanded(true)}
             title="Ver todos los ganados"
-            className="absolute right-0 p-1 rounded-lg text-slate-500 hover:text-emerald-400 hover:bg-white/[0.06] transition-colors"
+            className="absolute bottom-1.5 right-2 z-10 p-1 rounded-lg text-slate-500 hover:text-emerald-400 hover:bg-white/[0.06] transition-colors"
           >
             <Maximize2 size={13} />
           </button>
         )}
       </div>
-
-      <InfoTip {...BINFO.ganados} className="absolute bottom-1.5 right-2 z-10 text-slate-500 hover:text-slate-200" />
 
       {won.length === 0 ? (
         <p className="text-xs text-slate-400 text-center py-4">Sin leads ganados</p>
@@ -656,13 +652,13 @@ function ComercialRankingWidget({ leads }: { leads: Lead[] }) {
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/25 to-transparent pointer-events-none" />
       <div className="absolute -top-16 -right-16 w-40 h-40 rounded-full bg-blue-500/10 blur-3xl pointer-events-none" />
 
-      <div className="relative flex items-center justify-center mb-3">
-        <span className="inline-flex items-center gap-1.5"><span className="text-sm font-semibold text-slate-100 uppercase tracking-wide">Top comercial</span><InfoTip {...BINFO.top} /></span>
+      <div className="flex items-center justify-center mb-3">
+        <InfoTip {...BINFO.top}><span className="text-sm font-semibold text-slate-100 uppercase tracking-wide">Top comercial</span></InfoTip>
         <button
           type="button"
           onClick={() => setExpanded(true)}
           title="Ver ranking completo"
-          className="absolute right-0 p-1 rounded-lg text-slate-500 hover:text-blue-400 hover:bg-white/[0.06] transition-colors"
+          className="absolute bottom-1.5 right-2 z-10 p-1 rounded-lg text-slate-500 hover:text-blue-400 hover:bg-white/[0.06] transition-colors"
         >
           <Maximize2 size={13} />
         </button>
@@ -833,7 +829,7 @@ function TodayLeadsWidget({ leads }: { leads: Lead[] }) {
         <div className="absolute -top-16 -right-16 w-40 h-40 rounded-full bg-blue-500/10 blur-3xl pointer-events-none" />
 
         <div className="relative flex items-center justify-center mb-3">
-          <span className="inline-flex items-center gap-1.5"><span className="text-sm font-semibold text-slate-100 uppercase tracking-wide">Leads del día</span><InfoTip {...BINFO.dia} /></span>
+          <InfoTip {...BINFO.dia}><span className="text-sm font-semibold text-slate-100 uppercase tracking-wide">Leads del día</span></InfoTip>
         </div>
 
         <div className="relative flex items-center gap-1 mb-4">

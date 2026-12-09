@@ -16,8 +16,8 @@ export interface InfoContent {
 
 const WIDTH = 300;
 
-export default function InfoTip({ rule, fields, note, title = "Cómo se calcula", size = 13, className = "" }: InfoContent & { size?: number; className?: string }) {
-  const btn = useRef<HTMLButtonElement>(null);
+export default function InfoTip({ rule, fields, note, title = "Cómo se calcula", size = 13, className = "", children }: InfoContent & { size?: number; className?: string; children?: React.ReactNode }) {
+  const btn = useRef<HTMLElement>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [pos, setPos] = useState<{ top: number; left: number; above: boolean } | null>(null);
 
@@ -49,15 +49,27 @@ export default function InfoTip({ rule, fields, note, title = "Cómo se calcula"
 
   return (
     <>
-      <button
-        ref={btn} type="button" aria-label={title} aria-expanded={!!pos}
-        onMouseEnter={open} onMouseLeave={closeSoon} onFocus={open} onBlur={closeSoon}
-        onClick={(e) => { e.stopPropagation(); if (pos) close(); else open(); }}
-        onKeyDown={(e) => e.stopPropagation()}
-        className={`info-tip inline-flex items-center justify-center p-0.5 shrink-0 cursor-help ${className}`}
-      >
-        <Info size={size} aria-hidden />
-      </button>
+      {children ? (
+        // sin icono: el tooltip se abre al pasar el cursor (o enfocar) sobre el propio título
+        <span
+          ref={btn as React.RefObject<HTMLSpanElement>} tabIndex={0} aria-expanded={!!pos}
+          onMouseEnter={open} onMouseLeave={closeSoon} onFocus={open} onBlur={closeSoon}
+          onKeyDown={(e) => e.stopPropagation()}
+          className={`cursor-help ${className}`}
+        >
+          {children}
+        </span>
+      ) : (
+        <button
+          ref={btn as React.RefObject<HTMLButtonElement>} type="button" aria-label={title} aria-expanded={!!pos}
+          onMouseEnter={open} onMouseLeave={closeSoon} onFocus={open} onBlur={closeSoon}
+          onClick={(e) => { e.stopPropagation(); if (pos) close(); else open(); }}
+          onKeyDown={(e) => e.stopPropagation()}
+          className={`info-tip inline-flex items-center justify-center p-0.5 shrink-0 cursor-help ${className}`}
+        >
+          <Info size={size} aria-hidden />
+        </button>
+      )}
       {pos && createPortal(
         <div className="dashboard-shell">
           <div
