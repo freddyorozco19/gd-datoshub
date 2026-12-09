@@ -693,7 +693,7 @@ export default function PresalesView({
   };
 
   return (
-    <div className="flex-1 overflow-auto p-5 space-y-4 relative">
+    <div className="flex-1 overflow-auto px-5 pb-5 pt-2.5 space-y-4 relative">
       {/* filtros */}
       <FitRow
         left={<>
