@@ -34,27 +34,12 @@ function fileTypeIcon(mimetype: string): { icon: typeof File; colors: string } {
   return { icon: File, colors: "bg-white/[0.06] text-slate-500" };
 }
 
-const WON_STYLE: Record<string, string> = {
-  Ganado:     "bg-emerald-500/10 text-emerald-400",
-  Perdido:    "bg-rose-500/10 text-rose-400",
-  Pendiente:  "bg-blue-500/10 text-blue-400",
-};
-
 // Odoo entrega create_date en UTC sin sufijo de zona ("YYYY-MM-DD HH:MM:SS"); se interpreta como
 // UTC explícito y se muestra en hora local del navegador, igual que el resto de la app.
 const fmtStamp = (utc: string) => {
   const d = new Date(utc.replace(" ", "T") + "Z");
   const p = (n: number) => String(n).padStart(2, "0");
   return `${p(d.getDate())}/${p(d.getMonth() + 1)}/${d.getFullYear()} ${p(d.getHours())}:${p(d.getMinutes())}`;
-};
-
-const ETAPA_STYLE: Record<string, string> = {
-  "Nuevo":             "bg-white/[0.06] text-slate-400",
-  "En proceso":        "bg-sky-500/10 text-sky-400",
-  "Propuesta enviada": "bg-violet-500/10 text-violet-400",
-  "Negociación":       "bg-amber-500/10 text-amber-400",
-  "Ganado":            "bg-emerald-500/10 text-emerald-400",
-  "Perdido":           "bg-rose-500/10 text-rose-400",
 };
 
 // "estadoPreventa" (por defecto): x_studio_edopreventa, usado en Presales/Dashboard.
@@ -179,15 +164,7 @@ export default function LeadDetailModal({ lead, onClose, historyField = "estadoP
         <div className="app-bar modal-header flex items-start justify-between px-4 sm:px-6 py-5 border-b border-white/[0.07]">
           <div className="flex-1 min-w-0 pr-4">
             <h2 className="font-semibold text-slate-100 text-base leading-snug" title={lead.nombre}>{lead.nombre}</h2>
-            <div className="flex items-center gap-1.5 mt-2 flex-wrap">
-              <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-white/[0.1] text-slate-300 tracking-wide">ID {lead.id}</span>
-              {(lead.lineas?.length ? lead.lineas : lead.linea ? [lead.linea] : []).map((ln) => <span key={ln} className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-cyan-500/10 text-cyan-400">{ln}</span>)}
-              <span className={`text-[11px] font-semibold px-2 py-0.5 rounded-full ${WON_STYLE[lead.ganado] ?? "bg-white/[0.06] text-slate-400"}`}>{lead.ganado}</span>
-              {lead.etapa && <span className={`text-[11px] font-semibold px-2 py-0.5 rounded-full ${ETAPA_STYLE[lead.etapa] ?? "bg-white/[0.06] text-slate-400"}`}>{lead.etapa}</span>}
-              <span className={`text-[11px] font-semibold px-2 py-0.5 rounded-full ${lead.activo ? "bg-emerald-500/10 text-emerald-400" : "bg-white/[0.06] text-slate-500"}`}>
-                {lead.activo ? "Activo" : "Inactivo"}
-              </span>
-            </div>
+            <p className="mt-1 text-[11px] font-medium text-slate-400 tracking-wide">ID {lead.id}</p>
           </div>
           <div className="flex items-center gap-1 shrink-0">
             <a href={odooUrl} target="_blank" rel="noopener noreferrer" title="Ver en ODOO CRM"
@@ -283,6 +260,8 @@ export default function LeadDetailModal({ lead, onClose, historyField = "estadoP
           <section className="rounded-xl border border-white/[0.08] bg-white/[0.03] p-4">
             <h3 className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-3 pb-1.5 border-b border-white/[0.05]">Oportunidad</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3">
+              <Field label="Etapa actual"        value={lead.etapa} />
+              <Field label="Resultado"           value={`${lead.ganado}${lead.activo ? "" : " · Inactivo"}`} />
               <Field label="Tipo de Oportunidad" value={lead.tipoOportunidad} />
               <Field label={lead.lineas?.length > 1 ? "Líneas" : "Línea"} value={lineasTxt} />
               <Field label="Etapa Preventa"      value={estadosTxt} />
