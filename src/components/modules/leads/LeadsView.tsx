@@ -23,7 +23,7 @@ import PresalesView from "./PresalesView";
 import LeadDetailModal from "./LeadDetailModal";
 import { uniqueEtapaActual } from "./etapaOrder";
 import InfoTip, { type InfoContent } from "@/components/ui/InfoTip";
-import UpdatedAgo, { agoHoverProps } from "@/components/ui/UpdatedAgo";
+import { agoHoverProps } from "@/components/ui/UpdatedAgo";
 
 /* ── helpers ─────────────────────────────────────────────────────────── */
 
@@ -1279,7 +1279,6 @@ export default function LeadsView() {
                 </div>
 
                 {/* botones de acción — solo icono */}
-                <UpdatedAgo at={lastFetch} />
                 <button
                   onClick={loadLeads}
                   disabled={loading}

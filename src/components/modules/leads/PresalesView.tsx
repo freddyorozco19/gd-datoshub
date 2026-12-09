@@ -13,7 +13,7 @@ import { uniqueEtapaActual } from "./etapaOrder";
 import LeadDetailModal from "./LeadDetailModal";
 import PresalesOcupacionModal from "./PresalesOcupacionModal";
 import InfoTip, { type InfoContent } from "@/components/ui/InfoTip";
-import UpdatedAgo, { agoHoverProps } from "@/components/ui/UpdatedAgo";
+import { agoHoverProps } from "@/components/ui/UpdatedAgo";
 import PresalesKanbanBoard from "./PresalesKanbanBoard";
 import PresalesCycleCard from "./PresalesCycleCard";
 import FabricantesCard, { type FabMetric } from "./FabricantesCard";
@@ -723,7 +723,6 @@ export default function PresalesView({
             className="pill-option flex items-center justify-center p-2.5 rounded-lg border">
             <Settings size={14} />
           </button>
-          <UpdatedAgo at={updatedAt ?? null} />
           <button onClick={onReload} disabled={loading} aria-label="Actualizar" {...agoHoverProps(updatedAt)}
             className="pill-option flex items-center justify-center p-2.5 rounded-lg border disabled:opacity-60 disabled:cursor-default">
             <RefreshCw size={14} className={loading ? "animate-spin" : ""} />
