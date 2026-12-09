@@ -714,3 +714,11 @@ body {
   --color-slate-500: #8a9ab0;
   --color-slate-600: #75869d;
 }
+
+/* Paneles informativos de las fichas (popup del lead): realce suave al pasar el cursor.
+   Se usa background-image y box-shadow (no background-color/border-color) para no chocar con los remapeos del tema claro. */
+.info-panel { transition: background-image 0.15s, box-shadow 0.15s; }
+.info-panel:hover {
+  background-image: linear-gradient(var(--st-row-hover), var(--st-row-hover));
+  box-shadow: 0 0 0 1px var(--st-card-hover-border);
+}
