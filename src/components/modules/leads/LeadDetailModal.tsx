@@ -163,7 +163,7 @@ export default function LeadDetailModal({ lead, onClose, historyField = "estadoP
         {/* header */}
         <div className="app-bar modal-header flex items-center justify-between px-4 sm:px-6 py-2.5 border-b border-white/[0.07]">
           <div className="flex-1 min-w-0 pr-4">
-            <h2 className="font-semibold text-slate-100 text-base leading-snug" title={lead.nombre}>{lead.nombre}</h2>
+            <h2 className="font-semibold text-slate-100 text-base leading-snug truncate" title={lead.nombre}>{lead.nombre}</h2>
           </div>
           <div className="flex items-center gap-1 shrink-0">
             <a href={odooUrl} target="_blank" rel="noopener noreferrer" title="Ver en ODOO CRM"
