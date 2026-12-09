@@ -578,13 +578,13 @@ function RecentWonWidget({ leads }: { leads: Lead[] }) {
       <div className="absolute -top-16 -right-16 w-40 h-40 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none" />
 
       <div className="relative flex items-center justify-center mb-3">
-        <span className="inline-flex items-center gap-1.5"><span className="text-sm font-semibold text-slate-100 uppercase tracking-wide">Últimos ganados</span><InfoTip {...BINFO.ganados} /></span>
+        <span className="inline-flex items-center gap-1.5"><span className="text-sm font-semibold text-slate-100 uppercase tracking-wide whitespace-nowrap">Últimos ganados</span><InfoTip {...BINFO.ganados} /></span>
         {allWon.length > 0 && (
           <button
             type="button"
             onClick={() => setExpanded(true)}
             title="Ver todos los ganados"
-            className="absolute right-0 p-1 rounded-lg text-slate-500 hover:text-emerald-400 hover:bg-white/[0.06] transition-colors"
+            className="ml-1 shrink-0 p-1 rounded-lg text-slate-500 hover:text-emerald-400 hover:bg-white/[0.06] transition-colors"
           >
             <Maximize2 size={13} />
           </button>
