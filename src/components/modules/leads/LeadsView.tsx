@@ -1222,7 +1222,7 @@ export default function LeadsView() {
       {tab === "presales" && canViewPresales ? (
         <PresalesView leads={leads} loading={loading} error={error} onReload={loadLeads} updatedAt={lastFetch} LeadsListModal={DayLeadsModal} />
       ) : (
-      <div className="flex-1 overflow-auto p-5 space-y-4 relative">
+      <div className="flex-1 overflow-auto px-5 pb-5 pt-2.5 space-y-4 relative">
 
         {/* ── barra de filtros (sin panel envolvente) ── */}
         <div>
