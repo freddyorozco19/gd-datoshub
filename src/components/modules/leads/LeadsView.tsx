@@ -514,7 +514,6 @@ function RecentLeadsWidget({ leads }: { leads: Lead[] }) {
       ) : (
         <div className="relative divide-y divide-white/[0.05]">
           {recent.map((lead, i) => {
-            const palette = lineaColor[lead.linea] ?? LINE_PALETTE[0];
             const fecha = lead.fechaCreacion ? lead.fechaCreacion.substring(0, 10) : "";
             const hora  = lead.fechaCreacion && lead.fechaCreacion.length >= 16 ? lead.fechaCreacion.substring(11, 16) : "";
             return (
@@ -523,7 +522,7 @@ function RecentLeadsWidget({ leads }: { leads: Lead[] }) {
                 <span className="text-[11px] font-bold text-slate-500 mt-0.5 w-3.5 shrink-0 text-right group-hover:text-white transition-colors">{i + 1}</span>
                 <div className="flex-1 min-w-0">
                   <p className="text-xs font-semibold text-slate-100 truncate leading-snug group-hover:text-white transition-colors" title={lead.nombre}>{lead.nombre}</p>
-                  {lead.cliente && <p className={`text-[11px] truncate leading-tight mt-0.5 font-medium ${palette.text}`}>{lead.cliente}</p>}
+                  {lead.cliente && <p className="text-[11px] truncate leading-tight mt-0.5 font-medium text-slate-500">{lead.cliente}</p>}
                   {fecha && <p className="text-[11px] text-slate-500 leading-tight mt-1 whitespace-nowrap">{fecha}{hora && <> · {hora}</>}</p>}
                 </div>
               </button>
@@ -599,7 +598,7 @@ function RecentWonWidget({ leads }: { leads: Lead[] }) {
                 <span className="text-[11px] font-bold text-slate-500 mt-0.5 w-3.5 shrink-0 text-right group-hover:text-white transition-colors">{i + 1}</span>
                 <div className="flex-1 min-w-0">
                   <p className="text-xs font-semibold text-slate-100 truncate leading-snug group-hover:text-white transition-colors" title={lead.nombre}>{lead.nombre}</p>
-                  {lead.cliente && <p className="text-[11px] truncate leading-tight mt-0.5 font-medium text-emerald-400">{lead.cliente}</p>}
+                  {lead.cliente && <p className="text-[11px] truncate leading-tight mt-0.5 font-medium text-slate-500">{lead.cliente}</p>}
                   {(fecha || lead.ingresosEsperados > 0) && (
                     <p className="text-[11px] text-slate-500 leading-tight mt-1 flex flex-wrap gap-x-1.5">
                       {fecha && <span className="whitespace-nowrap">{fecha}</span>}
