@@ -456,6 +456,7 @@ export function DayLeadsModal({ leads, date, title, heading, suffix, showCloseDa
 function RecentLeadsWidget({ leads }: { leads: Lead[] }) {
   const [lineaFilter, setLineaFilter] = useState<string[]>([]);
   const [selectedLead, setSelectedLead] = useState<Lead | null>(null);
+  const [expanded, setExpanded] = useState(false);
 
   const availableLineas = useMemo(
     () => Array.from(new Set(leads.map((l) => l.linea).filter(Boolean))).sort(),
@@ -475,13 +476,13 @@ function RecentLeadsWidget({ leads }: { leads: Lead[] }) {
   }
 
   // sin líneas seleccionadas = todas
-  const recent = useMemo(() =>
+  const allRecent = useMemo(() =>
     [...leads]
       .sort((a, b) => b.fechaCreacion.localeCompare(a.fechaCreacion))
-      .filter((l) => lineaFilter.length === 0 || lineaFilter.includes(l.linea))
-      .slice(0, 3),
+      .filter((l) => lineaFilter.length === 0 || lineaFilter.includes(l.linea)),
     [leads, lineaFilter]
   );
+  const recent = useMemo(() => allRecent.slice(0, 3), [allRecent]);
 
   return (
     <div className="relative rounded-2xl border border-white/[0.08] bg-gradient-to-b from-white/[0.05] to-white/[0.015] backdrop-blur-xl p-4 shadow-[0_8px_30px_-4px_rgba(0,0,0,0.45)] overflow-hidden">
@@ -490,8 +491,19 @@ function RecentLeadsWidget({ leads }: { leads: Lead[] }) {
       <div className="absolute -top-16 -right-16 w-40 h-40 rounded-full bg-violet-500/10 blur-3xl pointer-events-none" />
 
       <div className="relative flex items-center justify-center mb-3">
-        <span className="inline-flex items-center gap-1.5"><span className="text-sm font-semibold text-slate-100 uppercase tracking-wide">Últimas asignadas</span><InfoTip {...BINFO.asignadas} /></span>
+        <span className="text-sm font-semibold text-slate-100 uppercase tracking-wide">Últimas asignadas</span>
+        {allRecent.length > 0 && (
+          <button
+            type="button"
+            onClick={() => setExpanded(true)}
+            title="Ver todas las asignadas"
+            className="absolute right-0 p-1 rounded-lg text-slate-500 hover:text-violet-400 hover:bg-white/[0.06] transition-colors"
+          >
+            <Maximize2 size={13} />
+          </button>
+        )}
       </div>
+      <InfoTip {...BINFO.asignadas} className="absolute bottom-1.5 right-2 z-10 text-slate-500 hover:text-slate-200" />
 
       {availableLineas.length > 0 && (
         <div className="flex gap-1 mb-3 overflow-x-auto pb-0.5">
@@ -540,6 +552,9 @@ function RecentLeadsWidget({ leads }: { leads: Lead[] }) {
       )}
 
       {selectedLead && <LeadDetailModal lead={selectedLead} onClose={() => setSelectedLead(null)} historyField="etapaActual" />}
+      {expanded && (
+        <DayLeadsModal leads={allRecent} title="Leads asignados" onClose={() => setExpanded(false)} />
+      )}
     </div>
   );
 }
@@ -578,18 +593,20 @@ function RecentWonWidget({ leads }: { leads: Lead[] }) {
       <div className="absolute -top-16 -right-16 w-40 h-40 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none" />
 
       <div className="relative flex items-center justify-center mb-3">
-        <span className="inline-flex items-center gap-1.5"><span className="text-sm font-semibold text-slate-100 uppercase tracking-wide whitespace-nowrap">Últimos ganados</span><InfoTip {...BINFO.ganados} /></span>
+        <span className="text-sm font-semibold text-slate-100 uppercase tracking-wide whitespace-nowrap">Últimos ganados</span>
         {allWon.length > 0 && (
           <button
             type="button"
             onClick={() => setExpanded(true)}
             title="Ver todos los ganados"
-            className="ml-1 shrink-0 p-1 rounded-lg text-slate-500 hover:text-emerald-400 hover:bg-white/[0.06] transition-colors"
+            className="absolute right-0 p-1 rounded-lg text-slate-500 hover:text-emerald-400 hover:bg-white/[0.06] transition-colors"
           >
             <Maximize2 size={13} />
           </button>
         )}
       </div>
+
+      <InfoTip {...BINFO.ganados} className="absolute bottom-1.5 right-2 z-10 text-slate-500 hover:text-slate-200" />
 
       {won.length === 0 ? (
         <p className="text-xs text-slate-400 text-center py-4">Sin leads ganados</p>
