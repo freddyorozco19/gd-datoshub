@@ -719,9 +719,9 @@ export default function PresalesView({
         />
         </>}
         right={<>
-          <button type="button" onClick={() => { setSettingsSection(undefined); setShowSettings(true); }}
-            className="pill-option flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-medium border">
-            <Settings size={13} /> Configuración
+          <button type="button" onClick={() => { setSettingsSection(undefined); setShowSettings(true); }} title="Configuración" aria-label="Configuración"
+            className="pill-option flex items-center justify-center p-2.5 rounded-lg border">
+            <Settings size={14} />
           </button>
           <UpdatedAgo at={updatedAt ?? null} />
           <button onClick={onReload} disabled={loading} title="Actualizar" aria-label="Actualizar"
