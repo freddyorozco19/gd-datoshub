@@ -14,6 +14,15 @@ export function agoText(at: Date, now: number): string {
   return `${d} d`;
 }
 
+/* Props para el botón de sincronizar: al pasar el cursor, el tooltip muestra el mismo texto que `UpdatedAgo` ("Now", "5 mins"...).
+   Se recalcula en cada hover para que no quede congelado con el valor del último render. */
+export function agoHoverProps(at: Date | null | undefined) {
+  return {
+    title: at ? agoText(at, Date.now()) : undefined,
+    onMouseEnter: (e: React.MouseEvent<HTMLElement>) => { if (at) e.currentTarget.title = agoText(at, Date.now()); },
+  };
+}
+
 export default function UpdatedAgo({ at, className = "" }: { at: Date | null; className?: string }) {
   const [now, setNow] = useState(() => Date.now());
   useEffect(() => {

@@ -23,7 +23,7 @@ import PresalesView from "./PresalesView";
 import LeadDetailModal from "./LeadDetailModal";
 import { uniqueEtapaActual } from "./etapaOrder";
 import InfoTip, { type InfoContent } from "@/components/ui/InfoTip";
-import UpdatedAgo from "@/components/ui/UpdatedAgo";
+import UpdatedAgo, { agoHoverProps } from "@/components/ui/UpdatedAgo";
 
 /* ── helpers ─────────────────────────────────────────────────────────── */
 
@@ -1283,7 +1283,7 @@ export default function LeadsView() {
                 <button
                   onClick={loadLeads}
                   disabled={loading}
-                  title="Sincronizar ODOO"
+                  aria-label="Sincronizar ODOO" {...agoHoverProps(lastFetch)}
                   className="flex items-center justify-center p-2 rounded-lg border border-white/[0.1] bg-white/[0.03] text-slate-300 hover:bg-white/[0.07] hover:border-white/[0.18] disabled:opacity-50 transition-colors shrink-0"
                 >
                   <RefreshCw size={14} className={loading ? "animate-spin" : ""} />
