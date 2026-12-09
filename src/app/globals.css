@@ -722,3 +722,14 @@ body {
   background-image: linear-gradient(var(--st-row-hover), var(--st-row-hover));
   box-shadow: 0 0 0 1px var(--st-card-hover-border);
 }
+
+/* Resplandores del fondo del portal (ver (portal)/layout.tsx). Colores por tema: en oscuro brillan sobre negro;
+   en claro se usan pasteles más saturados (cielo, lavanda, aqua) y se omite el gris, que sobre blanco se ve sucio. */
+.glow-1 { background-color: rgb(99 102 241 / 0.25); }   /* índigo */
+.glow-2 { background-color: rgb(14 165 233 / 0.20); }   /* celeste */
+.glow-3 { background-color: rgb(203 213 225 / 0.10); }  /* gris claro */
+.glow-4 { background-color: rgb(45 212 191 / 0.20); }   /* verde azulado */
+.light .glow-1 { background-color: rgb(196 181 253 / 0.38); }  /* lavanda */
+.light .glow-2 { background-color: rgb(147 197 253 / 0.42); }  /* azul cielo */
+.light .glow-3 { display: none; }
+.light .glow-4 { background-color: rgb(165 243 252 / 0.40); }  /* aqua */
