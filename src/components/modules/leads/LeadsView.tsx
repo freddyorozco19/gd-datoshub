@@ -242,9 +242,9 @@ function LeadHeatmap({ leads }: { leads: Lead[] }) {
 }
 
 /* ── modal: tabla de leads del día ──────────────────────────────────── */
-interface DayLeadsModalProps { leads: Lead[]; date?: string; title?: string; heading?: string; suffix?: string; showCloseDate?: boolean; showEstadoPreventaChips?: boolean; onClose: () => void; }
+interface DayLeadsModalProps { leads: Lead[]; date?: string; title?: string; heading?: string; suffix?: string; showCloseDate?: boolean; showEstadoPreventaChips?: boolean; hideLinea?: boolean; onClose: () => void; }
 
-export function DayLeadsModal({ leads, date, title, heading, suffix, showCloseDate, showEstadoPreventaChips, onClose }: DayLeadsModalProps) {
+export function DayLeadsModal({ leads, date, title, heading, suffix, showCloseDate, showEstadoPreventaChips, hideLinea, onClose }: DayLeadsModalProps) {
   const dateLabel = date
     ? new Date(date + "T12:00:00").toLocaleDateString("es-CO", {
         weekday: "long", day: "numeric", month: "long", year: "numeric",
@@ -339,7 +339,7 @@ export function DayLeadsModal({ leads, date, title, heading, suffix, showCloseDa
 
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2 px-4 sm:px-6 py-3 border-b border-white/[0.05] bg-black/20 backdrop-blur-md">
           {([
-            { label: "Línea",     val: mLinea,     set: setMLinea,     opts: mOpts.linea },
+            ...(hideLinea ? [] : [{ label: "Línea",     val: mLinea,     set: setMLinea,     opts: mOpts.linea }]),
             { label: "Comercial", val: mComercial, set: setMComercial, opts: mOpts.comercial },
             { label: "Estado",    val: mEstado,    set: setMEstado,    opts: mOpts.estado },
           ] as { label: string; val: string; set: (v: string) => void; opts: string[] }[]).map(({ label, val, set, opts }) => (
@@ -553,7 +553,7 @@ function RecentLeadsWidget({ leads }: { leads: Lead[] }) {
 
       {selectedLead && <LeadDetailModal lead={selectedLead} onClose={() => setSelectedLead(null)} historyField="etapaActual" />}
       {expanded && (
-        <DayLeadsModal leads={allRecent} title="Leads asignados" onClose={() => setExpanded(false)} />
+        <DayLeadsModal leads={allRecent} title="Leads asignados" hideLinea onClose={() => setExpanded(false)} />
       )}
     </div>
   );
