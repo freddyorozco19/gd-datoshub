@@ -161,10 +161,9 @@ export default function LeadDetailModal({ lead, onClose, historyField = "estadoP
     <Modal onClose={onClose} label={`Lead ${lead.id}: ${lead.nombre}`} maxWidth="max-w-2xl">
 
         {/* header */}
-        <div className="app-bar modal-header flex items-start justify-between px-4 sm:px-6 py-5 border-b border-white/[0.07]">
+        <div className="app-bar modal-header flex items-center justify-between px-4 sm:px-6 py-2.5 border-b border-white/[0.07]">
           <div className="flex-1 min-w-0 pr-4">
             <h2 className="font-semibold text-slate-100 text-base leading-snug" title={lead.nombre}>{lead.nombre}</h2>
-            <p className="mt-1 text-[11px] font-medium text-slate-400 tracking-wide">ID {lead.id}</p>
           </div>
           <div className="flex items-center gap-1 shrink-0">
             <a href={odooUrl} target="_blank" rel="noopener noreferrer" title="Ver en ODOO CRM"
@@ -260,6 +259,7 @@ export default function LeadDetailModal({ lead, onClose, historyField = "estadoP
           <section className="rounded-xl border border-white/[0.08] bg-white/[0.03] p-4">
             <h3 className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-3 pb-1.5 border-b border-white/[0.05]">Oportunidad</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3">
+              <Field label="ID Odoo"             value={lead.id} />
               <Field label="Etapa actual"        value={lead.etapa} />
               <Field label="Resultado"           value={`${lead.ganado}${lead.activo ? "" : " · Inactivo"}`} />
               <Field label="Tipo de Oportunidad" value={lead.tipoOportunidad} />
