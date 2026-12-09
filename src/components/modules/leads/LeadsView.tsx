@@ -43,6 +43,14 @@ const fmtStamp = (utc: string) => {
   return `${p(d.getDate())}/${p(d.getMonth() + 1)}/${d.getFullYear()} ${p(d.getHours())}:${p(d.getMinutes())}`;
 };
 
+// versión corta para listas estrechas: "04/12/26 08:32" y "$ 1.800 M" (el monto exacto va en el tooltip)
+const fmtStampShort = (utc: string) => {
+  const d = new Date(utc.replace(" ", "T") + "Z");
+  const p = (n: number) => String(n).padStart(2, "0");
+  return `${p(d.getDate())}/${p(d.getMonth() + 1)}/${String(d.getFullYear()).slice(2)} ${p(d.getHours())}:${p(d.getMinutes())}`;
+};
+const COPShort = (v: number) => (v >= 1e6 ? `$ ${Math.round(v / 1e6).toLocaleString("es-CO")} M` : COP(v));
+
 const WON_STYLE: Record<string, string> = {
   Ganado:     "bg-emerald-500/10 text-emerald-400",
   Perdido:    "bg-rose-500/10 text-rose-400",
@@ -591,19 +599,19 @@ function RecentWonWidget({ leads }: { leads: Lead[] }) {
             // fecha exacta del cambio a la etapa ganadora si ya llegó; mientras carga o si no hay
             // historial, se cae a la fecha de cierre de Odoo (sin hora) como aproximación
             const wonDate = wonDates[lead.id];
-            const fecha = wonDate ? fmtStamp(wonDate) : lead.id in wonDates && lead.fechaCierre ? lead.fechaCierre.substring(0, 10) : "";
+            const fecha = wonDate ? fmtStampShort(wonDate) : lead.id in wonDates && lead.fechaCierre ? lead.fechaCierre.substring(0, 10) : "";
             return (
               <button key={lead.id} type="button" onClick={() => setSelectedLead(lead)}
-                className="w-full flex gap-2.5 items-start text-left px-1.5 py-2.5 hover:bg-white/[0.05] rounded-lg transition-colors group">
+                className="row-hover w-full flex gap-2.5 items-start text-left px-2 py-2.5 rounded-lg transition-colors group cursor-pointer">
                 <span className="text-[11px] font-bold text-slate-500 mt-0.5 w-3.5 shrink-0 text-right group-hover:text-white transition-colors">{i + 1}</span>
                 <div className="flex-1 min-w-0">
                   <p className="text-xs font-semibold text-slate-100 truncate leading-snug group-hover:text-white transition-colors" title={lead.nombre}>{lead.nombre}</p>
                   {lead.cliente && <p className="text-[11px] truncate leading-tight mt-0.5 font-medium text-slate-500">{lead.cliente}</p>}
                   {(fecha || lead.ingresosEsperados > 0) && (
-                    <p className="text-[11px] text-slate-500 leading-tight mt-1 flex flex-wrap gap-x-1.5">
-                      {fecha && <span className="whitespace-nowrap">{fecha}</span>}
-                      {fecha && lead.ingresosEsperados > 0 && <span aria-hidden>·</span>}
-                      {lead.ingresosEsperados > 0 && <span className="whitespace-nowrap tabular-nums">{COP(lead.ingresosEsperados)}</span>}
+                    <p className="text-[11px] text-slate-500 leading-tight mt-1 whitespace-nowrap truncate tabular-nums" title={lead.ingresosEsperados > 0 ? COP(lead.ingresosEsperados) : undefined}>
+                      {fecha}
+                      {fecha && lead.ingresosEsperados > 0 && " · "}
+                      {lead.ingresosEsperados > 0 && COPShort(lead.ingresosEsperados)}
                     </p>
                   )}
                 </div>
