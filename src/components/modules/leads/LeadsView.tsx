@@ -454,33 +454,13 @@ export function DayLeadsModal({ leads, date, title, heading, suffix, showCloseDa
 
 /* ── widget: últimas 5 leads asignadas ──────────────────────────────── */
 function RecentLeadsWidget({ leads }: { leads: Lead[] }) {
-  const [lineaFilter, setLineaFilter] = useState<string[]>([]);
   const [selectedLead, setSelectedLead] = useState<Lead | null>(null);
   const [expanded, setExpanded] = useState(false);
 
-  const availableLineas = useMemo(
-    () => Array.from(new Set(leads.map((l) => l.linea).filter(Boolean))).sort(),
-    [leads]
-  );
-
-  const lineaColor = useMemo(() => {
-    const map: Record<string, typeof LINE_PALETTE[0]> = {};
-    availableLineas.forEach((l, i) => { map[l] = LINE_PALETTE[i % LINE_PALETTE.length]; });
-    return map;
-  }, [availableLineas]);
-
-  function toggleLinea(linea: string) {
-    setLineaFilter((prev) =>
-      prev.includes(linea) ? prev.filter((l) => l !== linea) : [...prev, linea]
-    );
-  }
-
-  // sin líneas seleccionadas = todas
   const allRecent = useMemo(() =>
     [...leads]
-      .sort((a, b) => b.fechaCreacion.localeCompare(a.fechaCreacion))
-      .filter((l) => lineaFilter.length === 0 || lineaFilter.includes(l.linea)),
-    [leads, lineaFilter]
+      .sort((a, b) => b.fechaCreacion.localeCompare(a.fechaCreacion)),
+    [leads]
   );
   const recent = useMemo(() => allRecent.slice(0, 3), [allRecent]);
 
@@ -504,30 +484,6 @@ function RecentLeadsWidget({ leads }: { leads: Lead[] }) {
         )}
       </div>
       <InfoTip {...BINFO.asignadas} className="absolute bottom-1.5 right-2 z-10 text-slate-500 hover:text-slate-200" />
-
-      {availableLineas.length > 0 && (
-        <div className="flex gap-1 mb-3 overflow-x-auto pb-0.5">
-          {availableLineas.map((linea) => {
-            const palette = lineaColor[linea] ?? LINE_PALETTE[0];
-            const active = lineaFilter.includes(linea);
-            return (
-              <button
-                key={linea}
-                type="button"
-                title={linea}
-                onClick={() => toggleLinea(linea)}
-                className={`shrink-0 text-[11px] font-semibold px-2.5 py-1 rounded-lg border transition-all duration-150 whitespace-nowrap ${
-                  active
-                    ? `${palette.badge} border-current/[0.15]`
-                    : "text-slate-500 bg-white/[0.03] border-white/[0.06] hover:text-slate-300 hover:bg-white/[0.05] hover:border-white/[0.12]"
-                }`}
-              >
-                {lineaLabel(linea)}
-              </button>
-            );
-          })}
-        </div>
-      )}
 
       {recent.length === 0 ? (
         <p className="text-xs text-slate-400 text-center py-4">Sin leads</p>
