@@ -8,7 +8,7 @@
       "questionText": "Puede utilizar [___] para revisar indicadores de amenazas correlacionados entre incidentes de correo electrónico, identidad y dispositivo en una sola vista.",
       "translation": "",
       "options": [
-        "A. Microsoft Defender XDR in the Microsoft Defender portal",
+        "A. Microsoft Defender XDR en el portal de Microsoft Defender",
         "B. Microsoft Defender for Office 365",
         "C. Microsoft Defender XDR",
         "D. Microsoft Purview Compliance Manager",
@@ -30,7 +30,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365.",
       "translation": "",
       "options": [
-        "A. Add User1 to Group1.",
+        "A. Agregue Usuario1 al Grupo1.",
         "B. Assign a Conditional Access policy to Group1.",
         "C. Assign a Conditional Access policy to User1.",
         "D. Assign a license to User1."
@@ -55,7 +55,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365 que incluye un usuario denominado Usuario1.",
       "translation": "",
       "options": [
-        "A. Communication Compliance",
+        "A. Cumplimiento de las comunicaciones",
         "B. Data Security Posture Management",
         "C. Insider Risk Management",
         "D. Data Lifecycle Management"
@@ -76,7 +76,7 @@
       "questionText": "Políticas de acceso condicional [___]",
       "translation": "",
       "options": [
-        "A. Microsoft Entra Conditional Access overview",
+        "A. Descripción general del acceso condicional de Microsoft Entra",
         "B. are configured by using the Microsoft Defender portal.",
         "C. are applied only to on-premises resources.",
         "D. provide control over how users can access cloud apps.",
@@ -133,7 +133,7 @@
       "questionText": "Debe crear un agente Copilot de Microsoft 365 que pueda generar gráficos y visualizaciones a partir de un libro de Microsoft Excel.",
       "translation": "",
       "options": [
-        "A. the image generator capability",
+        "A. la capacidad del generador de imágenes",
         "B. the Scrum Assistant template",
         "C. the Customer Insights Assistant template",
         "D. the code interpreter capability"
@@ -189,7 +189,7 @@
       "questionText": "Su empresa utiliza políticas de prevención de pérdida de datos (DLP) de Microsoft Purview.",
       "translation": "",
       "options": [
-        "A. Diagnostics",
+        "A. Diagnóstico",
         "B. Data explorer",
         "C. Content explorer",
         "D. Activity explorer"
@@ -240,7 +240,7 @@
       "questionText": "Usuario1 es [___] Sitio1.",
       "translation": "",
       "options": [
-        "A. a site visitor of",
+        "A. un visitante del sitio de",
         "B. a site owner of",
         "C. a site member of",
         "D. prevented from accessing"
@@ -268,7 +268,7 @@
       "questionText": "Resolver la recomendación [___] mejorará al máximo la puntuación de seguridad de identidad.",
       "translation": "",
       "options": [
-        "A. Do not expire passwords",
+        "A. No caducar las contraseñas",
         "B. Use least privileged administrative roles",
         "C. Enable policy to block legacy authentication",
         "D. Require multifactor authentication for administrative roles"
@@ -290,7 +290,7 @@
       "questionText": "Estás revisando las políticas de seguridad de tu empresa como parte de una estrategia de Confianza Cero.",
       "translation": "",
       "options": [
-        "A. Zero Trust enhances the user experience by minimizing authentication prompts.",
+        "R. Zero Trust mejora la experiencia del usuario al minimizar las solicitudes de autenticación.",
         "B. Zero Trust assumes breach and verifies each request.",
         "C. Zero Trust treats all requests from your corporate network as trustworthy.",
         "D. Zero Trust removes the need to regularly review and adjust access permissions."
@@ -344,7 +344,7 @@
       "questionText": "Tiene un sitio de Microsoft SharePoint, como se muestra en la siguiente exposición.",
       "translation": "",
       "options": [
-        "A. the Microsoft Defender portal",
+        "A. el portal de Microsoft Defender",
         "B. the SharePoint admin center",
         "C. the Microsoft 365 admin center",
         "D. the Microsoft Purview portal"
@@ -376,7 +376,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365.",
       "translation": "",
       "options": [
-        "A. the Microsoft Purview portal",
+        "A. el portal Microsoft Purview",
         "B. the Microsoft 365 admin center",
         "C. the Microsoft Teams admin center"
       ],
@@ -466,7 +466,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365.",
       "translation": "",
       "options": [
-        "A. the Microsoft Defender portal",
+        "A. el portal de Microsoft Defender",
         "B. the Microsoft Entra admin center",
         "C. the Microsoft Purview portal",
         "D. the Microsoft 365 admin center"
@@ -482,7 +482,7 @@
       "questionText": "Un usuario llamado Usuario1 es responsable de los informes de ventas trimestrales.",
       "translation": "",
       "options": [
-        "A. the Analyst agent in Microsoft 365 Copilot",
+        "A. el agente analista en Microsoft 365 Copilot",
         "B. the Researcher agent in Microsoft 365 Copilot",
         "C. Microsoft 365 Copilot Search",
         "D. Copilot in Excel"
@@ -498,7 +498,7 @@
       "questionText": "Las etiquetas de confidencialidad de Microsoft Purview se pueden aplicar a [___]",
       "translation": "",
       "options": [
-        "A. Use sensitivity labels to protect collaborative workspaces (groups and sites)",
+        "A. Utilice etiquetas de confidencialidad para proteger espacios de trabajo colaborativos (grupos y sitios)",
         "B. Azure Blob Storage.",
         "C. Microsoft 365 Copilot conversations.",
         "D. Microsoft SharePoint sites."
@@ -554,7 +554,7 @@
       "questionText": "Utiliza el copiloto de Microsoft 365.",
       "translation": "",
       "options": [
-        "A. Create an agent.",
+        "A. Crear un agente.",
         "B. Create a notebook.",
         "C. Run the prompt.",
         "D. Save the prompt."
@@ -646,7 +646,7 @@
       "questionText": "El usuario5 está utilizando [___] para la autenticación multifactor (MFA).",
       "translation": "",
       "options": [
-        "A. email OTP",
+        "A. OTP de correo electrónico",
         "B. the Microsoft Authenticator app",
         "C. SMS",
         "D. a Temporary Access Pass"
@@ -708,7 +708,7 @@
       "questionText": "En Microsoft 365 Copilot, debe usar [___] para realizar un razonamiento de varios pasos sobre datos no estructurados.",
       "translation": "",
       "options": [
-        "A. Get started with Researcher in Microsoft 365 Copilot",
+        "A. Comenzar con Researcher en Microsoft 365 Copilot",
         "B. Get started with Analyst in Microsoft 365 Copilot",
         "C. a notebook",
         "D. the Analyst agent",
@@ -734,7 +734,7 @@
       "questionText": "Puede utilizar la solución [___] Microsoft Purview para encontrar todo el contenido relacionado con el término \"Proyecto Falcon\" en los correos electrónicos intercambiados por dos usuarios.",
       "translation": "",
       "options": [
-        "A. Microsoft Purview eDiscovery search",
+        "A. Búsqueda de eDiscovery de Microsoft Purview",
         "B. Data Catalog",
         "C. eDiscovery",
         "D. Insider Risk Management"
@@ -755,7 +755,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365.",
       "translation": "",
       "options": [
-        "A. Audit in the Microsoft Defender portal",
+        "A. Auditoría en el portal de Microsoft Defender",
         "B. Reports in the Microsoft 365 admin center",
         "C. Data access governance in the SharePoint admin center",
         "D. eDiscovery in the Microsoft Purview portal"
@@ -771,7 +771,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365 E5.",
       "translation": "",
       "options": [
-        "A. a Microsoft 365 Copilot connector",
+        "A. un conector de Microsoft 365 Copilot",
         "B. multifactor authentication (MFA)",
         "C. a Conditional Access policy",
         "D. an app registration"
@@ -796,7 +796,7 @@
       "questionText": "Su empresa tiene una política de cumplimiento escrita que exige que todos los correos electrónicos se conserven durante siete años y luego se eliminen permanentemente.",
       "translation": "",
       "options": [
-        "A. Information Protection",
+        "A. Protección de la información",
         "B. Data Lifecycle Management",
         "C. Data Loss Prevention",
         "D. Insider Risk Management"
@@ -812,7 +812,7 @@
       "questionText": "Su empresa planea usar Microsoft 365 Copilot.",
       "translation": "",
       "options": [
-        "A. the Microsoft 365 admin center",
+        "A. el centro de administración de Microsoft 365",
         "B. the Microsoft Purview portal",
         "C. the Microsoft Entra admin center",
         "D. the Microsoft Defender portal"
@@ -828,7 +828,7 @@
       "questionText": "Desde el centro de administración de Microsoft Teams, puede [___]",
       "translation": "",
       "options": [
-        "A. Manage devices in Microsoft Teams",
+        "A. Administrar dispositivos en Microsoft Teams",
         "B. Managing Microsoft Teams Rooms",
         "C. assign a Teams license to a user.",
         "D. deploy the Teams client.",
@@ -889,7 +889,7 @@
       "questionText": "Su empresa está evaluando la concesión de licencias de Microsoft 365 Copilot.",
       "translation": "",
       "options": [
-        "A. to provide users with access to the AI assistant in Copilot in Word",
+        "A. para proporcionar a los usuarios acceso al asistente de IA en Copilot en Word",
         "B. to summarize the actions in Microsoft Teams meetings",
         "C. to generate images in premium chats",
         "D. to make a custom agent available to unlicensed users"
@@ -965,7 +965,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365 que contiene un sitio de Microsoft SharePoint denominado Sitio1.",
       "translation": "",
       "options": [
-        "A. the Site1 content",
+        "A. el contenido del Sitio1",
         "B. the SharePoint admin center",
         "C. the Microsoft 365 admin center",
         "D. the Microsoft Entra admin center"
@@ -985,7 +985,7 @@
       "questionText": "¿Qué afirmación describe con precisión la autorización en Microsoft 365?",
       "translation": "",
       "options": [
-        "A. a process to verify whether an identity is who or what they claim to be",
+        "A. un proceso para verificar si una identidad es quién o qué dice ser",
         "B. a process to require additional authentication methods before an identity can access resources",
         "C. a process to verify whether an identity is allowed to access a resource",
         "D. a process to validate an identity from an external system"
@@ -1001,7 +1001,7 @@
       "questionText": "Cuando necesite agregar un dominio a una suscripción de Microsoft 365, debe verificar el dominio antes del [___]",
       "translation": "",
       "options": [
-        "A. Gather the information you need to create DNS records - Microsoft 365 admin",
+        "A. Recopile la información que necesita para crear registros DNS: administrador de Microsoft 365",
         "B. adding a public DNS record.",
         "C. confirming your business address.",
         "D. uploading a certificate.",
@@ -1023,7 +1023,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365.",
       "translation": "",
       "options": [
-        "A. the Microsoft Defender portal",
+        "A. el portal de Microsoft Defender",
         "B. the Microsoft Entra admin center",
         "C. the Microsoft Purview portal",
         "D. the Microsoft 365 admin center"
@@ -1039,7 +1039,7 @@
       "questionText": "Tiene la intención de crear un agente en la aplicación Microsoft 365 Copilot para abordar un problema empresarial.",
       "translation": "",
       "options": [
-        "A. You need to use a custom AI model.",
+        "R. Debe utilizar un modelo de IA personalizado.",
         "B. You need to use a custom set of instructions that differ from those of the chat experience.",
         "C. You need to reason over a specific website.",
         "D. You need to group related chats into a Copilot notebook."
@@ -1099,7 +1099,7 @@
       "questionText": "Desde el portal de Microsoft Purview, puede utilizar el Explorador de datos para [___]",
       "translation": "",
       "options": [
-        "A. Get started with data explorer",
+        "A. Comience con el explorador de datos",
         "B. create and manage privacy policies.",
         "C. perform searches for content in mailboxes and sites.",
         "D. identify sensitive information and where it is located.",
@@ -1156,7 +1156,7 @@
       "questionText": "[___] es una suite empresarial unificada que coordina la detección, prevención, investigación y respuesta entre puntos finales, identidades, correo electrónico y aplicaciones para brindar protección integrada contra ataques sofisticados.",
       "translation": "",
       "options": [
-        "A. What is Microsoft Defender XDR?",
+        "R. ¿Qué es Microsoft Defender XDR?",
         "B. Microsoft Defender XDR",
         "C. Microsoft Entra Conditional Access",
         "D. Microsoft Entra ID Protection",
@@ -1178,7 +1178,7 @@
       "questionText": "Su empresa requiere que cada sitio de Microsoft SharePoint tenga al menos dos propietarios.",
       "translation": "",
       "options": [
-        "A. Site-level access restriction",
+        "A. Restricción de acceso a nivel de sitio",
         "B. Data access governance reports",
         "C. Site lifecycle management",
         "D. Block download policy for SharePoint and OneDrive"
@@ -1199,7 +1199,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365.",
       "translation": "",
       "options": [
-        "A. Assign a Microsoft Exchange license.",
+        "A. Asigne una licencia de Microsoft Exchange.",
         "B. Create a mail flow rule.",
         "C. Create a shared mailbox.",
         "D. Add a custom domain."
@@ -1285,7 +1285,7 @@
       "questionText": "En el Centro de administración de Microsoft 365, la métrica Créditos utilizados en el informe de créditos de Copilot muestra el total de créditos utilizados por los usuarios de su organización que [___] y están interactuando con agentes de trabajo en Microsoft 365 Copilot Chat.",
       "translation": "",
       "options": [
-        "A. Microsoft 365 Copilot credits report",
+        "A. Informe de créditos de Microsoft 365 Copilot",
         "B. use Microsoft Teams",
         "C. are external to your organization",
         "D. are assigned a Microsoft 365 Copilot license",
@@ -1408,7 +1408,7 @@
       "questionText": "Utiliza el copiloto de Microsoft 365.",
       "translation": "",
       "options": [
-        "A. Microsoft Intune",
+        "R. Microsoft Intune",
         "B. Microsoft Defender",
         "C. Microsoft Graph",
         "D. Microsoft Purview"
@@ -1464,7 +1464,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365.",
       "translation": "",
       "options": [
-        "A. From Microsoft Purview, create an Information Barrier (IB) policy.",
+        "A. Desde Microsoft Purview, cree una política de barrera de información (IB).",
         "B. From Microsoft Defender, create a data connector.",
         "C. From Microsoft Entra, create a Conditional Access policy.",
         "D. From the Finance site, configure permissions."
@@ -1590,7 +1590,7 @@
       "questionText": "El principio de IA responsable de Microsoft de [___] requiere la supervisión de los sistemas de IA para garantizar que los humanos mantengan el control.",
       "translation": "",
       "options": [
-        "A. accountability",
+        "A. responsabilidad",
         "B. inclusiveness",
         "C. privacy and security",
         "D. reliability and safety",
@@ -1607,7 +1607,7 @@
       "questionText": "Microsoft 365 Copilot recupera datos de [___] mediante Microsoft Graph.",
       "translation": "",
       "options": [
-        "A. Microsoft 365 Copilot overview",
+        "A. Descripción general del copiloto de Microsoft 365",
         "B. Azure OpenAI",
         "C. external users",
         "D. Microsoft SharePoint files",
@@ -1629,7 +1629,7 @@
       "questionText": "La búsqueda restringida de SharePoint le permite restringir el acceso de [___] a los sitios de Microsoft SharePoint sin impedir que los usuarios accedan a los archivos y contenidos para los que tienen permiso.",
       "translation": "",
       "options": [
-        "A. Restricted SharePoint Search - SharePoint in Microsoft 365",
+        "A. Búsqueda restringida de SharePoint: SharePoint en Microsoft 365",
         "B. administrator",
         "C. guest user",
         "D. Microsoft 365 Copilot",
@@ -1651,7 +1651,7 @@
       "questionText": "Microsoft Entra Privileged Identity Management (PIM) proporciona [___]",
       "translation": "",
       "options": [
-        "A. restricted access to Microsoft 365 services.",
+        "A. acceso restringido a los servicios de Microsoft 365.",
         "B. the lifecycle management of users.",
         "C. the management of enterprise applications.",
         "D. time-bound role activation."
@@ -1691,7 +1691,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365.",
       "translation": "",
       "options": [
-        "A. Microsoft 365 Copilot Chat",
+        "A. Chat de copiloto de Microsoft 365",
         "B. Microsoft 365 Copilot Search",
         "C. Microsoft 365 Apps",
         "D. Microsoft 365 Copilot"
@@ -1712,7 +1712,7 @@
       "questionText": "¿Qué se puede utilizar para bloquear una cuenta de usuario automáticamente cuando se detecta un suspiro riesgoso?",
       "translation": "",
       "options": [
-        "A. Microsoft Defender for Identity",
+        "A. Microsoft Defender para la identidad",
         "B. Microsoft Entra ID Protection",
         "C. Microsoft Defender for Office 365",
         "D. Microsoft Entra Privileged Identity Management (PIM)"
@@ -1728,7 +1728,7 @@
       "questionText": "En Microsoft Entra Privileged Identity Management (PIM), un administrador lo ha hecho elegible para la función de administrador de usuarios.",
       "translation": "",
       "options": [
-        "A. Activate Microsoft Entra roles in PIM",
+        "A. Activar roles de Microsoft Entra en PIM",
         "B. activate the role.",
         "C. install the Microsoft Authenticator app.",
         "D. request a license.",
@@ -1750,7 +1750,7 @@
       "questionText": "Su empresa está evaluando la facturación de pago por uso de Microsoft 365 Copilot en lugar de comprar una licencia de Microsoft 365 Copilot.",
       "translation": "",
       "options": [
-        "A. performing multi-step reasoning by using the Researcher agent",
+        "A. realizar un razonamiento de varios pasos utilizando el agente investigador",
         "B. generating a recap of a Microsoft Teams meeting",
         "C. using a custom agent that is grounded in work data",
         "D. using the AI assistant to edit a document in Copilot in Word"
@@ -1801,7 +1801,7 @@
       "questionText": "[___] incluye señales, como el historial de colaboración, la relevancia del documento y la frecuencia de la comunicación, que influyen en las respuestas de Microsoft 365 Copilot.",
       "translation": "",
       "options": [
-        "A. Microsoft 365 Copilot overview",
+        "A. Descripción general del copiloto de Microsoft 365",
         "B. Microsoft Copilot Studio",
         "C. Microsoft Graph",
         "D. Microsoft Purview",
@@ -1883,7 +1883,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365.",
       "translation": "",
       "options": [
-        "A. Microsoft Entra ID Protection",
+        "A. Protección de identificación de Microsoft Entra",
         "B. Microsoft Defender for Identity",
         "C. Microsoft Purview Insider Risk Management",
         "D. Microsoft Defender for Endpoint"
@@ -1908,7 +1908,7 @@
       "questionText": "Su empresa está realizando una prueba piloto de Microsoft 365 Copilot y ha adquirido 100 licencias de Microsoft 365 Copilot.",
       "translation": "",
       "options": [
-        "A. the Microsoft 365 Copilot readiness report in the Microsoft 365 admin center",
+        "A. el informe de preparación de Microsoft 365 Copilot en el centro de administración de Microsoft 365",
         "B. the Microsoft 365 Copilot usage report in the Microsoft 365 admin center",
         "C. the Microsoft 365 Copilot dashboard in Microsoft Viva Insights",
         "D. the Microsoft 365 Apps usage report in the Microsoft 365 admin center"
@@ -1929,7 +1929,7 @@
       "questionText": "El Usuario1 crea un agente Copilot de Microsoft 365 llamado Agente1 y lo comparte con el Usuario2.",
       "translation": "",
       "options": [
-        "A. Agent1 is accessible to User1 and User2 until the users manually uninstall Agent. No other users can install Agent1.",
+        "R. El Usuario1 y el Usuario2 pueden acceder al Agente1 hasta que los usuarios desinstalen manualmente el Agente.",
         "B. Agent1 is accessible to User1 and User2, and no other users can install Agent1.",
         "C. Agent1 is removed from User2, and User1 can continue to use Agent1.",
         "D. Agent1is removed from User1 and User2, and no users can install Agent1."
@@ -1954,7 +1954,7 @@
       "questionText": "Su empresa tiene un sitio de Microsoft SharePoint denominado Sitio1.",
       "translation": "",
       "options": [
-        "A. the personal assistant in Copilot in Word",
+        "A. el asistente personal en Copilot en Word",
         "B. a custom Microsoft 365 Copilot agent",
         "C. the Researcher agent in Microsoft 365 Copilot",
         "D. a Microsoft 365 Copilot notebook"
@@ -2005,7 +2005,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365.",
       "translation": "",
       "options": [
-        "A. the SharePoint site permissions",
+        "A. los permisos del sitio de SharePoint",
         "B. the number of global administrators",
         "C. passwords that are never expired",
         "D. the location of the users"
@@ -2026,7 +2026,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365 E5.",
       "translation": "",
       "options": [
-        "A. role groups",
+        "A. grupos de roles",
         "B. data loss prevention (DLP) policies",
         "C. insider risk management policies",
         "D. retention labels"
@@ -2046,7 +2046,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365.",
       "translation": "",
       "options": [
-        "A. the Microsoft Defender portal",
+        "A. el portal de Microsoft Defender",
         "B. the Microsoft 365 admin center",
         "C. the Microsoft Entra admin center",
         "D. the Microsoft Exchange admin center"
@@ -2072,7 +2072,7 @@
       "questionText": "Juan puede [___] .",
       "translation": "",
       "options": [
-        "A. view all the users in the Microsoft Entra tenant",
+        "A. ver todos los usuarios en el inquilino de Microsoft Entra",
         "B. view all the content in Microsoft SharePoint sites",
         "C. read all the content in Microsoft Exchange mailboxes",
         "D. perform eDiscovery of Microsoft 365 Copilot prompts"
@@ -2103,7 +2103,7 @@
       "questionText": "Puede usar la solución [___] Microsoft Purview para detectar indicaciones de Microsoft 365 Copilot que contienen información confidencial.",
       "translation": "",
       "options": [
-        "A. Microsoft Purview DSPM for AI",
+        "A. DSPM de ámbito de Microsoft para IA",
         "B. Data Lifecycle Management",
         "C. DSPM for AI",
         "D. Information Barriers",
@@ -2125,7 +2125,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365 que contiene sitios de Microsoft SharePoint y equipos de Microsoft Teams.",
       "translation": "",
       "options": [
-        "A. the SharePoint admin center",
+        "A. el centro de administración de SharePoint",
         "B. the Microsoft Teams admin center",
         "C. the Microsoft 365 admin center",
         "D. the Microsoft Defender portal"
@@ -2150,7 +2150,7 @@
       "questionText": "Su organización utiliza una suscripción a Microsoft 365.",
       "translation": "",
       "options": [
-        "A. Microsoft Viva Insights",
+        "A. Perspectivas de Microsoft Viva",
         "B. the Microsoft Purview DSPM for AI solution",
         "C. Microsoft Security Copilot",
         "D. the Microsoft Purview Insider Risk Management solution"
@@ -2175,7 +2175,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365 E5.",
       "translation": "",
       "options": [
-        "A. a sensitivity label policy",
+        "A. una política de etiqueta de confidencialidad",
         "B. a trainable classifier",
         "C. a retention label policy",
         "D. an auto-labeling policy"
@@ -2195,7 +2195,7 @@
       "questionText": "Si un usuario comparte un agente Copilot de Microsoft 365, puede usar [___] para impedir que los usuarios utilicen el agente.",
       "translation": "",
       "options": [
-        "A. Governance and Lifecycle actions for agents available in Microsoft 365 admin center",
+        "A. Acciones de gobierno y ciclo de vida para agentes disponibles en el centro de administración de Microsoft 365",
         "B. Microsoft Foundry",
         "C. Microsoft Copilot Studio",
         "D. the Microsoft 365 admin center",
@@ -2217,7 +2217,7 @@
       "questionText": "Debe identificar archivos y correos electrónicos que contengan números de seguro social (SSN) y números de tarjetas de crédito.",
       "translation": "",
       "options": [
-        "A. Data explorer",
+        "A. Explorador de datos",
         "B. Information Protection reports",
         "C. Information Protection policies",
         "D. Activity explorer"
