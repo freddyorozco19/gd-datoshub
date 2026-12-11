@@ -532,9 +532,9 @@ function QuestionCard({
   const [xlatLoading,   setXlatLoading]   = useState(false)
   const [xlatError,     setXlatError]     = useState(false)
 
-  const shown = es && qEs ? qEs
-              : xlat      ? { ...q, questionText: xlat.text, options: xlat.opts, correctAnswer: xlat.ans }
-              :               q
+  const shown = qEs   ? qEs   // idioma global ES activo
+              : xlat  ? { ...q, questionText: xlat.text, options: xlat.opts, correctAnswer: xlat.ans }
+              :          q
   const type  = getType(q)
   const tags  = useMemo(() => getQuestionTags(q), [q])
 
