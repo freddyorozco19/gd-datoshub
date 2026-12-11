@@ -2163,6 +2163,7 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
   const [showTagPanel, setShowTagPanel] = useState(false)
   const [tagSearch,    setTagSearch]    = useState('')
 
+  const [lang,               setLang]               = useState<'en' | 'es'>('en')
   const [showExamCfg,        setShowExamCfg]        = useState(false)
   const [showSemanticSearch, setShowSemanticSearch] = useState(false)
   const [examSession, setExamSession] = useState<{
@@ -2362,6 +2363,22 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
           <span className="text-[11px] font-semibold leading-tight text-center">Modo<br/>Examen</span>
         </button>
 
+        {esData && (
+          <div className="flex flex-col items-center justify-center gap-1 px-4 py-3 rounded-xl border border-indigo-500/30 bg-indigo-500/5 min-w-[90px]">
+            <span className="text-[10px] text-slate-500 font-semibold">Idioma</span>
+            <div className="flex rounded-lg overflow-hidden border border-indigo-500/30 text-[11px] font-bold">
+              <button
+                onClick={() => setLang('en')}
+                className={`px-2.5 py-1 transition-all ${lang === 'en' ? 'bg-indigo-500 text-white' : 'text-indigo-400 hover:bg-indigo-500/10'}`}
+              >EN</button>
+              <button
+                onClick={() => setLang('es')}
+                className={`px-2.5 py-1 transition-all ${lang === 'es' ? 'bg-indigo-500 text-white' : 'text-indigo-400 hover:bg-indigo-500/10'}`}
+              >ES</button>
+            </div>
+          </div>
+        )}
+
         <button
           onClick={() => setShowSemanticSearch(v => !v)}
           className={`flex flex-col items-center justify-center gap-1.5 px-4 py-3 rounded-xl border transition-all min-w-[90px] ${
@@ -2494,7 +2511,7 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
               <QuestionCard
                 key={`${q.number}-${i}`}
                 q={q}
-                qEs={esData?.questions[enIdx]}
+                qEs={lang === 'es' ? esData?.questions[enIdx] : undefined}
                 index={(page - 1) * PER_PAGE + i}
                 activeTag={activeTag}
                 onTagClick={handleTagClick}
