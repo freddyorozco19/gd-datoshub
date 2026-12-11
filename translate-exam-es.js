@@ -49,6 +49,7 @@ async function translateQuestion(page, q) {
   // Construir un bloque único con todos los campos separados
   // Así hacemos UNA sola llamada a Google Translate por pregunta
   const parts = [
+    q.topic        || '',
     q.questionText || '',
     ...(q.options || []),
     /^[A-E]{1,5}$/.test((q.correctAnswer || '').trim()) ? '' : (q.correctAnswer || ''),
@@ -63,13 +64,14 @@ async function translateQuestion(page, q) {
 
   const result = { ...q };
 
-  result.questionText = get(0);
+  if (q.topic) result.topic = get(0);
+  result.questionText = get(1);
 
   if (q.options?.length) {
-    result.options = q.options.map((_, i) => get(1 + i));
+    result.options = q.options.map((_, i) => get(2 + i));
   }
 
-  const caIdx = 1 + (q.options?.length || 0);
+  const caIdx = 2 + (q.options?.length || 0);
   if (!/^[A-E]{1,5}$/.test((q.correctAnswer || '').trim())) {
     result.correctAnswer = get(caIdx);
   }

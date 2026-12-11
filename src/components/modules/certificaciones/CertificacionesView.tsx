@@ -618,7 +618,7 @@ function QuestionCard({
             {q.topic && (
               <>
                 <span className="text-slate-600 shrink-0">/</span>
-                <span className="text-sm text-primary truncate">{q.topic}</span>
+                <span className="text-sm text-primary truncate">{shown.topic || q.topic}</span>
               </>
             )}
             {!q.topic && (

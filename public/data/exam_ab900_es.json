@@ -23,7 +23,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "2",
@@ -48,7 +48,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "3",
@@ -69,7 +69,7 @@
         }
       ],
       "images": [],
-      "topic": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+      "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "4",
@@ -91,7 +91,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "5",
@@ -126,7 +126,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "6",
@@ -147,7 +147,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform basic administrative tasks for Copilot and agents"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "7",
@@ -182,7 +182,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "8",
@@ -203,7 +203,7 @@
         }
       ],
       "images": [],
-      "topic": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+      "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "9",
@@ -232,7 +232,7 @@
           "answer": "site."
         }
       ],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "10",
@@ -260,7 +260,7 @@
           "inOption": false
         }
       ],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "11",
@@ -283,7 +283,7 @@
           "inOption": false
         }
       ],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
     },
     {
       "number": "12",
@@ -299,7 +299,7 @@
       "explanation": "Zero Trust rests on three principles: verify explicitly, use least-privileged access, and assume breach, so every request is authenticated and authorized rather than trusted by default. Treating traffic from the corporate network as inherently trustworthy or reducing authentication prompts and access reviews runs counter to this model.",
       "learnMore": [],
       "images": [],
-      "topic": "Understand Data Protection And Governance Tasks For Microsof"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
     },
     {
       "number": "13",
@@ -336,7 +336,7 @@
         }
       ],
       "images": [],
-      "topic": "Understand Data Protection And Governance Tasks For Microsof"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
     },
     {
       "number": "14",
@@ -369,7 +369,7 @@
           "optionLetter": null
         }
       ],
-      "topic": "Understand Data Protection And Governance Tasks For Microsof"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
     },
     {
       "number": "15",
@@ -389,7 +389,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "16",
@@ -424,7 +424,7 @@
         }
       ],
       "images": [],
-      "topic": "Understand Data Protection And Governance Tasks For Microsof"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
     },
     {
       "number": "17",
@@ -459,7 +459,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "18",
@@ -475,7 +475,7 @@
       "explanation": "Failed sign-in attempts are logged in Microsoft Entra (formerly Azure AD) admin center, accessible via the Identity > Monitoring & health > Sign-in logs path or via individual user sign-in logs. These logs show authentication failures, multi-factor authentication failures, and other sign-in issues. Other admin centers (Microsoft 365, Defender, Purview) do not provide detailed sign-in diagnostics.",
       "learnMore": [],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "19",
@@ -491,7 +491,7 @@
       "explanation": "The Analyst agent in Microsoft 365 Copilot is specifically designed to work across multiple data files simultaneously, performing advanced data analysis including trend identification, generating charts and visual insights automatically, surfacing anomalies and patterns, and producing written summaries of findings. This directly matches the stated requirements for identifying performance trends, generating visual insights, and summarizing anomalies across multiple datasets.",
       "learnMore": [],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "20",
@@ -512,7 +512,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "21",
@@ -547,7 +547,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "22",
@@ -568,7 +568,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform basic administrative tasks for Copilot and agents"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "23",
@@ -603,7 +603,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "24",
@@ -638,7 +638,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "25",
@@ -666,7 +666,7 @@
           "inOption": false
         }
       ],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "26",
@@ -701,7 +701,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "27",
@@ -727,7 +727,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "28",
@@ -748,7 +748,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "29",
@@ -764,7 +764,7 @@
       "explanation": "Data access governance in the SharePoint admin center provides comprehensive visibility into file permissions and active sharing links across OneDrive and SharePoint. It reports on external sharing, permission assignments, and overshared content, enabling compliance audits. Audit logs, general reports, and eDiscovery serve different purposes but lack the integrated permissions and sharing-link visibility.",
       "learnMore": [],
       "images": [],
-      "topic": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+      "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "30",
@@ -789,7 +789,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "31",
@@ -805,7 +805,7 @@
       "explanation": "Data Lifecycle Management in Microsoft Purview automates retention policies and deletion schedules. Administrators define retention periods (7 years in this case) and specify deletion actions that execute automatically when the retention period expires. Information Protection handles sensitivity; Data Loss Prevention prevents unauthorized sharing; Insider Risk Management detects risky user behaviors—none address automated retention and deletion.",
       "learnMore": [],
       "images": [],
-      "topic": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+      "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "32",
@@ -821,7 +821,7 @@
       "explanation": "Access to Microsoft 365 Copilot and its built-in agents, including Researcher and Analyst, is granted and managed from the Microsoft 365 admin center under Copilot settings, where administrators assign licenses and control which users can use specific agents. Purview, Entra, and Defender govern data protection, identity, and security workloads rather than Copilot licensing and agent access.",
       "learnMore": [],
       "images": [],
-      "topic": "Perform basic administrative tasks for Copilot and agents"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "34",
@@ -847,7 +847,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "35",
@@ -882,7 +882,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "36",
@@ -898,7 +898,7 @@
       "explanation": "Pay-as-you-go billing for Microsoft 365 Copilot allows organizations to extend Copilot capabilities to unlicensed users without purchasing full per-user licenses. This model is specifically used when making custom agents available to users who do not have a Copilot license, billing based on consumption rather than per-user licensing. The other options (Researcher agent, Teams meeting recaps, and Word editing) are included in standard Copilot licensing.",
       "learnMore": [],
       "images": [],
-      "topic": "Perform basic administrative tasks for Copilot and agents"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "37",
@@ -933,7 +933,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "38",
@@ -958,7 +958,7 @@
           "inAnswer": true
         }
       ],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "39",
@@ -978,7 +978,7 @@
         "QUESTION 40"
       ],
       "images": [],
-      "topic": "Understand Data Protection And Governance Tasks For Microsof"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
     },
     {
       "number": "40",
@@ -994,7 +994,7 @@
       "explanation": "Authorization determines what an authenticated user is allowed to access and do within a system. After identity is verified (authentication), authorization policies grant or deny access to specific resources. Option A describes authentication; option B describes multi-factor authentication; option D describes identity federation or external identity validation.",
       "learnMore": [],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "41",
@@ -1016,7 +1016,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "42",
@@ -1032,7 +1032,7 @@
       "explanation": "Image generation is a product feature within Microsoft 365 Copilot, not a security or compliance control. Therefore, it must be managed through the Microsoft 365 admin center where administrators can enable or disable product-specific features for the organization. The Defender portal manages security threats, Entra admin center manages identity and access, and Purview handles compliance—none of which are appropriate for controlling a productivity feature like image generation.",
       "learnMore": [],
       "images": [],
-      "topic": "Understand Data Protection And Governance Tasks For Microsof"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
     },
     {
       "number": "43",
@@ -1057,7 +1057,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
     },
     {
       "number": "44",
@@ -1092,7 +1092,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
     },
     {
       "number": "45",
@@ -1114,7 +1114,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "46",
@@ -1149,7 +1149,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "47",
@@ -1171,7 +1171,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "48",
@@ -1192,7 +1192,7 @@
         }
       ],
       "images": [],
-      "topic": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+      "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "49",
@@ -1208,7 +1208,7 @@
       "explanation": "The Exchange admin center is where mail flow (transport) rules are created and managed, and it is also one of the places administrators create and configure shared mailboxes. Assigning licenses and adding a custom domain are tenant-wide setup tasks handled in the Microsoft 365 admin center, not the Exchange admin center.",
       "learnMore": [],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "50",
@@ -1243,7 +1243,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "51",
@@ -1278,7 +1278,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "52",
@@ -1300,7 +1300,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform basic administrative tasks for Copilot and agents"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "53",
@@ -1335,7 +1335,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "54",
@@ -1370,7 +1370,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "55",
@@ -1401,7 +1401,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "56",
@@ -1422,7 +1422,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "57",
@@ -1457,7 +1457,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "58",
@@ -1482,7 +1482,7 @@
         }
       ],
       "images": [],
-      "topic": "Understand Data Protection And Governance Tasks For Microsof"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
     },
     {
       "number": "59",
@@ -1520,7 +1520,7 @@
         }
       ],
       "images": [],
-      "topic": "Understand Data Protection And Governance Tasks For Microsof"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
     },
     {
       "number": "60",
@@ -1555,7 +1555,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "61",
@@ -1583,7 +1583,7 @@
           "inAnswer": false
         }
       ],
-      "topic": "Understand Data Protection And Governance Tasks For Microsof"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
     },
     {
       "number": "62",
@@ -1600,7 +1600,7 @@
       "explanation": "Accountability requires people to oversee AI systems and remain responsible for their decisions and outcomes, ensuring that humans retain control.",
       "learnMore": [],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "63",
@@ -1622,7 +1622,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "64",
@@ -1644,7 +1644,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "65",
@@ -1660,7 +1660,7 @@
       "explanation": "Microsoft Entra Privileged Identity Management enables just-in-time privileged access: eligible users activate assigned roles when needed for a defined, time-limited duration.",
       "learnMore": [],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "66",
@@ -1684,7 +1684,7 @@
           "inAnswer": false
         }
       ],
-      "topic": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+      "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "67",
@@ -1705,7 +1705,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform basic administrative tasks for Copilot and agents"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "68",
@@ -1721,7 +1721,7 @@
       "explanation": "Microsoft Entra ID Protection detects risky sign-in behavior and automatically enforces risk policies, including blocking access or requiring password changes when suspicious activity is detected. This is the dedicated identity-risk tool within the Microsoft security stack. Defender for Identity focuses on on-premises threats; Defender for Office 365 protects email; PIM manages privileged access.",
       "learnMore": [],
       "images": [],
-      "topic": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+      "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "69",
@@ -1743,7 +1743,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "70",
@@ -1759,7 +1759,7 @@
       "explanation": "Pay-as-you-go billing for Microsoft 365 Copilot specifically applies to messages consumed by custom agents built in Copilot Studio that are grounded in organizational or work data. This consumption-based model allows organizations to pay per message rather than purchasing per-user licenses, making it suitable for scenarios with variable or broad audiences accessing custom agents. The other options represent core M365 Copilot licensed features requiring per-user licenses.",
       "learnMore": [],
       "images": [],
-      "topic": "Perform basic administrative tasks for Copilot and agents"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "71",
@@ -1794,7 +1794,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "72",
@@ -1816,7 +1816,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "73",
@@ -1840,7 +1840,7 @@
           "inAnswer": false
         }
       ],
-      "topic": "Understand Data Protection And Governance Tasks For Microsof"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
     },
     {
       "number": "74",
@@ -1876,7 +1876,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
     },
     {
       "number": "75",
@@ -1901,7 +1901,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "76",
@@ -1922,7 +1922,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
     },
     {
       "number": "77",
@@ -1947,7 +1947,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
     },
     {
       "number": "78",
@@ -1963,7 +1963,7 @@
       "explanation": "A custom Microsoft 365 Copilot agent can be scoped so its knowledge comes only from Site1, and it can be configured with a curated set of starter prompts covering the common HR policy questions users ask. The Researcher agent and the personal assistant in Copilot in Word are not restricted to a single SharePoint site, and a notebook is a personal workspace rather than a shared, discoverable tool for other users.",
       "learnMore": [],
       "images": [],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
     },
     {
       "number": "79",
@@ -1998,7 +1998,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Core Features And Objects Of Microsoft 365 Serv"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
     },
     {
       "number": "80",
@@ -2019,7 +2019,7 @@
         }
       ],
       "images": [],
-      "topic": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+      "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "81",
@@ -2039,7 +2039,7 @@
         "QUESTION 82"
       ],
       "images": [],
-      "topic": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+      "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "82",
@@ -2064,7 +2064,7 @@
         }
       ],
       "images": [],
-      "topic": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+      "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "83",
@@ -2096,7 +2096,7 @@
           "inOption": false
         }
       ],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "84",
@@ -2118,7 +2118,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "85",
@@ -2143,7 +2143,7 @@
         }
       ],
       "images": [],
-      "topic": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+      "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "86",
@@ -2168,7 +2168,7 @@
         }
       ],
       "images": [],
-      "topic": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+      "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "87",
@@ -2188,7 +2188,7 @@
         "QUESTION 88"
       ],
       "images": [],
-      "topic": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+      "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "88",
@@ -2210,7 +2210,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify the core features and objects of Microsoft 365 services"
+      "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "89",
@@ -2226,7 +2226,7 @@
       "explanation": "Data Explorer in Microsoft Purview displays files and emails matching sensitive information type definitions, including built-in patterns for U.S. Social Security Numbers and credit card numbers. It shows where sensitive data is stored across SharePoint, OneDrive, Exchange, and Teams. Information Protection policies and Activity Explorer serve different functions; Information Protection reports lack the granular file/email visibility.",
       "learnMore": [],
       "images": [],
-      "topic": "Understand Data Protection And Governance Tasks For Microsof"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
     }
   ],
   "language": "es",
