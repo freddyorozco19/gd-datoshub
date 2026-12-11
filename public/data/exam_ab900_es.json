@@ -102,15 +102,15 @@
       "correctAnswer": "Yes, No, Yes",
       "statements": [
         {
-          "text": "Microsoft 365 Copilot honors Microsoft Purview sensitivity labels.",
+          "text": "Microsoft 365 Copilot respeta las etiquetas de confidencialidad de Microsoft Purview.",
           "answer": "Yes"
         },
         {
-          "text": "Microsoft 365 Copilot ignores Microsoft Purview data loss prevention (DLP) policies.",
+          "text": "Microsoft 365 Copilot ignora las políticas de prevención de pérdida de datos (DLP) de Microsoft Purview.",
           "answer": "No"
         },
         {
-          "text": "Microsoft 365 Copilot honors existing Microsoft 365 permissions.",
+          "text": "Microsoft 365 Copilot respeta los permisos existentes de Microsoft 365.",
           "answer": "Yes"
         }
       ],
@@ -158,15 +158,15 @@
       "correctAnswer": "Yes, Yes, No",
       "statements": [
         {
-          "text": "Microsoft Purview DSPM for AI can provide insight into ChatGPT usage.",
+          "text": "Microsoft Purview DSPM para IA puede proporcionar información sobre el uso de ChatGPT.",
           "answer": "Yes"
         },
         {
-          "text": "Microsoft Purview DSPM for AI can provide insight into Microsoft 365 Copilot usage.",
+          "text": "Microsoft Purview DSPM para IA puede proporcionar información sobre el uso de Microsoft 365 Copilot.",
           "answer": "Yes"
         },
         {
-          "text": "Microsoft Purview DSPM for AI can block users from using Microsoft 365 Copilot.",
+          "text": "Microsoft Purview DSPM para IA puede impedir que los usuarios utilicen Microsoft 365 Copilot.",
           "answer": "No"
         }
       ],
@@ -228,7 +228,7 @@
       ],
       "statements": [
         {
-          "text": "From the SharePoint admin center, you can create a [___]",
+          "text": "Desde el centro de administración de SharePoint, puede crear un [___]",
           "answer": "site."
         }
       ],
@@ -310,11 +310,11 @@
       "correctAnswer": "Information Protection, Data Loss Prevention",
       "statements": [
         {
-          "text": "Discover and classify sensitive data across multiple platforms:",
+          "text": "Descubra y clasifique datos confidenciales en múltiples plataformas:",
           "answer": "Information Protection"
         },
         {
-          "text": "Block users from sharing intellectual property with external users:",
+          "text": "Bloquear a los usuarios para que no compartan propiedad intelectual con usuarios externos:",
           "answer": "Data Loss Prevention"
         }
       ],
@@ -400,15 +400,15 @@
       "correctAnswer": "Yes, Yes, No",
       "statements": [
         {
-          "text": "A Communication Compliance policy can detect inappropriate text in Microsoft Teams messages.",
+          "text": "Una política de cumplimiento de comunicaciones puede detectar texto inapropiado en los mensajes de Microsoft Teams.",
           "answer": "Yes"
         },
         {
-          "text": "A Communication Compliance policy can detect offensive language in Microsoft 365 Copilot prompts.",
+          "text": "Una política de cumplimiento de comunicaciones puede detectar lenguaje ofensivo en las indicaciones de Microsoft 365 Copilot.",
           "answer": "Yes"
         },
         {
-          "text": "A Communication Compliance policy can be used to retain email messages for 10 years.",
+          "text": "Se puede utilizar una política de cumplimiento de comunicaciones para conservar los mensajes de correo electrónico durante 10 años.",
           "answer": "No"
         }
       ],
@@ -435,15 +435,15 @@
       "correctAnswer": "Yes, Yes, No",
       "statements": [
         {
-          "text": "Microsoft Defender for Office 365 provides protection from phishing and malware attacks.",
+          "text": "Microsoft Defender para Office 365 brinda protección contra ataques de phishing y malware.",
           "answer": "Yes"
         },
         {
-          "text": "Microsoft Defender for Identity monitors identities in Active Directory domains.",
+          "text": "Microsoft Defender for Identity monitorea las identidades en los dominios de Active Directory.",
           "answer": "Yes"
         },
         {
-          "text": "Microsoft Defender Vulnerability Management provides protection for software as a service (SaaS) applications.",
+          "text": "Microsoft Defender Vulnerability Management proporciona protección para aplicaciones de software como servicio (SaaS).",
           "answer": "No"
         }
       ],
@@ -523,15 +523,15 @@
       "correctAnswer": "Yes, Yes, No",
       "statements": [
         {
-          "text": "A sensitivity label can be applied to a Microsoft SharePoint site.",
+          "text": "Se puede aplicar una etiqueta de confidencialidad a un sitio de Microsoft SharePoint.",
           "answer": "Yes"
         },
         {
-          "text": "A sensitivity label can be applied to an email message in Microsoft Exchange.",
+          "text": "Se puede aplicar una etiqueta de confidencialidad a un mensaje de correo electrónico en Microsoft Exchange.",
           "answer": "Yes"
         },
         {
-          "text": "A sensitivity label can be applied to Windows 11 devices.",
+          "text": "Se puede aplicar una etiqueta de confidencialidad a los dispositivos con Windows 11.",
           "answer": "No"
         }
       ],
@@ -579,15 +579,15 @@
       "correctAnswer": "No, Yes, Yes",
       "statements": [
         {
-          "text": "For administrators to use SharePoint Advanced Management, all the users in your organization need a Microsoft 365 Copilot license.",
+          "text": "Para que los administradores utilicen la administración avanzada de SharePoint, todos los usuarios de su organización necesitan una licencia de Microsoft 365 Copilot.",
           "answer": "No"
         },
         {
-          "text": "SharePoint Advanced Management can help restrict Microsoft 365 Copilot from accessing Microsoft SharePoint content.",
+          "text": "La administración avanzada de SharePoint puede ayudar a restringir el acceso de Microsoft 365 Copilot al contenido de Microsoft SharePoint.",
           "answer": "Yes"
         },
         {
-          "text": "SharePoint Advanced Management is available as a standalone license for organizations without Microsoft 365 Copilot.",
+          "text": "SharePoint Advanced Management está disponible como licencia independiente para organizaciones sin Microsoft 365 Copilot.",
           "answer": "Yes"
         }
       ],
@@ -614,15 +614,15 @@
       "correctAnswer": "Yes, Yes, No",
       "statements": [
         {
-          "text": "You can use a Microsoft Entra security group to assign permissions to Microsoft Entra ID resources.",
+          "text": "Puede utilizar un grupo de seguridad de Microsoft Entra para asignar permisos a los recursos de ID de Microsoft Entra.",
           "answer": "Yes"
         },
         {
-          "text": "You can use a Microsoft Entra security group to assign Microsoft 365 licenses.",
+          "text": "Puede utilizar un grupo de seguridad de Microsoft Entra para asignar licencias de Microsoft 365.",
           "answer": "Yes"
         },
         {
-          "text": "You can use a Microsoft Entra security group to assign permissions to Microsoft Exchange mailboxes.",
+          "text": "Puede utilizar un grupo de seguridad de Microsoft Entra para asignar permisos a los buzones de correo de Microsoft Exchange.",
           "answer": "No"
         }
       ],
@@ -677,15 +677,15 @@
       "correctAnswer": "No, Yes, Yes",
       "statements": [
         {
-          "text": "Zero Trust requires an Azure subscription.",
+          "text": "Zero Trust requiere una suscripción a Azure.",
           "answer": "No"
         },
         {
-          "text": "Zero Trust is a security strategy, NOT a specific product.",
+          "text": "Zero Trust es una estrategia de seguridad, NO un producto específico.",
           "answer": "Yes"
         },
         {
-          "text": "From the Microsoft 365 admin center, you can enable Zero Trust for your organization.",
+          "text": "Desde el centro de administración de Microsoft 365, puede habilitar Zero Trust para su organización.",
           "answer": "Yes"
         }
       ],
@@ -858,15 +858,15 @@
       "correctAnswer": "Yes, No, Yes",
       "statements": [
         {
-          "text": "Administrators can remove a specific Copilot agent from all users.",
+          "text": "Los administradores pueden eliminar un agente Copilot específico de todos los usuarios.",
           "answer": "Yes"
         },
         {
-          "text": "From the Microsoft 365 admin center, administrators can configure the prompts of a Copilot agent.",
+          "text": "Desde el centro de administración de Microsoft 365, los administradores pueden configurar las indicaciones de un agente Copilot.",
           "answer": "No"
         },
         {
-          "text": "Administrators can deploy Copilot agents to specific users.",
+          "text": "Los administradores pueden implementar agentes Copilot para usuarios específicos.",
           "answer": "Yes"
         }
       ],
@@ -909,15 +909,15 @@
       "correctAnswer": "Yes, Yes, No",
       "statements": [
         {
-          "text": "From the Copilot Prompt Gallery, you can modify a saved prompt.",
+          "text": "Desde la Galería de mensajes de Copilot, puede modificar un mensaje guardado.",
           "answer": "Yes"
         },
         {
-          "text": "From the Copilot Prompt Gallery, you can share a saved prompt to a Microsoft Teams team.",
+          "text": "Desde la Galería de mensajes de Copilot, puede compartir un mensaje guardado con un equipo de Microsoft Teams.",
           "answer": "Yes"
         },
         {
-          "text": "You can create a shared link for a prompt that was NOT saved to the Copilot Prompt Gallery.",
+          "text": "Puede crear un enlace compartido para un mensaje que NO se guardó en la Galería de mensajes de Copilot.",
           "answer": "No"
         }
       ],
@@ -1068,15 +1068,15 @@
       "correctAnswer": "No, No, Yes",
       "statements": [
         {
-          "text": "You can use Search & intelligence in the Microsoft 365 admin center.",
+          "text": "Puede usar Búsqueda e inteligencia en el centro de administración de Microsoft 365.",
           "answer": "No"
         },
         {
-          "text": "You can use Audit in the Microsoft Defender portal.",
+          "text": "Puede utilizar Auditoría en el portal de Microsoft Defender.",
           "answer": "No"
         },
         {
-          "text": "You can use Audit in the Microsoft Purview portal.",
+          "text": "Puede utilizar Auditoría en el portal de Microsoft Purview.",
           "answer": "Yes"
         }
       ],
@@ -1125,15 +1125,15 @@
       "correctAnswer": "Yes, Yes, No",
       "statements": [
         {
-          "text": "Microsoft Purview Compliance Manager provides a risk-based compliance score to help you understand your compliance posture.",
+          "text": "Microsoft Purview Compliance Manager proporciona una puntuación de cumplimiento basada en riesgos para ayudarle a comprender su postura de cumplimiento.",
           "answer": "Yes"
         },
         {
-          "text": "Microsoft Purview Compliance Manager provides step-by-step guidance to remediate compliance issues.",
+          "text": "Microsoft Purview Compliance Manager proporciona orientación paso a paso para solucionar problemas de cumplimiento.",
           "answer": "Yes"
         },
         {
-          "text": "Compliance Manager is part of Microsoft Defender.",
+          "text": "El Administrador de cumplimiento es parte de Microsoft Defender.",
           "answer": "No"
         }
       ],
@@ -1219,15 +1219,15 @@
       "correctAnswer": "No, Yes, No",
       "statements": [
         {
-          "text": "Microsoft Purview Communications Compliance can detect offensive text in images stored in Microsoft SharePoint sites.",
+          "text": "Microsoft Purview Communications Compliance puede detectar texto ofensivo en imágenes almacenadas en sitios de Microsoft SharePoint.",
           "answer": "No"
         },
         {
-          "text": "Microsoft Purview Communications Compliance anonymizes user identities by default during investigations.",
+          "text": "Microsoft Purview Communications Compliance anonimiza las identidades de los usuarios de forma predeterminada durante las investigaciones.",
           "answer": "Yes"
         },
         {
-          "text": "Microsoft Purview Communications Compliance adds a disclaimer to all monitored communications.",
+          "text": "Microsoft Purview Communications Compliance agrega un descargo de responsabilidad a todas las comunicaciones monitoreadas.",
           "answer": "No"
         }
       ],
@@ -1254,15 +1254,15 @@
       "correctAnswer": "No, Yes, No",
       "statements": [
         {
-          "text": "To use Microsoft 365 Copilot Chat to reason over web data, you need a Microsoft 365 Copilot license.",
+          "text": "Para usar Microsoft 365 Copilot Chat para razonar sobre datos web, necesita una licencia de Microsoft 365 Copilot.",
           "answer": "No"
         },
         {
-          "text": "To use the Researcher agent in Microsoft 365 Copilot, you need a Microsoft 365 Copilot license.",
+          "text": "Para usar el agente Researcher en Microsoft 365 Copilot, necesita una licencia de Microsoft 365 Copilot.",
           "answer": "Yes"
         },
         {
-          "text": "To add an agent in the Microsoft 365 Copilot app, you need a Microsoft 365 Copilot license.",
+          "text": "Para agregar un agente en la aplicación Microsoft 365 Copilot, necesita una licencia de Microsoft 365 Copilot.",
           "answer": "No"
         }
       ],
@@ -1311,15 +1311,15 @@
       "correctAnswer": "No, Yes, No",
       "statements": [
         {
-          "text": "Users can use Microsoft 365 Copilot anonymously.",
+          "text": "Las usuarios pueden usar Microsoft 365 Copilot de forma anónima.(femenino)",
           "answer": "No"
         },
         {
-          "text": "Administrators can allow the self-service purchase of Microsoft 365 Copilot licenses.",
+          "text": "Los administradores pueden permitir la compra de autoservicio de licencias de Microsoft 365 Copilot.",
           "answer": "Yes"
         },
         {
-          "text": "Microsoft 365 Copilot licenses can be assigned to Microsoft Entra ID guest users from other organizations.",
+          "text": "Las licencias de Microsoft 365 Copilot se pueden asignar a usuarios invitados de Microsoft Entra ID de otras organizaciones.",
           "answer": "No"
         }
       ],
@@ -1346,15 +1346,15 @@
       "correctAnswer": "Yes, Yes, Yes",
       "statements": [
         {
-          "text": "Users that are assigned a Microsoft 365 E5 license can create Microsoft 365 Copilot agents grounded in the web.",
+          "text": "Los usuarios a los que se les asigna una licencia de Microsoft 365 E5 pueden crear agentes de Microsoft 365 Copilot basados ​​en la web.",
           "answer": "Yes"
         },
         {
-          "text": "Users must be assigned a Microsoft 365 Copilot license to use the Analyst agent.",
+          "text": "A los usuarios se les debe asignar una licencia de Microsoft 365 Copilot para usar el agente analista.",
           "answer": "Yes"
         },
         {
-          "text": "Users can use a natural language prompt to create a Microsoft 365 Copilot agent.",
+          "text": "Los usuarios pueden utilizar un mensaje en lenguaje natural para crear un agente Copilot de Microsoft 365.",
           "answer": "Yes"
         }
       ],
@@ -1381,15 +1381,15 @@
       "correctAnswer": "No, Yes, Yes",
       "statements": [
         {
-          "text": "The Microsoft 365 Copilot usage report can be used to view Copilot prompts submitted by users.",
+          "text": "El informe de uso de Microsoft 365 Copilot se puede usar para ver las indicaciones de Copilot enviadas por los usuarios.",
           "answer": "No"
         },
         {
-          "text": "The Microsoft 365 Copilot usage report shows the total number of unique users in your organization that are assigned Microsoft 365 Copilot licenses.",
+          "text": "El informe de uso de Microsoft 365 Copilot muestra el número total de usuarios únicos de su organización a los que se les asignan licencias de Microsoft 365 Copilot.",
           "answer": "Yes"
         },
         {
-          "text": "The Microsoft 365 Copilot usage report shows the Copilot usage of each individual Microsoft 365 app.",
+          "text": "El informe de uso de Microsoft 365 Copilot muestra el uso de Copilot de cada aplicación individual de Microsoft 365.",
           "answer": "Yes"
         }
       ],
@@ -1433,15 +1433,15 @@
       "correctAnswer": "No, Yes, Yes",
       "statements": [
         {
-          "text": "Administrators can block specific websites from being used by Microsoft 365 Copilot.",
+          "text": "Los administradores pueden impedir que Microsoft 365 Copilot utilice sitios web específicos.",
           "answer": "No"
         },
         {
-          "text": "Administrators can block Microsoft 365 Copilot from using web search when responding to user prompts.",
+          "text": "Los administradores pueden impedir que Microsoft 365 Copilot utilice la búsqueda web al responder a las solicitudes de los usuarios.",
           "answer": "Yes"
         },
         {
-          "text": "Administrators can block access to the Researcher agent in Microsoft 365 Copilot, while allowing access to the Analyst agent.",
+          "text": "Los administradores pueden bloquear el acceso al agente investigador en Microsoft 365 Copilot y al mismo tiempo permitir el acceso al agente analista.",
           "answer": "Yes"
         }
       ],
@@ -1493,11 +1493,11 @@
       "correctAnswer": "Data Loss Prevention, Information Protection",
       "statements": [
         {
-          "text": "Prevent users from sharing PII:",
+          "text": "Evitar que las usuarios compartan PII:(femenino)",
           "answer": "Data Loss Prevention"
         },
         {
-          "text": "Use machine learning to train a model:",
+          "text": "Utilice el aprendizaje automático para entrenar un modelo:",
           "answer": "Information Protection"
         }
       ],
@@ -1531,15 +1531,15 @@
       "correctAnswer": "Yes, Yes, Yes",
       "statements": [
         {
-          "text": "Microsoft 365 Copilot only surfaces the organizational data for which individual users have permissions.",
+          "text": "Microsoft 365 Copilot solo muestra los datos organizativos para los que los usuarios individuales tienen permisos.",
           "answer": "Yes"
         },
         {
-          "text": "Microsoft 365 Copilot uses the same underlying controls for data access as other Microsoft 365 services.",
+          "text": "Microsoft 365 Copilot usa los mismos controles subyacentes para el acceso a datos que otros servicios de Microsoft 365.",
           "answer": "Yes"
         },
         {
-          "text": "Microsoft 365 Copilot can use connectors to retrieve information from third-party data sources.",
+          "text": "Microsoft 365 Copilot puede usar conectores para recuperar información de orígenes de datos de terceros.",
           "answer": "Yes"
         }
       ],
@@ -1770,15 +1770,15 @@
       "correctAnswer": "No, No, Yes",
       "statements": [
         {
-          "text": "Prompts and responses issued by users in Microsoft 365 Copilot are used by Microsoft to train models.",
+          "text": "Microsoft usa las indicaciones y respuestas emitidas por los usuarios en Microsoft 365 Copilot para entrenar modelos.",
           "answer": "No"
         },
         {
-          "text": "Content retrieved by using Microsoft Graph is used by Microsoft to train models.",
+          "text": "Microsoft utiliza el contenido recuperado mediante Microsoft Graph para entrenar modelos.",
           "answer": "No"
         },
         {
-          "text": "Microsoft 365 Copilot honors the security permissions in your Microsoft 365 subscription.",
+          "text": "Microsoft 365 Copilot respeta los permisos de seguridad de su suscripción a Microsoft 365.",
           "answer": "Yes"
         }
       ],
@@ -1855,7 +1855,7 @@
           "answer": "The Microsoft 365 admin center"
         },
         {
-          "text": "Feature:",
+          "text": "Característica:",
           "answer": "A billing policy"
         }
       ],
@@ -1974,15 +1974,15 @@
       "correctAnswer": "Yes, Yes, Yes",
       "statements": [
         {
-          "text": "A site member of a Microsoft SharePoint site can invite users to access the content in the site.",
+          "text": "Un miembro del sitio de un sitio de Microsoft SharePoint puede invitar a los usuarios a acceder al contenido del sitio.",
           "answer": "Yes"
         },
         {
-          "text": "A site owner of a Microsoft SharePoint site can add Microsoft 365 groups as site members.",
+          "text": "El propietario de un sitio de Microsoft SharePoint puede agregar grupos de Microsoft 365 como miembros del sitio.",
           "answer": "Yes"
         },
         {
-          "text": "A site owner of a Microsoft SharePoint site can remove another site owner from the site.",
+          "text": "El propietario de un sitio de Microsoft SharePoint puede eliminar a otro propietario del sitio.",
           "answer": "Yes"
         }
       ],
