@@ -26,48 +26,59 @@ async function translateText(page, text) {
   return result || text;
 }
 
-async function patchExam(examKey, page) {
-  const esFile = path.join(DATA_DIR, `exam_${examKey}_es.json`);
-  if (!fs.existsSync(esFile)) {
-    console.log(`  ⏭  ${examKey}: no tiene _es.json, saltando`);
-    return;
-  }
+const isEnglish = t => /[a-zA-Z]{5,}/.test(t || '');
 
-  const esData = JSON.parse(fs.readFileSync(esFile, 'utf-8'));
+async function patchExam(examKey, page) {
+  const srcFile = path.join(DATA_DIR, `exam_${examKey}.json`);
+  const esFile  = path.join(DATA_DIR, `exam_${examKey}_es.json`);
+  if (!fs.existsSync(esFile)) { console.log(`  ⏭  ${examKey}: no tiene _es.json`); return; }
+
+  const src     = fs.existsSync(srcFile) ? JSON.parse(fs.readFileSync(srcFile, 'utf-8')) : null;
+  const esData  = JSON.parse(fs.readFileSync(esFile, 'utf-8'));
   const questions = esData.questions || [];
 
-  // Recopilar tópicos únicos en inglés (los que aún no están traducidos)
-  const uniqueTopics = [...new Set(questions.map(q => q.topic).filter(Boolean))];
-  const needsTranslation = uniqueTopics.filter(t => /[a-zA-Z]{5,}/.test(t)); // tiene palabras en inglés
-
-  if (needsTranslation.length === 0) {
-    console.log(`  ✅  ${examKey}: tópicos ya traducidos`);
-    return;
-  }
-
-  console.log(`  🌐  ${examKey}: ${needsTranslation.length} tópicos únicos a traducir`);
-
+  // ── Traducir tópicos únicos ────────────────────────────────────────────────
+  const uniqueTopics = [...new Set(questions.map(q => q.topic).filter(isEnglish))];
   const topicMap = {};
-  for (const topic of needsTranslation) {
-    process.stdout.write(`    "${topic.slice(0, 60)}"... `);
-    try {
-      topicMap[topic] = await translateText(page, topic);
-      console.log(`→ "${topicMap[topic].slice(0, 60)}"`);
-    } catch (e) {
-      topicMap[topic] = topic;
-      console.log(`⚠ (error: ${e.message.slice(0, 40)})`);
+  if (uniqueTopics.length) {
+    console.log(`  🌐  Tópicos: ${uniqueTopics.length}`);
+    for (const t of uniqueTopics) {
+      process.stdout.write(`    "${t.slice(0, 55)}"... `);
+      try { topicMap[t] = await translateText(page, t); console.log('✓'); }
+      catch { topicMap[t] = t; console.log('⚠'); }
+      await sleep(600);
     }
-    await sleep(600);
   }
 
-  // Aplicar traducciones a todas las preguntas
+  // ── Traducir statements sin traducir ──────────────────────────────────────
+  // Comparar con el original para detectar statements aún en inglés
+  const srcMap = {};
+  if (src) src.questions.forEach(q => { srcMap[q.number] = q; });
+
+  let patchedStmts = 0;
+  for (const q of questions) {
+    if (!q.statements?.length) continue;
+    const anyEnglish = q.statements.some(s => isEnglish(s.text));
+    if (!anyEnglish) continue;
+
+    console.log(`  🌐  Q${q.number} statements (${q.statements.length})`);
+    for (const stmt of q.statements) {
+      if (!isEnglish(stmt.text)) continue;
+      process.stdout.write(`    "${stmt.text.slice(0, 55)}"... `);
+      try { stmt.text = await translateText(page, stmt.text); console.log('✓'); patchedStmts++; }
+      catch { console.log('⚠'); }
+      await sleep(600);
+    }
+  }
+
+  // ── Aplicar tópicos ───────────────────────────────────────────────────────
   esData.questions = questions.map(q => ({
     ...q,
     topic: q.topic ? (topicMap[q.topic] || q.topic) : q.topic,
   }));
 
   fs.writeFileSync(esFile, JSON.stringify(esData, null, 2), 'utf-8');
-  console.log(`  ✅  ${examKey}: tópicos actualizados en ${path.basename(esFile)}`);
+  console.log(`  ✅  ${examKey}: ${uniqueTopics.length} tópicos + ${patchedStmts} statements actualizados`);
 }
 
 async function main() {

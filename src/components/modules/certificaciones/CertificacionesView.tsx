@@ -939,10 +939,10 @@ function QuestionCard({
                 </tr>
               </thead>
               <tbody>
-                {q.statements.map((stmt, si) => {
+                {(shown.statements ?? q.statements).map((stmt, si) => {
                   const revealed = showAns
                   const userAns  = ynRowAnswers[si]
-                  const correct  = stmt.answer as 'Yes' | 'No'
+                  const correct  = q.statements![si].answer as 'Yes' | 'No'
                   return (
                     <tr key={si} className="border-b border-white/5">
                       <td className="py-2.5 pr-4 text-slate-300 text-[13px] leading-snug align-middle">{stmt.text}</td>
@@ -982,9 +982,9 @@ function QuestionCard({
                   </tr>
                 </thead>
                 <tbody>
-                  {q.statements.map((stmt, si) => {
+                  {(shown.statements ?? q.statements).map((stmt, si) => {
                     const val      = mdRowAnswers[si] ?? ''
-                    const isRight  = val.trim().toLowerCase() === stmt.answer.toLowerCase()
+                    const isRight  = val.trim().toLowerCase() === q.statements![si].answer.toLowerCase()
                     const revealed = verified || showAns
                     const opts     = q.dropdownOptions ?? []
                     return (

@@ -46,38 +46,33 @@ async function translateText(page, text) {
 
 // ── Traducir una pregunta completa (un solo viaje al browser por pregunta) ────
 async function translateQuestion(page, q) {
-  // Construir un bloque único con todos los campos separados
-  // Así hacemos UNA sola llamada a Google Translate por pregunta
-  const parts = [
-    q.topic        || '',
-    q.questionText || '',
-    ...(q.options || []),
-    /^[A-E]{1,5}$/.test((q.correctAnswer || '').trim()) ? '' : (q.correctAnswer || ''),
-    q.explanation || '',
-  ];
+  // Construir array de partes con índices registrados para recuperarlas después
+  const parts = [];
+  const push  = text => { const i = parts.length; parts.push(text || ''); return i; };
 
-  const block     = parts.join(BATCH_SEP);
+  const iTopic       = push(q.topic);
+  const iText        = push(q.questionText);
+  const iOpts        = (q.options || []).map(o => push(o));
+  const caRaw        = (q.correctAnswer || '').trim();
+  const iCa          = /^[A-E]{1,5}$/.test(caRaw) ? -1 : push(q.correctAnswer);
+  const iExpl        = push(q.explanation);
+  const iStmts       = (q.statements || []).map(s => push(s.text));
+
+  const block      = parts.join(BATCH_SEP);
   const translated = await translateText(page, block);
-  const tParts    = translated.split(/\n?⬥⬥⬥\n?/);
-
-  const get = i => (tParts[i] || '').trim() || parts[i];
+  const tParts     = translated.split(/\n?⬥⬥⬥\n?/);
+  const get        = i => i < 0 ? '' : (tParts[i] || '').trim() || parts[i];
 
   const result = { ...q };
 
-  if (q.topic) result.topic = get(0);
-  result.questionText = get(1);
-
-  if (q.options?.length) {
-    result.options = q.options.map((_, i) => get(2 + i));
+  if (q.topic)         result.topic        = get(iTopic);
+  result.questionText                       = get(iText);
+  if (q.options?.length) result.options    = iOpts.map(i => get(i));
+  if (iCa >= 0)          result.correctAnswer = get(iCa);
+  if (q.explanation)     result.explanation = get(iExpl);
+  if (q.statements?.length) {
+    result.statements = q.statements.map((s, i) => ({ ...s, text: get(iStmts[i]) }));
   }
-
-  const caIdx = 2 + (q.options?.length || 0);
-  if (!/^[A-E]{1,5}$/.test((q.correctAnswer || '').trim())) {
-    result.correctAnswer = get(caIdx);
-  }
-
-  const exIdx = caIdx + 1;
-  if (q.explanation) result.explanation = get(exIdx);
 
   return result;
 }
