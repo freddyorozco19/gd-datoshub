@@ -498,12 +498,11 @@
       "questionText": "Microsoft Purview sensitivity labels can be applied to [___]",
       "translation": "",
       "options": [
-        "A. Use sensitivity labels to protect collaborative workspaces (groups and sites)",
-        "B. Azure Blob Storage.",
-        "C. Microsoft 365 Copilot conversations.",
-        "D. Microsoft SharePoint sites."
+        "A. Azure Blob Storage.",
+        "B. Microsoft 365 Copilot conversations.",
+        "C. Microsoft SharePoint sites."
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Microsoft Purview sensitivity labels support SharePoint sites as protected containers, where the label can govern settings such as access and external sharing.",
       "learnMore": [
         {

@@ -498,12 +498,11 @@
       "questionText": "Las etiquetas de confidencialidad de Microsoft Purview se pueden aplicar a [___]",
       "translation": "",
       "options": [
-        "A. Utilice etiquetas de confidencialidad para proteger espacios de trabajo colaborativos (grupos y sitios)",
-        "B. Azure Blob Storage.",
-        "C. Microsoft 365 Copilot conversations.",
-        "D. Microsoft SharePoint sites."
+        "A. Azure Blob Storage.",
+        "B. Conversaciones de Microsoft 365 Copilot.",
+        "C. Sitios de Microsoft SharePoint."
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Microsoft Purview sensitivity labels support SharePoint sites as protected containers, where the label can govern settings such as access and external sharing.",
       "learnMore": [
         {
