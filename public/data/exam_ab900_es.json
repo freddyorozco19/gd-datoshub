@@ -730,11 +730,12 @@
       "questionText": "Puede utilizar la solución [___] Microsoft Purview para encontrar todo el contenido relacionado con el término \"Proyecto Falcon\" en los correos electrónicos intercambiados por dos usuarios.",
       "translation": "",
       "options": [
-        "A. Data Catalog",
-        "B. eDiscovery",
-        "C. Insider Risk Management"
+        "A. Auditoría",
+        "B. Catálogo de datos",
+        "C. eDiscovery",
+        "D. Gestión de riesgos internos"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Microsoft Purview eDiscovery supports searching Microsoft 365 email and other content locations for relevant content using keywords and conditions.",
       "learnMore": [
         {

@@ -730,11 +730,12 @@
       "questionText": "You can use the [___] Microsoft Purview solution to find all the content that relates to the term “Project Falcon” in the emails exchanged by two users.",
       "translation": "",
       "options": [
-        "A. Data Catalog",
-        "B. eDiscovery",
-        "C. Insider Risk Management"
+        "A. Audit",
+        "B. Data Catalog",
+        "C. eDiscovery",
+        "D. Insider Risk Management"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Microsoft Purview eDiscovery supports searching Microsoft 365 email and other content locations for relevant content using keywords and conditions.",
       "learnMore": [
         {
