@@ -826,7 +826,8 @@
       "options": [
         "A. assign a Teams license to a user.",
         "B. deploy the Teams client.",
-        "C. manage a Teams Rooms device."
+        "C. manage a Teams Rooms device.",
+        "D. prevent users from creating teams."
       ],
       "correctAnswer": "C",
       "explanation": "The Microsoft Teams admin center supports device management for Teams Rooms, such as viewing device status and applying settings. License assignment is handled in Microsoft 365 administration, while restrictions on creating teams are configured through Microsoft 365 group creation settings.",
