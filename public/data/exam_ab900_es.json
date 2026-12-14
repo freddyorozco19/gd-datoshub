@@ -13,7 +13,7 @@
         "C. Microsoft Purview Compliance Manager",
         "D. Microsoft Purview Data Loss Prevention"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Microsoft Defender XDR correlates security alerts and events from across the organization into unified incidents, providing investigation context spanning email, identities, and endpoints/devices.",
       "learnMore": [
         {
