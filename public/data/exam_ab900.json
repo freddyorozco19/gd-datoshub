@@ -706,10 +706,11 @@
       "translation": "",
       "options": [
         "A. a notebook",
-        "B. the Analyst agent",
-        "C. the Researcher agent"
+        "B. Chat",
+        "C. the Analyst agent",
+        "D. the Researcher agent"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "The Researcher agent is designed for complex, multi-step research and deep reasoning across work content and web sources. The Analyst agent is intended for structured data analysis, such as spreadsheets, CSV files, and databases.",
       "learnMore": [
         {

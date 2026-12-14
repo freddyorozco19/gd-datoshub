@@ -705,11 +705,12 @@
       "questionText": "En Microsoft 365 Copilot, debe usar [___] para realizar un razonamiento de varios pasos sobre datos no estructurados.",
       "translation": "",
       "options": [
-        "A. a notebook",
-        "B. the Analyst agent",
-        "C. the Researcher agent"
+        "A. un cuaderno",
+        "B. Chat",
+        "C. el agente Analyst",
+        "D. el agente Researcher"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "The Researcher agent is designed for complex, multi-step research and deep reasoning across work content and web sources. The Analyst agent is intended for structured data analysis, such as spreadsheets, CSV files, and databases.",
       "learnMore": [
         {
