@@ -734,7 +734,7 @@
         "B. eDiscovery",
         "C. Insider Risk Management"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Microsoft Purview eDiscovery supports searching Microsoft 365 email and other content locations for relevant content using keywords and conditions.",
       "learnMore": [
         {
@@ -2093,7 +2093,7 @@
         "C. Information Barriers",
         "D. Information Protection"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Microsoft Purview DSPM for AI monitors AI use and detects risky prompts and responses, including interactions involving sensitive information in Microsoft 365 Copilot.",
       "learnMore": [
         {
