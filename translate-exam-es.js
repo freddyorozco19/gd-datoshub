@@ -38,7 +38,8 @@ async function translateText(page, text) {
   // Extraer el texto traducido
   const result = await page.evaluate(() => {
     const el = document.querySelector('.ryNqvb') || document.querySelector('.lRu31');
-    return el ? el.innerText.trim() : '';
+    const full = document.querySelector('.HwtZe') || el;
+    return full ? full.innerText.trim() : '';
   });
 
   return result.trim() || text;
@@ -54,13 +55,18 @@ async function translateQuestion(page, q) {
   const iText        = push(q.questionText);
   const iOpts        = (q.options || []).map(o => push(o));
   const caRaw        = (q.correctAnswer || '').trim();
-  const iCa          = /^[A-E]{1,5}$/.test(caRaw) ? -1 : push(q.correctAnswer);
+  const iCa          = /^[A-E]{1,5}$/.test(caRaw) || q.statements?.length ? -1 : push(q.correctAnswer);
   const iExpl        = push(q.explanation);
   const iStmts       = (q.statements || []).map(s => push(s.text));
 
   const block      = parts.join(BATCH_SEP);
   const translated = await translateText(page, block);
-  const tParts     = translated.split(/\n?⬥⬥⬥\n?/);
+  let tParts       = translated.split(/\s*⬥⬥⬥\s*/);
+  // Si Google alteró los separadores, se traduce cada parte por separado
+  if (tParts.length !== parts.length) {
+    tParts = [];
+    for (const p of parts) tParts.push(await translateText(page, p));
+  }
   const get        = i => i < 0 ? '' : (tParts[i] || '').trim() || parts[i];
 
   const result = { ...q };
