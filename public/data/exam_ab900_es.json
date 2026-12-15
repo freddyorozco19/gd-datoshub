@@ -8,13 +8,13 @@
       "questionText": "Puede utilizar [___] para revisar indicadores de amenazas correlacionados entre incidentes de correo electrónico, identidad y dispositivo en una sola vista.",
       "translation": "",
       "options": [
-        "A. Microsoft Defender for Office 365",
+        "A. Microsoft Defender para Office 365",
         "B. Microsoft Defender XDR",
-        "C. Microsoft Purview Compliance Manager",
-        "D. Microsoft Purview Data Loss Prevention"
+        "C. Administrador de cumplimiento de competencia de Microsoft",
+        "D. Prevención de pérdida de datos de Microsoft Purview"
       ],
       "correctAnswer": "B",
-      "explanation": "Microsoft Defender XDR correlates security alerts and events from across the organization into unified incidents, providing investigation context spanning email, identities, and endpoints/devices.",
+      "explanation": "Microsoft Defender XDR correlaciona alertas y eventos de seguridad de toda la organización en incidentes unificados, proporcionando un contexto de investigación que abarca correo electrónico, identidades y puntos finales/dispositivos.",
       "learnMore": [
         {
           "text": "Microsoft Defender XDR in the Microsoft Defender portal",
@@ -26,16 +26,16 @@
     },
     {
       "number": "2",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. Crea un grupo de seguridad denominado Grupo1 y le asigna al grupo una licencia de Microsoft 365 E3. Descubre que un usuario llamado Usuario1 no tiene acceso a las funciones de Microsoft 365 E3. Debe asegurarse de que el Usuario1 pueda acceder a todas las funciones de Microsoft 365 E3. ¿Qué dos acciones puedes tomar? Cada respuesta correcta proporciona una solución completa. NOTA: Cada selección correcta vale un punto. Elige dos",
       "translation": "",
       "options": [
         "A. Agregue Usuario1 al Grupo1.",
-        "B. Assign a Conditional Access policy to Group1.",
-        "C. Assign a Conditional Access policy to User1.",
-        "D. Assign a license to User1."
+        "B. Asigne una política de acceso condicional al Grupo1.",
+        "C. Asignar una política de acceso condicional al Usuario1.",
+        "D. Asignar una licencia al Usuario1."
       ],
       "correctAnswer": "AD",
-      "explanation": "Group-based licensing assigns the group’s product licenses to its members, so adding User1 to Group1 provides the Microsoft 365 E3 license. A Microsoft 365 E3 license can alternatively be assigned directly to User1. Conditional Access policies govern the conditions under which access is allowed and do not grant product-license entitlements.",
+      "explanation": "Las licencias basadas en grupos asignan las licencias de productos del grupo a sus miembros, por lo que agregar Usuario1 al Grupo1 proporciona la licencia de Microsoft 365 E3. Como alternativa, se puede asignar una licencia de Microsoft 365 E3 directamente al Usuario1. Las políticas de acceso condicional rigen las condiciones bajo las cuales se permite el acceso y no otorgan derechos de licencia de producto.",
       "learnMore": [
         {
           "text": "Assign or unassign licenses to a group in the Microsoft 365 admin center",
@@ -51,16 +51,16 @@
     },
     {
       "number": "3",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365 que incluye un usuario denominado Usuario1.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365 que incluye un usuario denominado Usuario1. El usuario1 tiene la intención de dejar la empresa en dos semanas. Debe capturar la actividad del Usuario1 para determinar si el usuario está extrayendo datos. ¿Qué solución de Microsoft Purview debería utilizar?",
       "translation": "",
       "options": [
         "A. Cumplimiento de las comunicaciones",
-        "B. Data Security Posture Management",
-        "C. Insider Risk Management",
-        "D. Data Lifecycle Management"
+        "B. Gestión de la postura de seguridad de los datos",
+        "C. Gestión de riesgos internos",
+        "D. Gestión del ciclo de vida de los datos"
       ],
       "correctAnswer": "C",
-      "explanation": "Microsoft Purview Insider Risk Management detects, investigates, and helps mitigate risky insider activity. Its Data theft by departing users policy template detects suspicious activity associated with potential data theft or exfiltration by users who are leaving the organization. Microsoft Learn: Insider Risk Management",
+      "explanation": "Microsoft Purview Insider Risk Management detecta, investiga y ayuda a mitigar la actividad interna de riesgo. Su plantilla de política de robo de datos por parte de usuarios salientes detecta actividades sospechosas asociadas con posibles robos o exfiltración de datos por parte de usuarios que abandonan la organización. Microsoft Learn: Gestión de riesgos internos",
       "learnMore": [
         {
           "text": "Microsoft Learn: Insider Risk Management",
@@ -75,13 +75,13 @@
       "questionText": "Políticas de acceso condicional [___]",
       "translation": "",
       "options": [
-        "A. are configured by using the Microsoft Defender portal.",
-        "B. are applied only to on-premises resources.",
-        "C. provide control over how users can access cloud apps.",
-        "D. require a Microsoft Exchange mailbox."
+        "A. se configuran mediante el portal de Microsoft Defender.",
+        "B. se aplican solo a recursos locales.",
+        "C. proporcionar control sobre cómo los usuarios pueden acceder a las aplicaciones en la nube.",
+        "D. requiere un buzón de correo de Microsoft Exchange."
       ],
       "correctAnswer": "C",
-      "explanation": "Microsoft Entra Conditional Access evaluates access signals and enforces access controls for cloud applications. Policies are configured in the Microsoft Entra admin center and do not depend on an Exchange mailbox.",
+      "explanation": "Microsoft Entra Conditional Access evalúa las señales de acceso y aplica controles de acceso para aplicaciones en la nube. Las políticas se configuran en el centro de administración de Microsoft Entra y no dependen de un buzón de Exchange.",
       "learnMore": [
         {
           "text": "Microsoft Entra Conditional Access overview",
@@ -94,7 +94,7 @@
     {
       "number": "5",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "Yes, No, Yes",
@@ -112,7 +112,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Microsoft 365 Copilot recognizes and uses Purview sensitivity labels, and it honors the user’s existing access permissions when grounding responses. Purview DLP policies can restrict sensitive content in Copilot grounding and interactions, so Copilot does not ignore them.",
+      "explanation": "Microsoft 365 Copilot reconoce y utiliza etiquetas de confidencialidad de Purview y respeta los permisos de acceso existentes del usuario al fundamentar las respuestas. Las políticas de Purview DLP pueden restringir el contenido confidencial en la conexión a tierra y las interacciones de Copilot, por lo que Copilot no las ignora.",
       "learnMore": [
         {
           "text": "Learn about sensitivity labels",
@@ -128,16 +128,16 @@
     },
     {
       "number": "6",
-      "questionText": "Debe crear un agente Copilot de Microsoft 365 que pueda generar gráficos y visualizaciones a partir de un libro de Microsoft Excel.",
+      "questionText": "Necesita crear un agente Copilot de Microsoft 365 que pueda generar gráficos y visualizaciones a partir de un libro de Microsoft Excel. ¿Qué deberías configurar para el agente?",
       "translation": "",
       "options": [
         "A. la capacidad del generador de imágenes",
-        "B. the Scrum Assistant template",
-        "C. the Customer Insights Assistant template",
-        "D. the code interpreter capability"
+        "B. la plantilla del Asistente Scrum",
+        "C. la plantilla Asistente de Customer Insights",
+        "D. la capacidad de intérprete de código"
       ],
       "correctAnswer": "D",
-      "explanation": "The code interpreter capability enables a Microsoft 365 Copilot agent to analyze Excel data and create graphs, charts, and other data visualizations using generated Python code in a sandboxed environment.",
+      "explanation": "La capacidad de intérprete de código permite que un agente Copilot de Microsoft 365 analice datos de Excel y cree gráficos, cuadros y otras visualizaciones de datos utilizando código Python generado en un entorno de espacio aislado.",
       "learnMore": [
         {
           "text": "Code Interpreter Capability for Declarative Agents for Microsoft 365 Copilot",
@@ -150,7 +150,7 @@
     {
       "number": "7",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación a continuación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación a continuación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "Yes, Yes, No",
@@ -168,7 +168,7 @@
           "answer": "No"
         }
       ],
-      "explanation": "Microsoft Purview DSPM for AI delivers insights and analytics for AI activity, including supported third-party AI sites such as ChatGPT and Microsoft 365 Copilot. DSPM for AI provides visibility, recommendations, and integration with Purview controls; it does not control whether users can access Microsoft 365 Copilot.",
+      "explanation": "Microsoft Purview DSPM para IA ofrece información y análisis para la actividad de IA, incluidos sitios de IA de terceros compatibles, como ChatGPT y Microsoft 365 Copilot. DSPM para IA proporciona visibilidad, recomendaciones e integración con los controles de Purview; no controla si los usuarios pueden acceder a Microsoft 365 Copilot.",
       "learnMore": [
         {
           "text": "Learn about Microsoft Purview Data Security Posture Management for AI",
@@ -184,16 +184,16 @@
     },
     {
       "number": "8",
-      "questionText": "Su empresa utiliza políticas de prevención de pérdida de datos (DLP) de Microsoft Purview.",
+      "questionText": "Su empresa utiliza políticas de prevención de pérdida de datos (DLP) de Microsoft Purview. Un usuario llamado Usuario1 comparte información confidencial con un usuario externo mediante Microsoft Teams. Debe identificar el contenido confidencial que se compartió. ¿Qué debería utilizar en el portal de Microsoft Purview?",
       "translation": "",
       "options": [
         "A. Diagnóstico",
-        "B. Data explorer",
-        "C. Content explorer",
-        "D. Activity explorer"
+        "B. Explorador de datos",
+        "C. Explorador de contenidos",
+        "D. Explorador de actividades"
       ],
       "correctAnswer": "D",
-      "explanation": "Activity explorer collects DLP policy match events from workloads including Teams chat and channels, so an administrator can drill into the specific external-sharing incident to see who shared what, when, where, and which sensitive information type triggered the match. Content explorer instead shows a current snapshot of items already carrying a label or sensitive information type across data stores, rather than a record of a specific past sharing event.",
+      "explanation": "El explorador de actividades recopila eventos de coincidencia de políticas de DLP de cargas de trabajo, incluidos el chat y los canales de Teams, para que un administrador pueda profundizar en el incidente de intercambio externo específico para ver quién compartió qué, cuándo, dónde y qué tipo de información confidencial desencadenó la coincidencia. En cambio, el explorador de contenido muestra una instantánea actual de los elementos que ya llevan una etiqueta o un tipo de información confidencial en los almacenes de datos, en lugar de un registro de un evento compartido anterior específico.",
       "learnMore": [
         {
           "text": "Get started with Activity explorer",
@@ -209,7 +209,7 @@
       "translation": "",
       "options": [],
       "correctAnswer": "site.",
-      "explanation": "The SharePoint admin center is used to create and manage SharePoint sites. It is not used to create servers, users, or Microsoft 365 roles.",
+      "explanation": "El centro de administración de SharePoint se utiliza para crear y administrar sitios de SharePoint. No se utiliza para crear servidores, usuarios o roles de Microsoft 365.",
       "learnMore": [
         {
           "text": "Manage sites in the SharePoint admin center",
@@ -239,12 +239,12 @@
       "translation": "",
       "options": [
         "A. un visitante del sitio de",
-        "B. a site owner of",
-        "C. a site member of",
-        "D. prevented from accessing"
+        "B. propietario de un sitio de",
+        "C. un miembro del sitio de",
+        "D. impedido el acceso"
       ],
       "correctAnswer": "C",
-      "explanation": "“Everyone except external users” automatically includes internal users in the organization. Because that principal is a member of Site1’s Site members group, User1 receives the members group’s Edit access.",
+      "explanation": "\"Todos excepto los usuarios externos\" incluye automáticamente a los usuarios internos de la organización. Debido a que ese director es miembro del grupo de miembros del sitio del Sitio1, el Usuario1 recibe el acceso de edición del grupo de miembros.",
       "learnMore": [
         {
           "text": "Default SharePoint groups",
@@ -258,7 +258,7 @@
           "inOption": false
         }
       ],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "11",
@@ -267,12 +267,12 @@
       "translation": "",
       "options": [
         "A. No caducar las contraseñas",
-        "B. Use least privileged administrative roles",
-        "C. Enable policy to block legacy authentication",
-        "D. Require multifactor authentication for administrative roles"
+        "B. Utilice roles administrativos con menos privilegios",
+        "C. Habilitar política para bloquear la autenticación heredada",
+        "D. Requerir autenticación multifactor para roles administrativos"
       ],
       "correctAnswer": "D",
-      "explanation": "Microsoft Entra Secure Score recommendations contribute only their unachieved points. Requiring multifactor authentication for administrative roles has 0 of 10 points achieved, so resolving it adds up to 10 points. Blocking legacy authentication has only 7.27 points remaining, while the other two recommendations are already fully achieved.",
+      "explanation": "Las recomendaciones de Microsoft Entra Secure Score contribuyen sólo con los puntos no obtenidos. Requerir autenticación multifactor para roles administrativos tiene 0 de 10 puntos logrados, por lo que resolverlo suma 10 puntos. Al bloqueo de la autenticación heredada solo le quedan 7,27 puntos, mientras que las otras dos recomendaciones ya se han cumplido en su totalidad.",
       "learnMore": [],
       "images": [
         {
@@ -285,24 +285,24 @@
     },
     {
       "number": "12",
-      "questionText": "Estás revisando las políticas de seguridad de tu empresa como parte de una estrategia de Confianza Cero.",
+      "questionText": "Estás revisando las políticas de seguridad de tu empresa como parte de una estrategia de Confianza Cero. ¿Qué afirmación describe con precisión los principios de Confianza Cero?",
       "translation": "",
       "options": [
         "R. Zero Trust mejora la experiencia del usuario al minimizar las solicitudes de autenticación.",
-        "B. Zero Trust assumes breach and verifies each request.",
-        "C. Zero Trust treats all requests from your corporate network as trustworthy.",
-        "D. Zero Trust removes the need to regularly review and adjust access permissions."
+        "B. Zero Trust asume el incumplimiento y verifica cada solicitud.",
+        "C. Zero Trust trata todas las solicitudes de su red corporativa como confiables.",
+        "D. Zero Trust elimina la necesidad de revisar y ajustar periódicamente los permisos de acceso."
       ],
       "correctAnswer": "B",
-      "explanation": "Zero Trust rests on three principles: verify explicitly, use least-privileged access, and assume breach, so every request is authenticated and authorized rather than trusted by default. Treating traffic from the corporate network as inherently trustworthy or reducing authentication prompts and access reviews runs counter to this model.",
+      "explanation": "Zero Trust se basa en tres principios: verificar explícitamente, utilizar acceso con privilegios mínimos y asumir una infracción, de modo que cada solicitud se autentique y autorice en lugar de ser confiable de forma predeterminada. Tratar el tráfico de la red corporativa como inherentemente confiable o reducir las solicitudes de autenticación y las revisiones de acceso va en contra de este modelo.",
       "learnMore": [],
       "images": [],
-      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsof"
     },
     {
       "number": "13",
       "questionType": "multi-dropdown",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. Debe utilizar Microsoft Purview para satisfacer estos requisitos: Descubrir y clasificar datos confidenciales en múltiples plataformas. Bloquee a los usuarios para que no compartan propiedad intelectual con usuarios externos. ¿Qué solución de Microsoft Purview debería utilizar para cada requisito?",
       "translation": "",
       "options": [],
       "correctAnswer": "Information Protection, Data Loss Prevention",
@@ -322,7 +322,7 @@
         "Information Protection",
         "Insider Risk Management"
       ],
-      "explanation": "Microsoft Purview Information Protection discovers and classifies sensitive information across the organization. Microsoft Purview Data Loss Prevention uses policies to prevent prohibited sharing, including sharing sensitive items with external users.",
+      "explanation": "Microsoft Purview Information Protection descubre y clasifica información confidencial en toda la organización. Microsoft Purview Data Loss Prevention utiliza políticas para evitar el uso compartido prohibido, incluido el intercambio de elementos confidenciales con usuarios externos.",
       "learnMore": [
         {
           "text": "Microsoft Purview Information Protection",
@@ -334,21 +334,21 @@
         }
       ],
       "images": [],
-      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsof"
     },
     {
       "number": "14",
       "questionType": "mc",
-      "questionText": "Tiene un sitio de Microsoft SharePoint, como se muestra en la siguiente exposición.",
+      "questionText": "Tiene un sitio de Microsoft SharePoint, como se muestra en la siguiente exposición. Necesita ver la configuración de SLabel1. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. el portal de Microsoft Defender",
-        "B. the SharePoint admin center",
-        "C. the Microsoft 365 admin center",
-        "D. the Microsoft Purview portal"
+        "B. el centro de administración de SharePoint",
+        "C. el centro de administración de Microsoft 365",
+        "D. el portal Microsoft Purview"
       ],
       "correctAnswer": "D",
-      "explanation": "Sensitivity-label configuration is managed in the Microsoft Purview portal, under Information Protection > Sensitivity labels. The label list there lets administrators open a label and view its configured settings; SharePoint only displays the label assigned to the document.",
+      "explanation": "La configuración de las etiquetas de confidencialidad se administra en el portal de Microsoft Purview, en Protección de la información > Etiquetas de confidencialidad. La lista de etiquetas allí permite a los administradores abrir una etiqueta y ver sus ajustes configurados; SharePoint solo muestra la etiqueta asignada al documento.",
       "learnMore": [
         {
           "text": "Learn about sensitivity labels",
@@ -367,19 +367,19 @@
           "optionLetter": null
         }
       ],
-      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsof"
     },
     {
       "number": "15",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. Debe asignar una licencia a un usuario. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. el portal Microsoft Purview",
-        "B. the Microsoft 365 admin center",
-        "C. the Microsoft Teams admin center"
+        "B. el centro de administración de Microsoft 365",
+        "C. el centro de administración de Microsoft Teams"
       ],
       "correctAnswer": "B",
-      "explanation": "The Microsoft 365 admin center is used to assign or remove Microsoft 365 licenses for users, including through the Active users and Licenses pages.",
+      "explanation": "El centro de administración de Microsoft 365 se utiliza para asignar o eliminar licencias de Microsoft 365 para los usuarios, incluso a través de las páginas Usuarios activos y Licencias.",
       "learnMore": [
         {
           "text": "Assign or unassign licenses for users in the Microsoft 365 admin center",
@@ -387,12 +387,12 @@
         }
       ],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "16",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "Yes, Yes, No",
@@ -410,7 +410,7 @@
           "answer": "No"
         }
       ],
-      "explanation": "Communication Compliance detects inappropriate, abusive, and offensive text in Teams communications and can analyze Microsoft 365 Copilot prompts and responses for inappropriate or risky interactions. Retaining email for a fixed 10-year period requires Microsoft Purview retention policies or retention labels, rather than a Communication Compliance policy.",
+      "explanation": "El Cumplimiento de la comunicación detecta texto inapropiado, abusivo y ofensivo en las comunicaciones de Teams y puede analizar las indicaciones y respuestas de Microsoft 365 Copilot en busca de interacciones inapropiadas o riesgosas. Conservar el correo electrónico durante un período fijo de 10 años requiere políticas de retención o etiquetas de retención de Microsoft Purview, en lugar de una política de Cumplimiento de comunicaciones.",
       "learnMore": [
         {
           "text": "Learn about Communication Compliance",
@@ -422,12 +422,12 @@
         }
       ],
       "images": [],
-      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsof"
     },
     {
       "number": "17",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "Yes, Yes, No",
@@ -437,7 +437,7 @@
           "answer": "Yes"
         },
         {
-          "text": "Microsoft Defender for Identity monitorea las identidades en los dominios de Active Directory.",
+          "text": "Microsoft Defender for Identity supervisa las identidades en los dominios de Active Directory.",
           "answer": "Yes"
         },
         {
@@ -445,7 +445,7 @@
           "answer": "No"
         }
       ],
-      "explanation": "Microsoft Defender for Office 365 protects email and collaboration workloads against phishing and malware. Microsoft Defender for Identity provides monitoring and detection for identities in Active Directory environments. Defender Vulnerability Management focuses on discovering, assessing, prioritizing, and remediating vulnerabilities across organizational assets; SaaS application protection is a Microsoft Defender for Cloud Apps capability.",
+      "explanation": "Microsoft Defender para Office 365 protege las cargas de trabajo de colaboración y correo electrónico contra el phishing y el malware. Microsoft Defender for Identity proporciona supervisión y detección de identidades en entornos de Active Directory. Defender Vulnerability Management se centra en descubrir, evaluar, priorizar y remediar vulnerabilidades en todos los activos de la organización; La protección de aplicaciones SaaS es una capacidad de Microsoft Defender para aplicaciones en la nube.",
       "learnMore": [
         {
           "text": "Why do I need Microsoft Defender for Office 365?",
@@ -457,51 +457,51 @@
         }
       ],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "18",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. Descubre que algunos usuarios no pueden iniciar sesión en Microsoft 365. Debe ver los intentos fallidos de inicio de sesión en Microsoft 365. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. el portal de Microsoft Defender",
-        "B. the Microsoft Entra admin center",
-        "C. the Microsoft Purview portal",
-        "D. the Microsoft 365 admin center"
+        "B. el centro de administración de Microsoft Entra",
+        "C. el portal Microsoft Purview",
+        "D. el centro de administración de Microsoft 365"
       ],
       "correctAnswer": "B",
-      "explanation": "Failed sign-in attempts are logged in Microsoft Entra (formerly Azure AD) admin center, accessible via the Identity > Monitoring & health > Sign-in logs path or via individual user sign-in logs. These logs show authentication failures, multi-factor authentication failures, and other sign-in issues. Other admin centers (Microsoft 365, Defender, Purview) do not provide detailed sign-in diagnostics.",
+      "explanation": "Los intentos fallidos de inicio de sesión se registran en el centro de administración de Microsoft Entra (anteriormente Azure AD), al que se puede acceder a través de Identidad > Monitoreo y salud > Ruta de registros de inicio de sesión o mediante registros de inicio de sesión de usuarios individuales. Estos registros muestran fallas de autenticación, fallas de autenticación multifactor y otros problemas de inicio de sesión. Otros centros de administración (Microsoft 365, Defender, Purview) no proporcionan diagnósticos de inicio de sesión detallados.",
       "learnMore": [],
       "images": [],
       "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
     },
     {
       "number": "19",
-      "questionText": "Un usuario llamado Usuario1 es responsable de los informes de ventas trimestrales.",
+      "questionText": "Un usuario llamado Usuario1 es responsable de los informes de ventas trimestrales. El usuario1 necesita identificar tendencias de rendimiento, generar información visual y crear un resumen de anomalías en varios archivos que contienen varios conjuntos de datos. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. el agente analista en Microsoft 365 Copilot",
-        "B. the Researcher agent in Microsoft 365 Copilot",
-        "C. Microsoft 365 Copilot Search",
-        "D. Copilot in Excel"
+        "B. el agente investigador en Microsoft 365 Copilot",
+        "C. Búsqueda de copiloto de Microsoft 365",
+        "D. Copiloto en Excel"
       ],
       "correctAnswer": "A",
-      "explanation": "The Analyst agent in Microsoft 365 Copilot is specifically designed to work across multiple data files simultaneously, performing advanced data analysis including trend identification, generating charts and visual insights automatically, surfacing anomalies and patterns, and producing written summaries of findings. This directly matches the stated requirements for identifying performance trends, generating visual insights, and summarizing anomalies across multiple datasets.",
+      "explanation": "El agente analista en Microsoft 365 Copilot está diseñado específicamente para trabajar en múltiples archivos de datos simultáneamente, realizando análisis de datos avanzados que incluyen identificación de tendencias, generando gráficos e información visual automáticamente, detectando anomalías y patrones, y produciendo resúmenes escritos de los hallazgos. Esto coincide directamente con los requisitos establecidos para identificar tendencias de rendimiento, generar información visual y resumir anomalías en múltiples conjuntos de datos.",
       "learnMore": [],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "20",
       "questionText": "Las etiquetas de confidencialidad de Microsoft Purview se pueden aplicar a [___]",
       "translation": "",
       "options": [
-        "A. Azure Blob Storage.",
+        "A. Almacenamiento de blobs de Azure.",
         "B. Conversaciones de Microsoft 365 Copilot.",
         "C. Sitios de Microsoft SharePoint."
       ],
       "correctAnswer": "C",
-      "explanation": "Microsoft Purview sensitivity labels support SharePoint sites as protected containers, where the label can govern settings such as access and external sharing.",
+      "explanation": "Las etiquetas de confidencialidad de Microsoft Purview admiten sitios de SharePoint como contenedores protegidos, donde la etiqueta puede controlar configuraciones como el acceso y el uso compartido externo.",
       "learnMore": [
         {
           "text": "Use sensitivity labels to protect collaborative workspaces (groups and sites)",
@@ -514,7 +514,7 @@
     {
       "number": "21",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación a continuación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación a continuación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "Yes, Yes, No",
@@ -532,7 +532,7 @@
           "answer": "No"
         }
       ],
-      "explanation": "Sensitivity labels can protect SharePoint sites through the Groups & sites scope and can be applied to email messages through the Emails scope. They are not applied to Windows devices themselves; Windows integration enables labeling supported files, not the device.",
+      "explanation": "Las etiquetas de confidencialidad pueden proteger los sitios de SharePoint a través del alcance de Grupos y sitios y se pueden aplicar a mensajes de correo electrónico a través del alcance de Correos electrónicos. No se aplican a los propios dispositivos Windows; La integración de Windows permite etiquetar archivos compatibles, no el dispositivo.",
       "learnMore": [
         {
           "text": "Learn about sensitivity labels",
@@ -548,16 +548,16 @@
     },
     {
       "number": "22",
-      "questionText": "Utiliza el copiloto de Microsoft 365.",
+      "questionText": "Utiliza el copiloto de Microsoft 365. Debe programar un aviso para que se ejecute a medianoche. ¿Qué tarea debería incluir en su solución?",
       "translation": "",
       "options": [
         "A. Crear un agente.",
-        "B. Create a notebook.",
-        "C. Run the prompt.",
-        "D. Save the prompt."
+        "B. Crea un cuaderno.",
+        "C. Ejecute el mensaje.",
+        "D. Guarde el mensaje."
       ],
       "correctAnswer": "C",
-      "explanation": "Scheduling a prompt in Microsoft 365 Copilot requires first submitting the prompt and receiving a response; only then does the \"Schedule this prompt\" option appear, letting you set its recurrence, including a midnight run time. Saving a prompt, creating an agent, or building a notebook does not by itself surface the scheduling option.",
+      "explanation": "Programar un mensaje en Microsoft 365 Copilot requiere primero enviar el mensaje y recibir una respuesta; sólo entonces aparece la opción \"Programar este mensaje\", que le permite establecer su periodicidad, incluido un tiempo de ejecución a medianoche. Guardar un mensaje, crear un agente o crear un cuaderno no muestra por sí solo la opción de programación.",
       "learnMore": [
         {
           "text": "Schedule your most used Copilot prompts",
@@ -570,7 +570,7 @@
     {
       "number": "23",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "No, Yes, Yes",
@@ -588,7 +588,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Only one assigned Microsoft 365 Copilot license is required for SharePoint administrators to receive the applicable SAM capabilities; licenses are not required for every user. SAM can use Restricted Content Discovery or Restricted Access Control to keep site content from surfacing in Copilot or limit access to an allowed group. Organizations without Copilot can obtain SAM through a standalone license.",
+      "explanation": "Solo se requiere una licencia de Microsoft 365 Copilot asignada para que los administradores de SharePoint reciban las capacidades SAM aplicables; No se requieren licencias para todos los usuarios. SAM puede utilizar la detección de contenido restringido o el control de acceso restringido para evitar que el contenido del sitio aparezca en Copilot o limitar el acceso a un grupo permitido. Las organizaciones sin Copilot pueden obtener SAM mediante una licencia independiente.",
       "learnMore": [
         {
           "text": "SharePoint Advanced Management overview",
@@ -605,7 +605,7 @@
     {
       "number": "24",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "Yes, Yes, No",
@@ -623,7 +623,7 @@
           "answer": "No"
         }
       ],
-      "explanation": "Microsoft Entra security groups can be assigned access to directory resources, applications, and services. Security groups also support group-based Microsoft 365 license assignment. Exchange mailbox permissions require an Exchange-recognized, mail-enabled security group or another supported Exchange recipient; a standard Microsoft Entra security group alone does not meet that requirement.",
+      "explanation": "A los grupos de seguridad de Microsoft Entra se les puede asignar acceso a recursos, aplicaciones y servicios del directorio. Los grupos de seguridad también admiten la asignación de licencias de Microsoft 365 basada en grupos. Los permisos del buzón de Exchange requieren un grupo de seguridad habilitado para correo reconocido por Exchange u otro destinatario de Exchange compatible; un grupo de seguridad estándar de Microsoft Entra por sí solo no cumple con ese requisito.",
       "learnMore": [
         {
           "text": "Learn about Microsoft Entra groups, membership, and access",
@@ -644,12 +644,12 @@
       "translation": "",
       "options": [
         "A. OTP de correo electrónico",
-        "B. the Microsoft Authenticator app",
-        "C. SMS",
-        "D. a Temporary Access Pass"
+        "B. la aplicación Microsoft Authenticator",
+        "C SMS",
+        "D. un pase de acceso temporal"
       ],
       "correctAnswer": "B",
-      "explanation": "Number matching requires the user to enter the number displayed during sign-in into the Microsoft Authenticator approval prompt. It is an Authenticator push-notification MFA method.",
+      "explanation": "La coincidencia de números requiere que el usuario ingrese el número que se muestra durante el inicio de sesión en la solicitud de aprobación de Microsoft Authenticator. Es un método MFA de notificación push del Autenticador.",
       "learnMore": [
         {
           "text": "How number matching works in MFA push notifications for Authenticator",
@@ -668,7 +668,7 @@
     {
       "number": "26",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación a continuación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación a continuación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "No, Yes, Yes",
@@ -686,7 +686,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Zero Trust is a security strategy that can be implemented across cloud and on-premises environments; it is not contingent on an Azure subscription. Microsoft explicitly states that Zero Trust is a strategy rather than a product or service. The Microsoft 365 admin center provides the advanced deployment guide to set up the Microsoft Zero Trust security model for an organization.",
+      "explanation": "Zero Trust es una estrategia de seguridad que se puede implementar en entornos locales y en la nube; no depende de una suscripción a Azure. Microsoft afirma explícitamente que Zero Trust es una estrategia más que un producto o servicio. El centro de administración de Microsoft 365 proporciona la guía de implementación avanzada para configurar el modelo de seguridad Microsoft Zero Trust para una organización.",
       "learnMore": [
         {
           "text": "What is Zero Trust?",
@@ -706,12 +706,12 @@
       "translation": "",
       "options": [
         "A. un cuaderno",
-        "B. Chat",
-        "C. el agente Analyst",
-        "D. el agente Researcher"
+        "B. Charla",
+        "C. el agente analista",
+        "D. el agente investigador"
       ],
       "correctAnswer": "D",
-      "explanation": "The Researcher agent is designed for complex, multi-step research and deep reasoning across work content and web sources. The Analyst agent is intended for structured data analysis, such as spreadsheets, CSV files, and databases.",
+      "explanation": "El agente investigador está diseñado para investigaciones complejas de varios pasos y razonamiento profundo en contenidos de trabajo y fuentes web. El agente analista está diseñado para el análisis de datos estructurados, como hojas de cálculo, archivos CSV y bases de datos.",
       "learnMore": [
         {
           "text": "Get started with Researcher in Microsoft 365 Copilot",
@@ -736,7 +736,7 @@
         "D. Gestión de riesgos internos"
       ],
       "correctAnswer": "C",
-      "explanation": "Microsoft Purview eDiscovery supports searching Microsoft 365 email and other content locations for relevant content using keywords and conditions.",
+      "explanation": "Microsoft Purview eDiscovery admite la búsqueda de contenido relevante en el correo electrónico de Microsoft 365 y otras ubicaciones de contenido mediante palabras clave y condiciones.",
       "learnMore": [
         {
           "text": "Microsoft Purview eDiscovery search",
@@ -748,32 +748,32 @@
     },
     {
       "number": "29",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. Debe generar un informe que muestre los permisos y los enlaces activos para compartir del contenido almacenado en las cuentas de Microsoft OneDrive. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. Auditoría en el portal de Microsoft Defender",
-        "B. Reports in the Microsoft 365 admin center",
-        "C. Data access governance in the SharePoint admin center",
-        "D. eDiscovery in the Microsoft Purview portal"
+        "B. Informes en el centro de administración de Microsoft 365",
+        "C. Gobernanza del acceso a datos en el centro de administración de SharePoint",
+        "D. eDiscovery en el portal de Microsoft Purview"
       ],
       "correctAnswer": "C",
-      "explanation": "Data access governance in the SharePoint admin center provides comprehensive visibility into file permissions and active sharing links across OneDrive and SharePoint. It reports on external sharing, permission assignments, and overshared content, enabling compliance audits. Audit logs, general reports, and eDiscovery serve different purposes but lack the integrated permissions and sharing-link visibility.",
+      "explanation": "La gobernanza del acceso a datos en el centro de administración de SharePoint proporciona visibilidad integral de los permisos de archivos y los vínculos para compartir activos en OneDrive y SharePoint. Informa sobre el intercambio externo, las asignaciones de permisos y el contenido compartido en exceso, lo que permite realizar auditorías de cumplimiento. Los registros de auditoría, los informes generales y el descubrimiento electrónico tienen diferentes propósitos, pero carecen de permisos integrados y visibilidad de enlaces para compartir.",
       "learnMore": [],
       "images": [],
       "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "30",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365 E5.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365 E5. Debe asegurarse de que un servicio en la nube de terceros pueda autenticarse con Microsoft Entra. ¿Qué deberías configurar?",
       "translation": "",
       "options": [
         "A. un conector de Microsoft 365 Copilot",
-        "B. multifactor authentication (MFA)",
-        "C. a Conditional Access policy",
-        "D. an app registration"
+        "B. autenticación multifactor (MFA)",
+        "C. una política de acceso condicional",
+        "D. un registro de aplicación"
       ],
       "correctAnswer": "D",
-      "explanation": "An app registration establishes the service's application identity and trust relationship with Microsoft Entra, enabling it to authenticate by using configured application credentials and permissions.",
+      "explanation": "El registro de una aplicación establece la identidad de la aplicación del servicio y la relación de confianza con Microsoft Entra, lo que le permite autenticarse mediante permisos y credenciales de aplicación configurados.",
       "learnMore": [
         {
           "text": "Register an application with the Microsoft identity platform",
@@ -789,32 +789,32 @@
     },
     {
       "number": "31",
-      "questionText": "Su empresa tiene una política de cumplimiento escrita que exige que todos los correos electrónicos se conserven durante siete años y luego se eliminen permanentemente.",
+      "questionText": "Su empresa tiene una política de cumplimiento escrita que exige que todos los correos electrónicos se conserven durante siete años y luego se eliminen permanentemente. ¿Qué solución de Microsoft Purview debería utilizar?",
       "translation": "",
       "options": [
         "A. Protección de la información",
-        "B. Data Lifecycle Management",
-        "C. Data Loss Prevention",
-        "D. Insider Risk Management"
+        "B. Gestión del ciclo de vida de los datos",
+        "C. Prevención de pérdida de datos",
+        "D. Gestión de riesgos internos"
       ],
       "correctAnswer": "B",
-      "explanation": "Data Lifecycle Management in Microsoft Purview automates retention policies and deletion schedules. Administrators define retention periods (7 years in this case) and specify deletion actions that execute automatically when the retention period expires. Information Protection handles sensitivity; Data Loss Prevention prevents unauthorized sharing; Insider Risk Management detects risky user behaviors—none address automated retention and deletion.",
+      "explanation": "La administración del ciclo de vida de los datos en Microsoft Purview automatiza las políticas de retención y los programas de eliminación. Los administradores definen períodos de retención (7 años en este caso) y especifican acciones de eliminación que se ejecutan automáticamente cuando expira el período de retención. La protección de la información maneja la sensibilidad; La Prevención de pérdida de datos evita el intercambio no autorizado; Insider Risk Management detecta comportamientos riesgosos de los usuarios; ninguno aborda la retención y eliminación automática.",
       "learnMore": [],
       "images": [],
       "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "32",
-      "questionText": "Su empresa planea usar Microsoft 365 Copilot.",
+      "questionText": "Su empresa planea usar Microsoft 365 Copilot. Debe proporcionar al usuario la capacidad de usar Microsoft 365 Copilot, incluido el agente investigador y analista. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. el centro de administración de Microsoft 365",
-        "B. the Microsoft Purview portal",
-        "C. the Microsoft Entra admin center",
-        "D. the Microsoft Defender portal"
+        "B. el portal Microsoft Purview",
+        "C. el centro de administración de Microsoft Entra",
+        "D. el portal de Microsoft Defender"
       ],
       "correctAnswer": "A",
-      "explanation": "Access to Microsoft 365 Copilot and its built-in agents, including Researcher and Analyst, is granted and managed from the Microsoft 365 admin center under Copilot settings, where administrators assign licenses and control which users can use specific agents. Purview, Entra, and Defender govern data protection, identity, and security workloads rather than Copilot licensing and agent access.",
+      "explanation": "El acceso a Microsoft 365 Copilot y sus agentes integrados, incluidos Investigador y Analista, se otorga y administra desde el centro de administración de Microsoft 365 en la configuración de Copilot, donde los administradores asignan licencias y controlan qué usuarios pueden usar agentes específicos. Purview, Entra y Defender rigen las cargas de trabajo de seguridad, identidad y protección de datos en lugar de las licencias de Copilot y el acceso de los agentes.",
       "learnMore": [],
       "images": [],
       "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
@@ -824,13 +824,13 @@
       "questionText": "Desde el centro de administración de Microsoft Teams, puede [___]",
       "translation": "",
       "options": [
-        "A. assign a Teams license to a user.",
-        "B. deploy the Teams client.",
-        "C. manage a Teams Rooms device.",
-        "D. prevent users from creating teams."
+        "A. asignar una licencia de Teams a un usuario.",
+        "B. implementar el cliente de Teams.",
+        "C. administrar un dispositivo de Teams Rooms.",
+        "D. evitar que los usuarios creen equipos."
       ],
       "correctAnswer": "C",
-      "explanation": "The Microsoft Teams admin center supports device management for Teams Rooms, such as viewing device status and applying settings. License assignment is handled in Microsoft 365 administration, while restrictions on creating teams are configured through Microsoft 365 group creation settings.",
+      "explanation": "El centro de administración de Microsoft Teams admite la administración de dispositivos para Teams Rooms, como ver el estado del dispositivo y aplicar configuraciones. La asignación de licencias se maneja en la administración de Microsoft 365, mientras que las restricciones para la creación de equipos se configuran a través de la configuración de creación de grupos de Microsoft 365.",
       "learnMore": [
         {
           "text": "Manage devices in Microsoft Teams",
@@ -847,7 +847,7 @@
     {
       "number": "35",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "Yes, No, Yes",
@@ -865,7 +865,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Administrators can remove or block an individual agent organization-wide and can deploy agents to selected users or groups. The Microsoft 365 admin center governs agent access, visibility, and lifecycle; configuring an agent’s prompts is performed in the agent-authoring experience, such as Microsoft Copilot Studio.",
+      "explanation": "Los administradores pueden eliminar o bloquear un agente individual en toda la organización y pueden implementar agentes para usuarios o grupos seleccionados. El centro de administración de Microsoft 365 controla el acceso, la visibilidad y el ciclo de vida de los agentes; La configuración de las indicaciones de un agente se realiza en la experiencia de creación de agentes, como Microsoft Copilot Studio.",
       "learnMore": [
         {
           "text": "Agent Registry in the Microsoft 365 admin center",
@@ -881,16 +881,16 @@
     },
     {
       "number": "36",
-      "questionText": "Su empresa está evaluando la concesión de licencias de Microsoft 365 Copilot.",
+      "questionText": "Su empresa está evaluando la concesión de licencias de Microsoft 365 Copilot. ¿En qué escenario debería utilizar la facturación de pago por uso?",
       "translation": "",
       "options": [
         "A. para proporcionar a los usuarios acceso al asistente de IA en Copilot en Word",
-        "B. to summarize the actions in Microsoft Teams meetings",
-        "C. to generate images in premium chats",
-        "D. to make a custom agent available to unlicensed users"
+        "B. para resumir las acciones en las reuniones de Microsoft Teams",
+        "C. para generar imágenes en chats premium",
+        "D. poner un agente personalizado a disposición de usuarios sin licencia"
       ],
       "correctAnswer": "D",
-      "explanation": "Pay-as-you-go billing for Microsoft 365 Copilot allows organizations to extend Copilot capabilities to unlicensed users without purchasing full per-user licenses. This model is specifically used when making custom agents available to users who do not have a Copilot license, billing based on consumption rather than per-user licensing. The other options (Researcher agent, Teams meeting recaps, and Word editing) are included in standard Copilot licensing.",
+      "explanation": "La facturación de pago por uso para Microsoft 365 Copilot permite a las organizaciones ampliar las capacidades de Copilot a usuarios sin licencia sin comprar licencias completas por usuario. Este modelo se utiliza específicamente cuando se ponen agentes personalizados a disposición de los usuarios que no tienen una licencia de Copilot, y la facturación se basa en el consumo en lugar de en la licencia por usuario. Las otras opciones (agente investigador, resúmenes de reuniones de Teams y edición de Word) están incluidas en la licencia estándar de Copilot.",
       "learnMore": [],
       "images": [],
       "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
@@ -898,7 +898,7 @@
     {
       "number": "37",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "Yes, Yes, No",
@@ -916,7 +916,7 @@
           "answer": "No"
         }
       ],
-      "explanation": "Microsoft's own support documentation for Prompt Gallery states that from Your Prompts you can click any saved prompt to view, edit, or run it, so a saved prompt can indeed be modified in place. Prompt Gallery also lets a user share a saved prompt directly with a Microsoft Teams team. However, the sharing workflow is only exposed for prompts that already exist in Your Prompts (accessed by hovering a saved prompt and selecting the share option), so a prompt that was never saved cannot be turned into a shared link.",
+      "explanation": "La propia documentación de soporte de Microsoft para Prompt Gallery establece que desde Your Prompts puede hacer clic en cualquier mensaje guardado para verlo, editarlo o ejecutarlo, de modo que un mensaje guardado pueda modificarse en su lugar. Prompt Gallery también permite a un usuario compartir un mensaje guardado directamente con un equipo de Microsoft Teams. Sin embargo, el flujo de trabajo para compartir solo está expuesto para mensajes que ya existen en Sus mensajes (a los que se accede colocando el cursor sobre un mensaje guardado y seleccionando la opción de compartir), por lo que un mensaje que nunca se guardó no se puede convertir en un enlace compartido.",
       "learnMore": [
         {
           "text": "Save your favorite prompts to use again",
@@ -928,16 +928,16 @@
         }
       ],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "38",
       "questionType": "hotspot",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365 que incluye un sitio de Microsoft SharePoint denominado Sitio1.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365 que incluye un sitio de Microsoft SharePoint denominado Sitio1. Debe identificar los cambios que realizó un administrador del sitio en la configuración del sitio del Sitio1. ¿Qué informe debería usar en el centro de administración de SharePoint?",
       "translation": "",
       "options": [],
-      "correctAnswer": "Change history",
-      "explanation": "Change history records changes to SharePoint site settings, allowing administrators to identify modifications made by a site administrator. Select Change history.",
+      "correctAnswer": "Historial de cambios",
+      "explanation": "El historial de cambios registra los cambios en la configuración del sitio de SharePoint, lo que permite a los administradores identificar las modificaciones realizadas por un administrador del sitio. Seleccione Cambiar historial.",
       "learnMore": [],
       "images": [
         {
@@ -953,27 +953,27 @@
           "inAnswer": true
         }
       ],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "39",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365 que contiene un sitio de Microsoft SharePoint denominado Sitio1.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365 que contiene un sitio de Microsoft SharePoint denominado Sitio1. Debe evitar que los usuarios compartan el contenido del Sitio1 con usuarios externos. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. el contenido del Sitio1",
-        "B. the SharePoint admin center",
-        "C. the Microsoft 365 admin center",
-        "D. the Microsoft Entra admin center"
+        "B. el centro de administración de SharePoint",
+        "C. el centro de administración de Microsoft 365",
+        "D. el centro de administración de Microsoft Entra"
       ],
       "correctAnswer": "B",
-      "explanation": "External sharing permissions are controlled in the SharePoint admin center's Active sites section. Administrators select the target site and configure External sharing settings, restricting sharing to organization members only. These controls exist at the admin level, not at individual content or via other admin centers.",
+      "explanation": "Los permisos para compartir externos se controlan en la sección Sitios activos del centro de administración de SharePoint. Los administradores seleccionan el sitio de destino y configuran los ajustes de uso compartido externo, restringiendo el uso compartido únicamente a los miembros de la organización. Estos controles existen a nivel de administrador, no en contenido individual ni a través de otros centros de administración.",
       "learnMore": [
         "QUESTION 38",
         "39 / 88",
         "QUESTION 40"
       ],
       "images": [],
-      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsof"
     },
     {
       "number": "40",
@@ -981,28 +981,28 @@
       "translation": "",
       "options": [
         "A. un proceso para verificar si una identidad es quién o qué dice ser",
-        "B. a process to require additional authentication methods before an identity can access resources",
-        "C. a process to verify whether an identity is allowed to access a resource",
-        "D. a process to validate an identity from an external system"
+        "B. un proceso que requiera métodos de autenticación adicionales antes de que una identidad pueda acceder a los recursos",
+        "C. un proceso para verificar si una identidad tiene permiso para acceder a un recurso",
+        "D. un proceso para validar una identidad desde un sistema externo"
       ],
       "correctAnswer": "C",
-      "explanation": "Authorization determines what an authenticated user is allowed to access and do within a system. After identity is verified (authentication), authorization policies grant or deny access to specific resources. Option A describes authentication; option B describes multi-factor authentication; option D describes identity federation or external identity validation.",
+      "explanation": "La autorización determina a qué puede acceder y hacer un usuario autenticado dentro de un sistema. Una vez verificada la identidad (autenticación), las políticas de autorización otorgan o deniegan el acceso a recursos específicos. La opción A describe la autenticación; la opción B describe la autenticación multifactor; La opción D describe la federación de identidades o la validación de identidad externa.",
       "learnMore": [],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "41",
       "questionText": "Cuando necesite agregar un dominio a una suscripción de Microsoft 365, debe verificar el dominio antes del [___]",
       "translation": "",
       "options": [
-        "A. adding a public DNS record.",
-        "B. confirming your business address.",
-        "C. uploading a certificate.",
-        "D. uploading a webpage."
+        "A. agregar un registro DNS público.",
+        "B. confirmar su dirección comercial.",
+        "C. cargar un certificado.",
+        "D. cargar una página web."
       ],
       "correctAnswer": "A",
-      "explanation": "Microsoft 365 verifies that an organization controls a custom domain by checking a DNS record that it adds at the domain’s DNS host, typically a TXT record.",
+      "explanation": "Microsoft 365 verifica que una organización controle un dominio personalizado comprobando un registro DNS que agrega en el host DNS del dominio, normalmente un registro TXT.",
       "learnMore": [
         {
           "text": "Gather the information you need to create DNS records - Microsoft 365 admin",
@@ -1010,36 +1010,36 @@
         }
       ],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "42",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. A todos los usuarios se les asigna una licencia de Microsoft 365 Copilot. Debe evitar que los usuarios generen imágenes utilizando Copilot. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. el portal de Microsoft Defender",
-        "B. the Microsoft Entra admin center",
-        "C. the Microsoft Purview portal",
-        "D. the Microsoft 365 admin center"
+        "B. el centro de administración de Microsoft Entra",
+        "C. el portal Microsoft Purview",
+        "D. el centro de administración de Microsoft 365"
       ],
       "correctAnswer": "D",
-      "explanation": "Image generation is a product feature within Microsoft 365 Copilot, not a security or compliance control. Therefore, it must be managed through the Microsoft 365 admin center where administrators can enable or disable product-specific features for the organization. The Defender portal manages security threats, Entra admin center manages identity and access, and Purview handles compliance—none of which are appropriate for controlling a productivity feature like image generation.",
+      "explanation": "La generación de imágenes es una característica del producto dentro de Microsoft 365 Copilot, no un control de seguridad o cumplimiento. Por lo tanto, debe administrarse a través del centro de administración de Microsoft 365, donde los administradores pueden habilitar o deshabilitar características específicas del producto para la organización. El portal Defender gestiona las amenazas a la seguridad, el centro de administración de Entra gestiona la identidad y el acceso, y Purview gestiona el cumplimiento, ninguno de los cuales es apropiado para controlar una función de productividad como la generación de imágenes.",
       "learnMore": [],
       "images": [],
-      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsof"
     },
     {
       "number": "43",
-      "questionText": "Tiene la intención de crear un agente en la aplicación Microsoft 365 Copilot para abordar un problema empresarial.",
+      "questionText": "Tiene la intención de crear un agente en la aplicación Microsoft 365 Copilot para abordar un problema empresarial. ¿Cuáles son dos razones para crear el agente? Cada respuesta correcta proporciona una solución completa. NOTA: Cada selección correcta vale un punto. Elige dos",
       "translation": "",
       "options": [
         "R. Debe utilizar un modelo de IA personalizado.",
-        "B. You need to use a custom set of instructions that differ from those of the chat experience.",
-        "C. You need to reason over a specific website.",
-        "D. You need to group related chats into a Copilot notebook."
+        "B. Debe utilizar un conjunto personalizado de instrucciones que difieren de las de la experiencia de chat.",
+        "C. Necesita razonar sobre un sitio web específico.",
+        "D. Debe agrupar los chats relacionados en un cuaderno Copilot."
       ],
       "correctAnswer": "BC",
-      "explanation": "Microsoft 365 Copilot agents can be tailored to a business scenario by defining custom behavioral instructions and adding relevant knowledge sources. Website URLs can be configured as knowledge sources, allowing an agent to ground its responses in a specific website. Agent Builder does not provide a reason to create an agent merely to use a custom AI model or to organize related chats into a Copilot notebook.",
+      "explanation": "Los agentes de Microsoft 365 Copilot se pueden adaptar a un escenario empresarial definiendo instrucciones de comportamiento personalizadas y agregando fuentes de conocimiento relevantes. Las URL de los sitios web se pueden configurar como fuentes de conocimiento, lo que permite a un agente basar sus respuestas en un sitio web específico. Agent Builder no proporciona una razón para crear un agente simplemente para usar un modelo de IA personalizado u organizar chats relacionados en un cuaderno Copilot.",
       "learnMore": [
         {
           "text": "Write effective instructions for declarative agents",
@@ -1056,7 +1056,7 @@
     {
       "number": "44",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "No, No, Yes",
@@ -1074,7 +1074,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Microsoft Purview Audit searches the Microsoft 365 unified audit log, which records administrator and user activities and identifies the account that performed each operation. Microsoft 365 admin center Search & intelligence is not the audit-log viewer, and Audit is accessed through the Microsoft Purview portal rather than the Microsoft Defender portal.",
+      "explanation": "Microsoft Purview Audit busca en el registro de auditoría unificado de Microsoft 365, que registra las actividades del administrador y del usuario e identifica la cuenta que realizó cada operación. Centro de administración de Microsoft 365 Búsqueda e inteligencia no es el visor de registros de auditoría y se accede a Auditoría a través del portal de Microsoft Purview en lugar del portal de Microsoft Defender.",
       "learnMore": [
         {
           "text": "Search the audit log",
@@ -1093,13 +1093,13 @@
       "questionText": "Desde el portal de Microsoft Purview, puede utilizar el Explorador de datos para [___]",
       "translation": "",
       "options": [
-        "A. create and manage privacy policies.",
-        "B. perform searches for content in mailboxes and sites.",
-        "C. identify sensitive information and where it is located.",
-        "D. review the effectiveness of your data loss prevention (DLP) policies."
+        "A. crear y gestionar políticas de privacidad.",
+        "B. realizar búsquedas de contenido en buzones de correo y sitios.",
+        "C. identificar información sensible y dónde se encuentra.",
+        "D. revisar la efectividad de sus políticas de prevención de pérdida de datos (DLP)."
       ],
       "correctAnswer": "C",
-      "explanation": "Microsoft Purview Data Explorer shows items classified by sensitive information types and enables investigation of the locations where those items reside.",
+      "explanation": "Microsoft Purview Data Explorer muestra elementos clasificados por tipos de información confidencial y permite investigar las ubicaciones donde residen esos elementos.",
       "learnMore": [
         {
           "text": "Get started with data explorer",
@@ -1107,12 +1107,12 @@
         }
       ],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "46",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "Yes, Yes, No",
@@ -1130,7 +1130,7 @@
           "answer": "No"
         }
       ],
-      "explanation": "Compliance Manager provides a risk-based compliance score that measures progress on improvement actions and helps assess compliance posture. It also provides detailed step-by-step guidance for suggested improvement actions. Compliance Manager is a Microsoft Purview feature rather than a component of Microsoft Defender.",
+      "explanation": "Compliance Manager proporciona una puntuación de cumplimiento basada en riesgos que mide el progreso de las acciones de mejora y ayuda a evaluar la postura de cumplimiento. También proporciona orientación detallada paso a paso para las acciones de mejora sugeridas. Compliance Manager es una característica de Microsoft Purview en lugar de un componente de Microsoft Defender.",
       "learnMore": [
         {
           "text": "Microsoft Purview service description",
@@ -1150,12 +1150,12 @@
       "translation": "",
       "options": [
         "A. Microsoft Defender XDR",
-        "B. Microsoft Entra Conditional Access",
-        "C. Microsoft Entra ID Protection",
-        "D. Microsoft Purview"
+        "B. Acceso condicional a Microsoft Entra",
+        "C. Protección de identificación de Microsoft Entra",
+        "D. Competencia de Microsoft"
       ],
       "correctAnswer": "A",
-      "explanation": "Microsoft Defender XDR natively coordinates prevention, detection, investigation, and response across endpoints, identities, email, and applications, providing integrated protection against sophisticated attacks.",
+      "explanation": "Microsoft Defender XDR coordina de forma nativa la prevención, detección, investigación y respuesta en puntos finales, identidades, correo electrónico y aplicaciones, brindando protección integrada contra ataques sofisticados.",
       "learnMore": [
         {
           "text": "What is Microsoft Defender XDR?",
@@ -1167,16 +1167,16 @@
     },
     {
       "number": "48",
-      "questionText": "Su empresa requiere que cada sitio de Microsoft SharePoint tenga al menos dos propietarios.",
+      "questionText": "Su empresa requiere que cada sitio de Microsoft SharePoint tenga al menos dos propietarios. Debe hacer que los sitios con menos de dos propietarios sean de solo lectura cuando no estén corregidos. ¿Qué debería configurar en el centro de administración de SharePoint?",
       "translation": "",
       "options": [
         "A. Restricción de acceso a nivel de sitio",
-        "B. Data access governance reports",
-        "C. Site lifecycle management",
-        "D. Block download policy for SharePoint and OneDrive"
+        "B. Informes de gobernanza del acceso a los datos",
+        "C. Gestión del ciclo de vida del sitio",
+        "D. Política de bloqueo de descargas para SharePoint y OneDrive"
       ],
       "correctAnswer": "C",
-      "explanation": "SharePoint Site lifecycle management contains site ownership policies, which define the minimum required number of owners or administrators, notify responsible users about noncompliance, and support enforcement actions such as read-only access. Microsoft documents that setting the minimum owner count to two identifies sites requiring remediation.",
+      "explanation": "La administración del ciclo de vida del sitio de SharePoint contiene políticas de propiedad del sitio, que definen la cantidad mínima requerida de propietarios o administradores, notifican a los usuarios responsables sobre el incumplimiento y respaldan acciones de cumplimiento, como el acceso de solo lectura. Microsoft documenta que establecer el número mínimo de propietarios en dos identifica los sitios que requieren reparación.",
       "learnMore": [
         {
           "text": "Create a SharePoint site ownership policy",
@@ -1188,16 +1188,16 @@
     },
     {
       "number": "49",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. ¿Qué dos tareas puede realizar mediante el centro de administración de Exchange? Cada respuesta correcta presenta parte de la solución. NOTA: Cada selección correcta vale un punto. Elige dos",
       "translation": "",
       "options": [
         "A. Asigne una licencia de Microsoft Exchange.",
-        "B. Create a mail flow rule.",
-        "C. Create a shared mailbox.",
-        "D. Add a custom domain."
+        "B. Cree una regla de flujo de correo.",
+        "C. Cree un buzón de correo compartido.",
+        "D. Agregue un dominio personalizado."
       ],
       "correctAnswer": "BC",
-      "explanation": "The Exchange admin center is where mail flow (transport) rules are created and managed, and it is also one of the places administrators create and configure shared mailboxes. Assigning licenses and adding a custom domain are tenant-wide setup tasks handled in the Microsoft 365 admin center, not the Exchange admin center.",
+      "explanation": "El centro de administración de Exchange es donde se crean y administran las reglas de flujo de correo (transporte), y también es uno de los lugares donde los administradores crean y configuran buzones de correo compartidos. La asignación de licencias y la adición de un dominio personalizado son tareas de configuración de todo el inquilino que se manejan en el centro de administración de Microsoft 365, no en el centro de administración de Exchange.",
       "learnMore": [],
       "images": [],
       "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
@@ -1205,7 +1205,7 @@
     {
       "number": "50",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "No, Yes, No",
@@ -1223,7 +1223,7 @@
           "answer": "No"
         }
       ],
-      "explanation": "Communication Compliance evaluates supported communication channels rather than scanning SharePoint-stored images for offensive OCR text. Usernames are pseudonymized by default to protect privacy during review and investigation, with access controlled by roles. The service can investigate and remediate policy matches, but it does not add disclaimers to all monitored communications.",
+      "explanation": "Communication Compliance evalúa los canales de comunicación admitidos en lugar de escanear imágenes almacenadas en SharePoint en busca de texto OCR ofensivo. Los nombres de usuario se pseudonimizan de forma predeterminada para proteger la privacidad durante la revisión y la investigación, y el acceso está controlado por roles. El servicio puede investigar y corregir coincidencias de políticas, pero no agrega exenciones de responsabilidad a todas las comunicaciones monitoreadas.",
       "learnMore": [
         {
           "text": "Learn about Communication Compliance",
@@ -1240,7 +1240,7 @@
     {
       "number": "51",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "No, Yes, No",
@@ -1258,7 +1258,7 @@
           "answer": "No"
         }
       ],
-      "explanation": "Web-grounded Microsoft 365 Copilot Chat is included with eligible Microsoft 365 subscriptions and does not require the paid Copilot add-on. Researcher is an additional capability available with a Microsoft 365 Copilot license. Agents can also be available in the Microsoft 365 Copilot app to subscription users through metered or no-additional-cost agent options, so a Copilot add-on license is not universally required just to add an agent.",
+      "explanation": "Microsoft 365 Copilot Chat basado en la web se incluye con las suscripciones elegibles de Microsoft 365 y no requiere el complemento Copilot pago. Researcher es una capacidad adicional disponible con una licencia de Microsoft 365 Copilot. Los agentes también pueden estar disponibles en la aplicación Microsoft 365 Copilot para los usuarios de suscripción a través de opciones de agente medidas o sin costo adicional, por lo que no se requiere universalmente una licencia complementaria de Copilot solo para agregar un agente.",
       "learnMore": [
         {
           "text": "License options for Microsoft 365 Copilot",
@@ -1277,13 +1277,13 @@
       "questionText": "En el Centro de administración de Microsoft 365, la métrica Créditos utilizados en el informe de créditos de Copilot muestra el total de créditos utilizados por los usuarios de su organización que [___] y están interactuando con agentes de trabajo en Microsoft 365 Copilot Chat.",
       "translation": "",
       "options": [
-        "A. use Microsoft Teams",
-        "B. are external to your organization",
-        "C. are assigned a Microsoft 365 Copilot license",
-        "D. are NOT assigned a Microsoft 365 Copilot license"
+        "A. usar equipos de Microsoft",
+        "B. son externos a su organización",
+        "C. se les asigna una licencia de Microsoft 365 Copilot",
+        "D. NO se les asigna una licencia de Microsoft 365 Copilot"
       ],
       "correctAnswer": "D",
-      "explanation": "The Copilot credits report measures metered agent interactions in Microsoft 365 Copilot Chat by users in the organization who are not assigned a Microsoft 365 Copilot license.",
+      "explanation": "El informe de créditos de Copilot mide las interacciones de los agentes medidos en Microsoft 365 Copilot Chat por parte de usuarios de la organización a los que no se les ha asignado una licencia de Microsoft 365 Copilot.",
       "learnMore": [
         {
           "text": "Microsoft 365 Copilot credits report",
@@ -1296,13 +1296,13 @@
     {
       "number": "53",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "No, Yes, No",
       "statements": [
         {
-          "text": "Las usuarios pueden usar Microsoft 365 Copilot de forma anónima.(femenino)",
+          "text": "Los usuarios pueden utilizar Microsoft 365 Copilot de forma anónima.",
           "answer": "No"
         },
         {
@@ -1314,7 +1314,7 @@
           "answer": "No"
         }
       ],
-      "explanation": "Microsoft 365 Copilot requires a signed-in work or school account and appropriate licensing, so anonymous use is not supported. Administrators can allow users to buy Microsoft 365 Copilot licenses through the self-service purchase setting. Copilot licenses cannot be assigned to cross-tenant users, including Microsoft Entra guest users.",
+      "explanation": "Microsoft 365 Copilot requiere una cuenta profesional o educativa iniciada y una licencia adecuada, por lo que no se admite el uso anónimo. Los administradores pueden permitir que los usuarios compren licencias de Microsoft 365 Copilot a través de la configuración de compra de autoservicio. Las licencias de Copilot no se pueden asignar a usuarios de inquilinos cruzados, incluidos los usuarios invitados de Microsoft Entra.",
       "learnMore": [
         {
           "text": "Manage Microsoft 365 Copilot scenarios",
@@ -1331,13 +1331,13 @@
     {
       "number": "54",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "Yes, Yes, Yes",
       "statements": [
         {
-          "text": "Los usuarios a los que se les asigna una licencia de Microsoft 365 E5 pueden crear agentes de Microsoft 365 Copilot basados ​​en la web.",
+          "text": "Los usuarios a los que se les asigna una licencia de Microsoft 365 E5 pueden crear agentes de Microsoft 365 Copilot basados en la web.",
           "answer": "Yes"
         },
         {
@@ -1349,7 +1349,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Microsoft 365 Copilot Chat is available to users with a qualifying Microsoft 365 subscription, including E5, and web-grounded declarative agents are available at no additional cost. Analyst is designated as a Microsoft 365 Copilot Premium feature, which requires the Microsoft 365 Copilot add-on license. Agent Builder supports creating agents by describing the intended agent in natural language.",
+      "explanation": "Microsoft 365 Copilot Chat está disponible para usuarios con una suscripción calificada de Microsoft 365, incluido E5, y los agentes declarativos basados en la web están disponibles sin costo adicional. Analyst está designado como una característica Microsoft 365 Copilot Premium, que requiere la licencia complementaria de Microsoft 365 Copilot. Agent Builder admite la creación de agentes describiendo el agente deseado en lenguaje natural.",
       "learnMore": [
         {
           "text": "Using agents in Microsoft 365 Copilot Chat",
@@ -1366,7 +1366,7 @@
     {
       "number": "55",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "No, Yes, Yes",
@@ -1384,7 +1384,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "The report exposes prompt-submission metrics, not the actual prompt content. Enabled Users is the count of unique users assigned Microsoft 365 Copilot licenses over the selected period. The Adoption by app section reports enabled and active Copilot users for Microsoft 365 apps.",
+      "explanation": "El informe expone métricas de envío de mensajes, no el contenido real del mensaje. Usuarios habilitados es el recuento de usuarios únicos a los que se les asignaron licencias de Microsoft 365 Copilot durante el período seleccionado. La sección Adopción por aplicación informa los usuarios de Copilot habilitados y activos para aplicaciones de Microsoft 365.",
       "learnMore": [
         {
           "text": "Microsoft 365 Copilot Usage Report - Microsoft 365 admin",
@@ -1392,20 +1392,20 @@
         }
       ],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "56",
-      "questionText": "Utiliza el copiloto de Microsoft 365.",
+      "questionText": "Utiliza el copiloto de Microsoft 365. ¿Qué utiliza Copilot para crear respuestas a partir de datos corporativos almacenados en Microsoft SharePoint?",
       "translation": "",
       "options": [
         "R. Microsoft Intune",
         "B. Microsoft Defender",
-        "C. Microsoft Graph",
-        "D. Microsoft Purview"
+        "C. Gráfico de Microsoft",
+        "D. Competencia de Microsoft"
       ],
       "correctAnswer": "C",
-      "explanation": "Microsoft 365 Copilot uses Microsoft Graph to retrieve and ground responses with organizational data, including SharePoint documents, while honoring each user's existing permissions.",
+      "explanation": "Microsoft 365 Copilot usa Microsoft Graph para recuperar y basar respuestas con datos organizacionales, incluidos documentos de SharePoint, respetando al mismo tiempo los permisos existentes de cada usuario.",
       "learnMore": [
         {
           "text": "How does Microsoft 365 Copilot work?",
@@ -1413,12 +1413,12 @@
         }
       ],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "57",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "No, Yes, Yes",
@@ -1436,7 +1436,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Microsoft 365 Copilot’s web-search policy is a global control; it does not provide granular blocking or allowing of particular websites. Administrators can disable web search so Copilot does not submit web queries to Bing. Administrators can also block the Researcher and Analyst agents, so access can be blocked for Researcher while Analyst remains available.",
+      "explanation": "La política de búsqueda web de Microsoft 365 Copilot es un control global; no proporciona bloqueo granular ni autorización de sitios web particulares. Los administradores pueden desactivar la búsqueda web para que Copilot no envíe consultas web a Bing. Los administradores también pueden bloquear a los agentes Investigador y Analista, de modo que se puede bloquear el acceso del Investigador mientras el Analista permanece disponible.",
       "learnMore": [
         {
           "text": "Manage Microsoft 365 Copilot Chat",
@@ -1448,20 +1448,20 @@
         }
       ],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "58",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. Todos los usuarios tienen asignadas licencias de Microsoft 365 Copilot. Algunos usuarios informan haber recibido respuestas de Copilot que incluyen información de un sitio de Microsoft SharePoint llamado Finance. Los usuarios manifiestan que la información es comercialmente sensible. Debe evitar que Copilot proporcione respuestas que incluyan información del sitio de Finanzas. ¿Qué deberías hacer?",
       "translation": "",
       "options": [
         "A. Desde Microsoft Purview, cree una política de barrera de información (IB).",
-        "B. From Microsoft Defender, create a data connector.",
-        "C. From Microsoft Entra, create a Conditional Access policy.",
-        "D. From the Finance site, configure permissions."
+        "B. Desde Microsoft Defender, cree un conector de datos.",
+        "C. Desde Microsoft Entra, cree una política de acceso condicional.",
+        "D. Desde el sitio de Finanzas, configure los permisos."
       ],
       "correctAnswer": "D",
-      "explanation": "Microsoft 365 Copilot accesses SharePoint data in the context of the signed-in user and honors that user’s existing permissions. Restricting permissions on the Finance site removes unauthorized users’ access to its content, so Copilot cannot use that content in responses for those users.",
+      "explanation": "Microsoft 365 Copilot accede a los datos de SharePoint en el contexto del usuario que inició sesión y respeta los permisos existentes de ese usuario. Restringir los permisos en el sitio de Finanzas elimina el acceso de usuarios no autorizados a su contenido, por lo que Copilot no puede usar ese contenido en respuestas para esos usuarios.",
       "learnMore": [
         {
           "text": "How does Microsoft 365 Copilot work?",
@@ -1473,18 +1473,18 @@
         }
       ],
       "images": [],
-      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsof"
     },
     {
       "number": "59",
       "questionType": "multi-dropdown",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. Debe utilizar Microsoft Purview para cumplir con estos requisitos: Evitar que los usuarios compartan archivos que contengan información de identificación personal (PII). Utilice el aprendizaje automático para entrenar un modelo que detecte contenido confidencial. ¿Qué solución de Microsoft Purview debería utilizar para cada requisito?",
       "translation": "",
       "options": [],
       "correctAnswer": "Data Loss Prevention, Information Protection",
       "statements": [
         {
-          "text": "Evitar que las usuarios compartan PII:(femenino)",
+          "text": "Evite que los usuarios compartan PII:",
           "answer": "Data Loss Prevention"
         },
         {
@@ -1499,7 +1499,7 @@
         "Information Protection",
         "Insider Risk Management"
       ],
-      "explanation": "Microsoft Purview DLP policies identify sensitive information and help prevent inappropriate sharing of sensitive files. Microsoft Purview Information Protection provides data classification, including trainable classifiers that learn from example content to identify sensitive content.",
+      "explanation": "Las políticas de Microsoft Purview DLP identifican información confidencial y ayudan a evitar el uso compartido inadecuado de archivos confidenciales. Microsoft Purview Information Protection proporciona clasificación de datos, incluidos clasificadores entrenables que aprenden del contenido de ejemplo para identificar contenido confidencial.",
       "learnMore": [
         {
           "text": "Learn about data loss prevention",
@@ -1511,12 +1511,12 @@
         }
       ],
       "images": [],
-      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsof"
     },
     {
       "number": "60",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "Yes, Yes, Yes",
@@ -1534,7 +1534,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Microsoft 365 Copilot is permission-trimmed: it accesses only data the signed-in user is authorized to access and honors existing Microsoft 365 access controls. Microsoft 365 Copilot connectors can bring content from external third-party sources into Microsoft 365 experiences, with access permissions applied to that content.",
+      "explanation": "Microsoft 365 Copilot tiene permisos recortados: accede solo a los datos a los que el usuario que ha iniciado sesión está autorizado a acceder y respeta los controles de acceso existentes de Microsoft 365. Los conectores Microsoft 365 Copilot pueden incorporar contenido de fuentes externas de terceros a experiencias de Microsoft 365, con permisos de acceso aplicados a ese contenido.",
       "learnMore": [
         {
           "text": "Microsoft 365 Copilot architecture and how it works",
@@ -1546,16 +1546,16 @@
         }
       ],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "61",
       "questionType": "hotspot",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. El departamento de recursos humanos solicita una copia de todos los archivos recientes modificados por un usuario llamado Usuario1. ¿Qué debería utilizar en el portal de Microsoft Purview?",
       "translation": "",
       "options": [],
-      "correctAnswer": "Microsoft Purview eDiscovery",
-      "explanation": "Microsoft Purview eDiscovery can locate SharePoint and OneDrive files by properties including author and last-modified time, and it can export the matching content. Audit is used to review logged activities, not to retrieve copies of the files.",
+      "correctAnswer": "descubrimiento electrónico de ámbito de Microsoft",
+      "explanation": "Microsoft Purview eDiscovery puede localizar archivos de SharePoint y OneDrive por propiedades, incluido el autor y la hora de la última modificación, y puede exportar el contenido coincidente. La auditoría se utiliza para revisar las actividades registradas, no para recuperar copias de los archivos.",
       "learnMore": [
         {
           "text": "Finding content in sites in eDiscovery",
@@ -1574,7 +1574,7 @@
           "inAnswer": false
         }
       ],
-      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsof"
     },
     {
       "number": "62",
@@ -1582,29 +1582,29 @@
       "translation": "",
       "options": [
         "A. responsabilidad",
-        "B. inclusiveness",
-        "C. privacy and security",
-        "D. reliability and safety",
-        "E. transparency"
+        "B. inclusión",
+        "C. privacidad y seguridad",
+        "D. confiabilidad y seguridad",
+        "E. transparencia"
       ],
       "correctAnswer": "A",
-      "explanation": "Accountability requires people to oversee AI systems and remain responsible for their decisions and outcomes, ensuring that humans retain control.",
+      "explanation": "La rendición de cuentas requiere que las personas supervisen los sistemas de IA y sigan siendo responsables de sus decisiones y resultados, garantizando que los humanos mantengan el control.",
       "learnMore": [],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "63",
       "questionText": "Microsoft 365 Copilot recupera datos de [___] mediante Microsoft Graph.",
       "translation": "",
       "options": [
-        "A. Azure OpenAI",
-        "B. external users",
-        "C. Microsoft SharePoint files",
-        "D. web searchers"
+        "A.Azure OpenAI",
+        "B. usuarios externos",
+        "C. Archivos de Microsoft SharePoint",
+        "D. buscadores web"
       ],
       "correctAnswer": "C",
-      "explanation": "Microsoft 365 Copilot uses Microsoft Graph to access organizational content for grounding, including files stored in SharePoint.",
+      "explanation": "Microsoft 365 Copilot usa Microsoft Graph para acceder al contenido de la organización con fines de conexión a tierra, incluidos los archivos almacenados en SharePoint.",
       "learnMore": [
         {
           "text": "Microsoft 365 Copilot overview",
@@ -1619,13 +1619,13 @@
       "questionText": "La búsqueda restringida de SharePoint le permite restringir el acceso de [___] a los sitios de Microsoft SharePoint sin impedir que los usuarios accedan a los archivos y contenidos para los que tienen permiso.",
       "translation": "",
       "options": [
-        "A. administrator",
-        "B. guest user",
-        "C. Microsoft 365 Copilot",
-        "D. Microsoft Purview eDiscovery"
+        "un administrador",
+        "B. usuario invitado",
+        "C. Copiloto de Microsoft 365",
+        "D. eDiscovery de ámbito de Microsoft"
       ],
       "correctAnswer": "C",
-      "explanation": "Restricted SharePoint Search restricts Microsoft 365 Copilot’s access to a curated set of SharePoint sites. It does not alter existing user permissions, so users retain access to content for which they are authorized.",
+      "explanation": "La búsqueda restringida de SharePoint restringe el acceso de Microsoft 365 Copilot a un conjunto seleccionado de sitios de SharePoint. No altera los permisos de usuario existentes, por lo que los usuarios conservan el acceso al contenido para el que están autorizados.",
       "learnMore": [
         {
           "text": "Restricted SharePoint Search - SharePoint in Microsoft 365",
@@ -1641,12 +1641,12 @@
       "translation": "",
       "options": [
         "A. acceso restringido a los servicios de Microsoft 365.",
-        "B. the lifecycle management of users.",
-        "C. the management of enterprise applications.",
-        "D. time-bound role activation."
+        "B. la gestión del ciclo de vida de los usuarios.",
+        "C. la gestión de aplicaciones empresariales.",
+        "D. Activación de roles con plazos determinados."
       ],
       "correctAnswer": "D",
-      "explanation": "Microsoft Entra Privileged Identity Management enables just-in-time privileged access: eligible users activate assigned roles when needed for a defined, time-limited duration.",
+      "explanation": "Microsoft Entra Privileged Identity Management permite el acceso privilegiado justo a tiempo: los usuarios elegibles activan roles asignados cuando es necesario durante un tiempo definido y limitado.",
       "learnMore": [],
       "images": [],
       "topic": "Identificar las características y objetos principales de los servicios de Microsoft 365."
@@ -1654,11 +1654,11 @@
     {
       "number": "66",
       "questionType": "hotspot",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. Descubre que los archivos de Microsoft SharePoint se comparten con usuarios fuera de su organización. Debe identificar qué archivos se comparten con esos usuarios externos. ¿Qué informe debería usar en el centro de administración de SharePoint?",
       "translation": "",
       "options": [],
-      "correctAnswer": "Data access governance",
-      "explanation": "Use Data access governance. Its SharePoint reports help identify potentially overshared content and review sharing/access exposure.",
+      "correctAnswer": "Gobernanza del acceso a los datos",
+      "explanation": "Utilice la gobernanza del acceso a datos. Sus informes de SharePoint ayudan a identificar contenido potencialmente compartido en exceso y a revisar la exposición al uso compartido/acceso.",
       "learnMore": [
         {
           "text": "Data access governance reports for SharePoint and OneDrive sites",
@@ -1677,16 +1677,16 @@
     },
     {
       "number": "67",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. Su empresa compró recientemente licencias de Microsoft 365 Copilot para algunos usuarios. Debe identificar cuántos usuarios sin licencia han utilizado Copilot en Microsoft Teams. ¿Qué informe de uso debería usar en el centro de administración de Microsoft 365?",
       "translation": "",
       "options": [
         "A. Chat de copiloto de Microsoft 365",
-        "B. Microsoft 365 Copilot Search",
-        "C. Microsoft 365 Apps",
-        "D. Microsoft 365 Copilot"
+        "B. Búsqueda de copiloto de Microsoft 365",
+        "C. Aplicaciones de Microsoft 365",
+        "D. Copiloto de Microsoft 365"
       ],
       "correctAnswer": "A",
-      "explanation": "The Microsoft 365 Copilot Chat usage report specifically covers users who do not hold a Microsoft 365 Copilot license, tracking their interactions with Copilot Chat across Teams, Outlook, Word, Excel, PowerPoint, and other apps. The Microsoft 365 Copilot usage report, by contrast, reports only on users who already hold a Copilot license.",
+      "explanation": "El informe de uso de Microsoft 365 Copilot Chat cubre específicamente a los usuarios que no tienen una licencia de Microsoft 365 Copilot y realiza un seguimiento de sus interacciones con Copilot Chat en Teams, Outlook, Word, Excel, PowerPoint y otras aplicaciones. Por el contrario, el informe de uso de Microsoft 365 Copilot solo informa sobre los usuarios que ya poseen una licencia de Copilot.",
       "learnMore": [
         {
           "text": "Microsoft 365 Copilot Chat usage report",
@@ -1702,28 +1702,28 @@
       "translation": "",
       "options": [
         "A. Microsoft Defender para la identidad",
-        "B. Microsoft Entra ID Protection",
-        "C. Microsoft Defender for Office 365",
-        "D. Microsoft Entra Privileged Identity Management (PIM)"
+        "B. Protección de identificación de Microsoft Entra",
+        "C. Microsoft Defender para Office 365",
+        "D. Administración de identidades privilegiadas (PIM) de Microsoft Entra"
       ],
       "correctAnswer": "B",
-      "explanation": "Microsoft Entra ID Protection detects risky sign-in behavior and automatically enforces risk policies, including blocking access or requiring password changes when suspicious activity is detected. This is the dedicated identity-risk tool within the Microsoft security stack. Defender for Identity focuses on on-premises threats; Defender for Office 365 protects email; PIM manages privileged access.",
+      "explanation": "Microsoft Entra ID Protection detecta comportamientos de inicio de sesión riesgosos y aplica automáticamente políticas de riesgo, incluido el bloqueo del acceso o la solicitud de cambios de contraseña cuando se detecta actividad sospechosa. Esta es la herramienta dedicada al riesgo de identidad dentro de la pila de seguridad de Microsoft. Defender for Identity se centra en las amenazas locales; Defender para Office 365 protege el correo electrónico; PIM gestiona el acceso privilegiado.",
       "learnMore": [],
       "images": [],
       "topic": "Comprender las tareas de gobierno y protección de datos para Microsoft 365 y Copilot"
     },
     {
       "number": "69",
-      "questionText": "En Microsoft Entra Privileged Identity Management (PIM), un administrador lo ha hecho elegible para la función de administrador de usuarios.",
+      "questionText": "En Microsoft Entra Privileged Identity Management (PIM), un administrador lo ha hecho elegible para la función de administrador de usuarios. Antes de poder crear una cuenta de usuario, debe [___]",
       "translation": "",
       "options": [
-        "A. activate the role.",
-        "B. install the Microsoft Authenticator app.",
-        "C. request a license.",
-        "D. update your location information."
+        "A. activar el rol.",
+        "B. instalar la aplicación Microsoft Authenticator.",
+        "C. solicitar una licencia.",
+        "D. actualice la información de su ubicación."
       ],
       "correctAnswer": "A",
-      "explanation": "An eligible Microsoft Entra PIM role assignment provides no active permissions until the user activates it. Activating the eligible User Administrator role makes its directory permissions available, including the ability to create user accounts.",
+      "explanation": "Una asignación de rol elegible de Microsoft Entra PIM no proporciona permisos activos hasta que el usuario la activa. La activación del rol de administrador de usuarios elegible hace que sus permisos de directorio estén disponibles, incluida la capacidad de crear cuentas de usuario.",
       "learnMore": [
         {
           "text": "Activate Microsoft Entra roles in PIM",
@@ -1735,16 +1735,16 @@
     },
     {
       "number": "70",
-      "questionText": "Su empresa está evaluando la facturación de pago por uso de Microsoft 365 Copilot en lugar de comprar una licencia de Microsoft 365 Copilot.",
+      "questionText": "Su empresa está evaluando la facturación de pago por uso de Microsoft 365 Copilot en lugar de comprar una licencia de Microsoft 365 Copilot. ¿En qué escenario se puede aplicar la facturación de pago por uso?",
       "translation": "",
       "options": [
         "A. realizar un razonamiento de varios pasos utilizando el agente investigador",
-        "B. generating a recap of a Microsoft Teams meeting",
-        "C. using a custom agent that is grounded in work data",
-        "D. using the AI assistant to edit a document in Copilot in Word"
+        "B. generar un resumen de una reunión de Microsoft Teams",
+        "C. utilizar un agente personalizado que se base en datos laborales",
+        "D. usar el asistente de IA para editar un documento en Copilot en Word"
       ],
       "correctAnswer": "C",
-      "explanation": "Pay-as-you-go billing for Microsoft 365 Copilot specifically applies to messages consumed by custom agents built in Copilot Studio that are grounded in organizational or work data. This consumption-based model allows organizations to pay per message rather than purchasing per-user licenses, making it suitable for scenarios with variable or broad audiences accessing custom agents. The other options represent core M365 Copilot licensed features requiring per-user licenses.",
+      "explanation": "La facturación de pago por uso para Microsoft 365 Copilot se aplica específicamente a los mensajes consumidos por agentes personalizados creados en Copilot Studio que se basan en datos organizativos o laborales. Este modelo basado en el consumo permite a las organizaciones pagar por mensaje en lugar de comprar licencias por usuario, lo que lo hace adecuado para escenarios con audiencias variables o amplias que acceden a agentes personalizados. Las otras opciones representan funciones principales con licencia de M365 Copilot que requieren licencias por usuario.",
       "learnMore": [],
       "images": [],
       "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
@@ -1752,7 +1752,7 @@
     {
       "number": "71",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación a continuación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación a continuación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "No, No, Yes",
@@ -1770,7 +1770,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Microsoft 365 Copilot does not use prompts, responses, or data accessed through Microsoft Graph to train foundation LLMs. Its Graph grounding is scoped to the signed-in user’s existing Microsoft 365 permissions, so it does not access content the user is not authorized to access.",
+      "explanation": "Microsoft 365 Copilot no utiliza indicaciones, respuestas ni datos a los que se accede a través de Microsoft Graph para entrenar LLM básicos. Su base Graph está limitada a los permisos existentes de Microsoft 365 del usuario que ha iniciado sesión, por lo que no accede a contenido al que el usuario no está autorizado a acceder.",
       "learnMore": [
         {
           "text": "Data, Privacy, and Security for Microsoft 365 Copilot",
@@ -1789,13 +1789,13 @@
       "questionText": "[___] incluye señales, como el historial de colaboración, la relevancia del documento y la frecuencia de la comunicación, que influyen en las respuestas de Microsoft 365 Copilot.",
       "translation": "",
       "options": [
-        "A. Microsoft Copilot Studio",
-        "B. Microsoft Graph",
-        "C. Microsoft Purview",
-        "D. Microsoft Viva Insights"
+        "A. Estudio Microsoft Copilot",
+        "B. Gráfico de Microsoft",
+        "C. Competencia de Microsoft",
+        "D. Perspectivas de Microsoft Viva"
       ],
       "correctAnswer": "B",
-      "explanation": "Microsoft Graph connects Microsoft 365 data and relationship signals that Microsoft 365 Copilot uses to ground and personalize responses. Copilot Studio is for creating and extending copilots, Purview focuses on governance and compliance, and Viva Insights provides workplace analytics.",
+      "explanation": "Microsoft Graph conecta los datos de Microsoft 365 y las señales de relaciones que Microsoft 365 Copilot usa para conectar y personalizar las respuestas. Copilot Studio sirve para crear y ampliar copilotos, Purview se centra en la gobernanza y el cumplimiento y Viva Insights proporciona análisis del lugar de trabajo.",
       "learnMore": [
         {
           "text": "Microsoft 365 Copilot overview",
@@ -1803,16 +1803,16 @@
         }
       ],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "73",
       "questionType": "hotspot",
-      "questionText": "Tiene un sitio de Microsoft SharePoint llamado Sitio1 y un grupo de seguridad llamado Grupo1.",
+      "questionText": "Tiene un sitio de Microsoft SharePoint llamado Sitio1 y un grupo de seguridad llamado Grupo1. Debe evitar que todos los usuarios que actualmente tienen acceso al Sitio1 accedan a su contenido a menos que también sean miembros del Grupo1. ¿Qué ajustes deberías configurar?",
       "translation": "",
       "options": [],
-      "correctAnswer": "Privacy (set to Private) and Restricted site access",
-      "explanation": "Set the site privacy to Private and configure Restricted site access with Group1. Restricted site access blocks users outside the specified Entra security group even if they previously had permissions or a shared link; a member must also have the underlying site or content permission.",
+      "correctAnswer": "Privacidad (configurada en Privado) y acceso restringido al sitio",
+      "explanation": "Establezca la privacidad del sitio en Privado y configure el acceso restringido al sitio con el Grupo1. El acceso restringido al sitio bloquea a los usuarios fuera del grupo de seguridad de Entra especificado incluso si anteriormente tenían permisos o un enlace compartido; un miembro también debe tener permiso para el sitio o contenido subyacente.",
       "learnMore": [
         {
           "text": "Restrict SharePoint site access with Microsoft 365 groups and Microsoft Entra security groups",
@@ -1827,12 +1827,12 @@
           "inAnswer": false
         }
       ],
-      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsof"
     },
     {
       "number": "74",
       "questionType": "multi-dropdown",
-      "questionText": "Su empresa utiliza la facturación de pago por uso de Microsoft 365 Copilot.",
+      "questionText": "Su empresa utiliza la facturación de pago por uso de Microsoft 365 Copilot. La empresa quiere una mejor visibilidad de los costos de uso de Copilot y la capacidad de pronosticar el gasto departamental. Debe asegurarse de poder ver los costos de Copilot por departamento. ¿Qué deberías usar?",
       "translation": "",
       "options": [],
       "correctAnswer": "The Microsoft 365 admin center, A billing policy",
@@ -1851,7 +1851,7 @@
         "The Microsoft Entra admin center",
         "The Microsoft Purview portal"
       ],
-      "explanation": "Microsoft 365 Copilot pay-as-you-go billing is configured in the Microsoft 365 admin center through billing policies. A billing policy allocates billing responsibility across departments, associates users with billing rules and an Azure subscription, and supports budget and spending monitoring. Auto-claim policies assign licenses, while Copilot connectors index external content; neither provides Copilot consumption billing.",
+      "explanation": "La facturación de pago por uso de Microsoft 365 Copilot se configura en el centro de administración de Microsoft 365 a través de políticas de facturación. Una política de facturación asigna la responsabilidad de facturación entre departamentos, asocia a los usuarios con reglas de facturación y una suscripción de Azure, y admite la supervisión de presupuestos y gastos. Las políticas de reclamo automático asignan licencias, mientras que los conectores Copilot indexan contenido externo; tampoco proporciona facturación del consumo de Copilot.",
       "learnMore": [
         {
           "text": "Microsoft 365 Copilot pay-as-you-go overview for IT admins",
@@ -1867,16 +1867,16 @@
     },
     {
       "number": "75",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. Debe investigar los incidentes de seguridad y las alertas generadas por los dispositivos con Windows 11 de su organización. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. Protección de identificación de Microsoft Entra",
-        "B. Microsoft Defender for Identity",
-        "C. Microsoft Purview Insider Risk Management",
-        "D. Microsoft Defender for Endpoint"
+        "B. Microsoft Defender para la identidad",
+        "C. Gestión de riesgos internos de Microsoft Purview",
+        "D. Microsoft Defender para terminales"
       ],
       "correctAnswer": "D",
-      "explanation": "Microsoft Defender for Endpoint provides endpoint detection and response capabilities for Windows devices, including investigating incidents and alerts, reviewing affected devices, and collecting related evidence.",
+      "explanation": "Microsoft Defender para Endpoint proporciona capacidades de respuesta y detección de puntos finales para dispositivos Windows, incluida la investigación de incidentes y alertas, la revisión de dispositivos afectados y la recopilación de pruebas relacionadas.",
       "learnMore": [
         {
           "text": "Investigate incidents in Microsoft Defender for Endpoint",
@@ -1888,20 +1888,20 @@
         }
       ],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "76",
-      "questionText": "Su empresa está realizando una prueba piloto de Microsoft 365 Copilot y ha adquirido 100 licencias de Microsoft 365 Copilot.",
+      "questionText": "Su empresa está realizando una prueba piloto de Microsoft 365 Copilot y ha adquirido 100 licencias de Microsoft 365 Copilot. Debe ver informes detallados sobre el uso de Copilot en Microsoft Teams, incluidas las horas de reunión resumidas por Copilot y las acciones de reunión realizadas con Copilot. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. el informe de preparación de Microsoft 365 Copilot en el centro de administración de Microsoft 365",
-        "B. the Microsoft 365 Copilot usage report in the Microsoft 365 admin center",
-        "C. the Microsoft 365 Copilot dashboard in Microsoft Viva Insights",
-        "D. the Microsoft 365 Apps usage report in the Microsoft 365 admin center"
+        "B. el informe de uso de Microsoft 365 Copilot en el centro de administración de Microsoft 365",
+        "C. el panel de Microsoft 365 Copilot en Microsoft Viva Insights",
+        "D. el informe de uso de aplicaciones de Microsoft 365 en el centro de administración de Microsoft 365"
       ],
       "correctAnswer": "C",
-      "explanation": "The Microsoft Copilot Dashboard in Microsoft Viva Insights provides detailed adoption and impact metrics for Teams, including total meeting hours summarized or recapped by Copilot and meeting-summary actions taken using Copilot. Organizations with at least 50 assigned Copilot licenses have access to its full capabilities.",
+      "explanation": "El panel de Microsoft Copilot en Microsoft Viva Insights proporciona métricas detalladas de adopción e impacto para Teams, incluidas las horas totales de reuniones resumidas o resumidas por Copilot y las acciones de resumen de reuniones tomadas con Copilot. Las organizaciones con al menos 50 licencias Copilot asignadas tienen acceso a todas sus capacidades.",
       "learnMore": [
         {
           "text": "Connect to the Microsoft Copilot Dashboard for Microsoft 365 customers",
@@ -1913,16 +1913,16 @@
     },
     {
       "number": "77",
-      "questionText": "El Usuario1 crea un agente Copilot de Microsoft 365 llamado Agente1 y lo comparte con el Usuario2.",
+      "questionText": "El Usuario1 crea un agente Copilot de Microsoft 365 denominado Agente1 y lo comparte con el Usuario2. ¿Qué sucede cuando un administrador bloquea al Agente1?",
       "translation": "",
       "options": [
-        "R. El Usuario1 y el Usuario2 pueden acceder al Agente1 hasta que los usuarios desinstalen manualmente el Agente.",
-        "B. Agent1 is accessible to User1 and User2, and no other users can install Agent1.",
-        "C. Agent1 is removed from User2, and User1 can continue to use Agent1.",
-        "D. Agent1is removed from User1 and User2, and no users can install Agent1."
+        "R. El Usuario1 y el Usuario2 pueden acceder al Agente1 hasta que los usuarios desinstalen manualmente el Agente. Ningún otro usuario puede instalar Agent1.",
+        "B. El Agente1 es accesible para el Usuario1 y el Usuario2, y ningún otro usuario puede instalar el Agente1.",
+        "C. El Agente1 se elimina del Usuario2 y el Usuario1 puede continuar usando el Agente1.",
+        "D. El Agente1 se elimina del Usuario1 y del Usuario2, y ningún usuario puede instalar el Agente1."
       ],
       "correctAnswer": "D",
-      "explanation": "Blocking a Microsoft 365 Copilot agent blocks it for members of the organization: they cannot install or use it, and it is removed from users who had already installed it. This includes both the creator and users with whom it was shared.",
+      "explanation": "Bloquear un agente Copilot de Microsoft 365 lo bloquea para los miembros de la organización: no pueden instalarlo ni usarlo, y se elimina para los usuarios que ya lo habían instalado. Esto incluye tanto al creador como a los usuarios con quienes se compartió.",
       "learnMore": [
         {
           "text": "Understand agent details in Microsoft 365 admin center",
@@ -1938,16 +1938,16 @@
     },
     {
       "number": "78",
-      "questionText": "Su empresa tiene un sitio de Microsoft SharePoint denominado Sitio1.",
+      "questionText": "Su empresa tiene un sitio de Microsoft SharePoint denominado Sitio1. El sitio 1 contiene todas las políticas del departamento de recursos humanos de la empresa. Las políticas se guardan como documentos de Microsoft Word. Todos los usuarios tienen acceso de lectura al Sitio1. El gerente del departamento de recursos humanos informa que las solicitudes de los usuarios sobre las políticas NO se están atendiendo de manera oportuna, especialmente durante los días festivos importantes. Debe recomendar una solución que permita a los usuarios encontrar las políticas del departamento de recursos humanos. La solución debe proporcionar a los usuarios una lista de consultas comunes y garantizar que las respuestas se basen únicamente en el Sitio1. ¿Qué debería incluir en la recomendación?",
       "translation": "",
       "options": [
         "A. el asistente personal en Copilot en Word",
-        "B. a custom Microsoft 365 Copilot agent",
-        "C. the Researcher agent in Microsoft 365 Copilot",
-        "D. a Microsoft 365 Copilot notebook"
+        "B. un agente Copilot de Microsoft 365 personalizado",
+        "C. el agente investigador en Microsoft 365 Copilot",
+        "D. una computadora portátil Copilot de Microsoft 365"
       ],
       "correctAnswer": "B",
-      "explanation": "A custom Microsoft 365 Copilot agent can be scoped so its knowledge comes only from Site1, and it can be configured with a curated set of starter prompts covering the common HR policy questions users ask. The Researcher agent and the personal assistant in Copilot in Word are not restricted to a single SharePoint site, and a notebook is a personal workspace rather than a shared, discoverable tool for other users.",
+      "explanation": "Se puede definir el alcance de un agente Copilot de Microsoft 365 personalizado para que su conocimiento provenga solo del Sitio1 y se puede configurar con un conjunto seleccionado de indicaciones iniciales que cubren las preguntas comunes sobre políticas de recursos humanos que hacen los usuarios. El agente investigador y el asistente personal de Copilot en Word no están restringidos a un único sitio de SharePoint, y un cuaderno es un espacio de trabajo personal en lugar de una herramienta compartida y reconocible para otros usuarios.",
       "learnMore": [],
       "images": [],
       "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
@@ -1955,7 +1955,7 @@
     {
       "number": "79",
       "questionType": "yes-no",
-      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera.",
+      "questionText": "Para cada afirmación, seleccione Sí cuando sea verdadera. De lo contrario, seleccione No.",
       "translation": "",
       "options": [],
       "correctAnswer": "Yes, Yes, Yes",
@@ -1973,7 +1973,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Site members have Edit permissions and can share site content unless sharing has been restricted by an administrator or site setting. Site owners have Full Control; they can add a Microsoft 365 group and can add or remove site owners.",
+      "explanation": "Los miembros del sitio tienen permisos de edición y pueden compartir el contenido del sitio a menos que un administrador o la configuración del sitio hayan restringido el uso compartido. Los propietarios del sitio tienen control total; pueden agregar un grupo de Microsoft 365 y agregar o eliminar propietarios del sitio.",
       "learnMore": [
         {
           "text": "Overview: Site governance, permission, and sharing for site owners",
@@ -1985,20 +1985,20 @@
         }
       ],
       "images": [],
-      "topic": "Identifique las características y objetos principales de Microsoft 365 Server"
+      "topic": "Identifique las características y objetos principales de Microsoft 365 Serv"
     },
     {
       "number": "80",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. Debe evaluar la puntuación de seguridad de identidad de su organización. ¿Qué dos factores afectan la puntuación? Cada respuesta correcta presenta una solución completa. > NOTA: Cada selección correcta vale un punto. Elige dos",
       "translation": "",
       "options": [
         "A. los permisos del sitio de SharePoint",
-        "B. the number of global administrators",
-        "C. passwords that are never expired",
-        "D. the location of the users"
+        "B. el número de administradores globales",
+        "C. contraseñas que nunca caducan",
+        "D. la ubicación de los usuarios"
       ],
       "correctAnswer": "BC",
-      "explanation": "Microsoft Entra Identity Secure Score includes recommendations to designate more than one Global Administrator and to not expire passwords. Compliance with these identity-security recommendations affects the score.",
+      "explanation": "Microsoft Entra Identity Secure Score incluye recomendaciones para designar más de un administrador global y no caducar las contraseñas. El cumplimiento de estas recomendaciones de seguridad de identidad afecta la puntuación.",
       "learnMore": [
         {
           "text": "What is the Identity Secure Score?",
@@ -2010,16 +2010,16 @@
     },
     {
       "number": "81",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365 E5.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365 E5. Debe evitar que los usuarios compartan datos financieros corporativos con usuarios externos. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. grupos de roles",
-        "B. data loss prevention (DLP) policies",
-        "C. insider risk management policies",
-        "D. retention labels"
+        "B. políticas de prevención de pérdida de datos (DLP)",
+        "C. políticas de gestión de riesgos internos",
+        "D. etiquetas de retención"
       ],
       "correctAnswer": "B",
-      "explanation": "Data Loss Prevention (DLP) policies detect sensitive information patterns (financial data, personally identifiable information) and automatically block or restrict sharing to external recipients. DLP rules can identify and prevent unauthorized external sharing of corporate financial data before transmission. Role groups, insider risk management, and retention labels do not provide content-based sharing controls.",
+      "explanation": "Las políticas de Prevención de pérdida de datos (DLP) detectan patrones de información confidencial (datos financieros, información de identificación personal) y bloquean o restringen automáticamente el intercambio con destinatarios externos. Las reglas de DLP pueden identificar y evitar el intercambio externo no autorizado de datos financieros corporativos antes de su transmisión. Los grupos de funciones, la gestión de riesgos internos y las etiquetas de retención no proporcionan controles para compartir contenidos.",
       "learnMore": [
         "QUESTION 80",
         "81 / 88",
@@ -2030,16 +2030,16 @@
     },
     {
       "number": "82",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365. Debe evaluar el impacto de un incidente de phishing reciente dirigido a usuarios de correo electrónico. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. el portal de Microsoft Defender",
-        "B. the Microsoft 365 admin center",
-        "C. the Microsoft Entra admin center",
-        "D. the Microsoft Exchange admin center"
+        "B. el centro de administración de Microsoft 365",
+        "C. el centro de administración de Microsoft Entra",
+        "D. el centro de administración de Microsoft Exchange"
       ],
       "correctAnswer": "A",
-      "explanation": "The Microsoft Defender portal provides Microsoft Defender for Office 365 investigation capabilities, including the Phish view in Threat Explorer or Real-time detections, to examine phishing email activity and its impact on affected users. It also consolidates incident alerts and evidence for investigation.",
+      "explanation": "El portal de Microsoft Defender proporciona capacidades de investigación de Microsoft Defender para Office 365, incluida la vista Phish en Threat Explorer o detecciones en tiempo real, para examinar la actividad de correo electrónico de phishing y su impacto en los usuarios afectados. También consolida alertas de incidentes y pruebas para la investigación.",
       "learnMore": [
         {
           "text": "Email security with Threat Explorer and Real-time detections in Microsoft Defender for Office 365",
@@ -2060,12 +2060,12 @@
       "translation": "",
       "options": [
         "A. ver todos los usuarios en el inquilino de Microsoft Entra",
-        "B. view all the content in Microsoft SharePoint sites",
-        "C. read all the content in Microsoft Exchange mailboxes",
-        "D. perform eDiscovery of Microsoft 365 Copilot prompts"
+        "B. ver todo el contenido de los sitios de Microsoft SharePoint",
+        "C. leer todo el contenido de los buzones de correo de Microsoft Exchange",
+        "D. realizar eDiscovery de las indicaciones de Microsoft 365 Copilot"
       ],
       "correctAnswer": "A",
-      "explanation": "The Microsoft Entra Global Reader role gives read-only access to Microsoft Entra and Microsoft 365 administration data, so it can view users in the tenant. It does not authorize reading SharePoint site content or Exchange mailbox content, nor does it grant the eDiscovery permissions needed to search Microsoft 365 Copilot prompts.",
+      "explanation": "La función Microsoft Entra Global Reader brinda acceso de solo lectura a los datos de administración de Microsoft Entra y Microsoft 365, para que pueda ver los usuarios en el inquilino. No autoriza la lectura del contenido del sitio de SharePoint ni del contenido del buzón de Exchange, ni otorga los permisos de eDiscovery necesarios para buscar indicaciones de Microsoft 365 Copilot.",
       "learnMore": [
         {
           "text": "Microsoft Entra built-in roles: Global Reader",
@@ -2090,13 +2090,13 @@
       "questionText": "Puede usar la solución [___] Microsoft Purview para detectar indicaciones de Microsoft 365 Copilot que contienen información confidencial.",
       "translation": "",
       "options": [
-        "A. Data Lifecycle Management",
-        "B. DSPM for AI",
-        "C. Information Barriers",
-        "D. Information Protection"
+        "A. Gestión del ciclo de vida de los datos",
+        "B. DSPM para IA",
+        "C. Barreras de información",
+        "D. Protección de la información"
       ],
       "correctAnswer": "B",
-      "explanation": "Microsoft Purview DSPM for AI monitors AI use and detects risky prompts and responses, including interactions involving sensitive information in Microsoft 365 Copilot.",
+      "explanation": "Microsoft Purview DSPM para IA monitorea el uso de la IA y detecta indicaciones y respuestas riesgosas, incluidas las interacciones que involucran información confidencial en Microsoft 365 Copilot.",
       "learnMore": [
         {
           "text": "Microsoft Purview DSPM for AI",
@@ -2108,16 +2108,16 @@
     },
     {
       "number": "85",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365 que contiene sitios de Microsoft SharePoint y equipos de Microsoft Teams.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365 que contiene sitios de Microsoft SharePoint y equipos de Microsoft Teams. Descubre que los sitios y equipos se han compartido con usuarios fuera de su organización. Debe determinar qué sitios y equipos se compartieron con los usuarios externos. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. el centro de administración de SharePoint",
-        "B. the Microsoft Teams admin center",
-        "C. the Microsoft 365 admin center",
-        "D. the Microsoft Defender portal"
+        "B. el centro de administración de Microsoft Teams",
+        "C. el centro de administración de Microsoft 365",
+        "D. el portal de Microsoft Defender"
       ],
       "correctAnswer": "C",
-      "explanation": "The Microsoft 365 admin center centrally lists guest users and manages membership of active teams and Microsoft 365 groups. Microsoft Teams uses Microsoft 365 Groups for team membership, so external guest membership can be identified there for Teams and their group-connected resources.",
+      "explanation": "El centro de administración de Microsoft 365 enumera de forma centralizada los usuarios invitados y administra la membresía de equipos activos y grupos de Microsoft 365. Microsoft Teams usa Grupos de Microsoft 365 para la membresía del equipo, por lo que la membresía de invitados externos se puede identificar allí para Teams y sus recursos conectados al grupo.",
       "learnMore": [
         {
           "text": "Guests in the Microsoft 365 admin center",
@@ -2133,16 +2133,16 @@
     },
     {
       "number": "86",
-      "questionText": "Su organización utiliza una suscripción a Microsoft 365.",
+      "questionText": "Su organización utiliza una suscripción a Microsoft 365. Todos los usuarios tienen licencia para Microsoft 365 Copilot. Debe determinar dónde se utiliza contenido confidencial en las interacciones de Copilot, analizar patrones de uso de contenido y recibir recomendaciones para aplicar las protecciones adecuadas. ¿Qué deberías usar?",
       "translation": "",
       "options": [
         "A. Perspectivas de Microsoft Viva",
-        "B. the Microsoft Purview DSPM for AI solution",
-        "C. Microsoft Security Copilot",
-        "D. the Microsoft Purview Insider Risk Management solution"
+        "B. la solución Microsoft Purview DSPM para IA",
+        "C. Copiloto de seguridad de Microsoft",
+        "D. la solución Microsoft Purview Insider Risk Management"
       ],
       "correctAnswer": "B",
-      "explanation": "Microsoft Purview Data Security Posture Management (DSPM) for AI assesses how Microsoft 365 Copilot interacts with sensitive data, provides visibility into AI usage and data exposure risks, and recommends controls such as sensitivity labels and data loss prevention policies to protect that data.",
+      "explanation": "Microsoft Purview Data Security Posture Management (DSPM) para AI evalúa cómo Microsoft 365 Copilot interactúa con datos confidenciales, proporciona visibilidad sobre el uso de AI y los riesgos de exposición de datos, y recomienda controles como etiquetas de confidencialidad y políticas de prevención de pérdida de datos para proteger esos datos.",
       "learnMore": [
         {
           "text": "Understand How to Secure AI Data with Microsoft Purview",
@@ -2158,16 +2158,16 @@
     },
     {
       "number": "87",
-      "questionText": "Su organización tiene una suscripción a Microsoft 365 E5.",
+      "questionText": "Su organización tiene una suscripción a Microsoft 365 E5. Crea una etiqueta de confidencialidad de Microsoft Purview denominada Etiqueta1. Debe asegurarse de que los usuarios puedan aplicar Label1 a archivos en Microsoft 365. ¿Qué debería usar?",
       "translation": "",
       "options": [
         "A. una política de etiqueta de confidencialidad",
-        "B. a trainable classifier",
-        "C. a retention label policy",
-        "D. an auto-labeling policy"
+        "B. un clasificador entrenable",
+        "C. una política de etiqueta de retención",
+        "D. una política de etiquetado automático"
       ],
       "correctAnswer": "A",
-      "explanation": "A sensitivity label must be published via a sensitivity label policy to make it visible and applicable to end users. Creating the label alone does not expose it in Office applications; the policy controls which users see the label and what protection settings apply when it is applied. Trainable classifiers, retention policies, and auto-labeling policies serve different purposes in the information governance workflow.",
+      "explanation": "Una etiqueta de confidencialidad debe publicarse a través de una política de etiquetas de confidencialidad para que sea visible y aplicable a los usuarios finales. La creación de la etiqueta por sí sola no la expone en las aplicaciones de Office; la política controla qué usuarios ven la etiqueta y qué configuraciones de protección se aplican cuando se aplica. Los clasificadores entrenables, las políticas de retención y las políticas de etiquetado automático sirven para diferentes propósitos en el flujo de trabajo de gobierno de la información.",
       "learnMore": [
         "QUESTION 86",
         "87 / 88",
@@ -2181,13 +2181,13 @@
       "questionText": "Si un usuario comparte un agente Copilot de Microsoft 365, puede usar [___] para impedir que los usuarios utilicen el agente.",
       "translation": "",
       "options": [
-        "A. Microsoft Foundry",
-        "B. Microsoft Copilot Studio",
-        "C. the Microsoft 365 admin center",
-        "D. the Power Apps portal"
+        "A. Fundición de Microsoft",
+        "B. Estudio Microsoft Copilot",
+        "C. el centro de administración de Microsoft 365",
+        "D. el portal de Power Apps"
       ],
       "correctAnswer": "C",
-      "explanation": "The Microsoft 365 admin center provides lifecycle controls for Copilot agents, including blocking an agent so users in the organization cannot use it.",
+      "explanation": "El centro de administración de Microsoft 365 proporciona controles del ciclo de vida para los agentes Copilot, incluido el bloqueo de un agente para que los usuarios de la organización no puedan usarlo.",
       "learnMore": [
         {
           "text": "Governance and Lifecycle actions for agents available in Microsoft 365 admin center",
@@ -2199,21 +2199,21 @@
     },
     {
       "number": "89",
-      "questionText": "Debe identificar archivos y correos electrónicos que contengan números de seguro social (SSN) y números de tarjetas de crédito.",
+      "questionText": "Debe identificar archivos y correos electrónicos que contengan números de seguro social (SSN) y números de tarjetas de crédito. ¿Qué debería utilizar en el portal de Microsoft Purview?",
       "translation": "",
       "options": [
         "A. Explorador de datos",
-        "B. Information Protection reports",
-        "C. Information Protection policies",
-        "D. Activity explorer"
+        "B. Informes de Protección de la Información",
+        "C. Políticas de Protección de la Información",
+        "D. Explorador de actividades"
       ],
       "correctAnswer": "A",
-      "explanation": "Data Explorer in Microsoft Purview displays files and emails matching sensitive information type definitions, including built-in patterns for U.S. Social Security Numbers and credit card numbers. It shows where sensitive data is stored across SharePoint, OneDrive, Exchange, and Teams. Information Protection policies and Activity Explorer serve different functions; Information Protection reports lack the granular file/email visibility.",
+      "explanation": "Data Explorer en Microsoft Purview muestra archivos y correos electrónicos que coinciden con definiciones de tipos de información confidencial, incluidos patrones integrados para números de seguro social de EE. UU. y números de tarjetas de crédito. Muestra dónde se almacenan los datos confidenciales en SharePoint, OneDrive, Exchange y Teams. Las políticas de protección de la información y el Explorador de actividades cumplen funciones diferentes; Los informes de protección de la información carecen de visibilidad granular de archivos/correos electrónicos.",
       "learnMore": [],
       "images": [],
-      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsoft"
+      "topic": "Comprender las tareas de gobernanza y protección de datos para Microsof"
     }
   ],
   "language": "es",
-  "translatedAt": "2026-12-11T16:51:18.069Z"
+  "translatedAt": "2026-12-15T12:25:23.719Z"
 }
