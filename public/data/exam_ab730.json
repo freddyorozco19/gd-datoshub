@@ -800,11 +800,21 @@
       "statements": [
         {
           "text": "You can schedule the prompt to run as often as:",
-          "answer": "Once per day"
+          "answer": "Once per day",
+          "options": [
+            "Once per hour",
+            "Once per day",
+            "Once per week"
+          ]
         },
         {
           "text": "The maximum number of times that a scheduled prompt can run is:",
-          "answer": "15 times"
+          "answer": "15 times",
+          "options": [
+            "15 times",
+            "365 times",
+            "Unlimited"
+          ]
         }
       ],
       "dropdownOptions": [
@@ -1110,9 +1120,10 @@
         "B. your organization's databases",
         "C. the prompt context",
         "D. organizational data in Microsoft 365",
-        "E. internet search data"
+        "E. internet search data",
+        "F. the conversation history"
       ],
-      "correctAnswer": "CE",
+      "correctAnswer": "CEF",
       "explanation": "Without the Microsoft 365 Copilot add-on license, Copilot Chat can use the context and instructions in the prompt, public web search data, and context retained from conversation history. It does not automatically ground responses in Microsoft 365 organizational data such as Teams chats or organization databases.",
       "learnMore": [
         {
