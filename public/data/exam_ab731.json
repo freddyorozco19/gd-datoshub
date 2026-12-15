@@ -784,8 +784,7 @@
       "dropdownOptions": [
         "Batch API",
         "Provisioned (PTUs)",
-        "Standard (On-Demand)",
-        "Provisioned throughput for Foundry Models"
+        "Standard (On-Demand)"
       ],
       "statements": [
         {
@@ -1627,7 +1626,8 @@
       "dropdownOptions": [
         "Azure Machine Learning",
         "Azure AI Search",
-        "Azure OpenAI"
+        "Azure OpenAI",
+        "Microsoft Foundry"
       ],
       "statements": [
         {
@@ -2560,9 +2560,9 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "Azure Machine Learning",
         "Microsoft Foundry",
-        "Azure AI Foundry"
+        "Microsoft Power Platform",
+        "Azure Machine Learning"
       ],
       "statements": [
         {
@@ -2604,15 +2604,30 @@
       "statements": [
         {
           "text": "Extract information from invoices and credit notes:",
-          "answer": "Azure Document Intelligence in Foundry Tools"
+          "answer": "Azure Document Intelligence in Foundry Tools",
+          "options": [
+            "Azure AI Search",
+            "Azure Document Intelligence in Foundry Tools",
+            "Azure Machine Learning"
+          ]
         },
         {
           "text": "Identify discussion topics in customer service call recordings:",
-          "answer": "Azure Content Understanding in Foundry Tools"
+          "answer": "Azure Content Understanding in Foundry Tools",
+          "options": [
+            "Azure Content Understanding in Foundry Tools",
+            "Azure Speech in Foundry Tools",
+            "Azure Document Intelligence in Foundry Tools"
+          ]
         },
         {
           "text": "Detect customer sentiment and opinions:",
-          "answer": "Azure Language in Foundry Tools"
+          "answer": "Azure Language in Foundry Tools",
+          "options": [
+            "Azure Language in Foundry Tools",
+            "Azure Machine Learning",
+            "Azure Document Intelligence in Foundry Tools"
+          ]
         }
       ],
       "dropdownOptions": [
@@ -2684,8 +2699,7 @@
         "Azure Language in Foundry Tools",
         "Azure AI Search",
         "Azure Vision in Foundry Tools",
-        "Azure Document Intelligence in Foundry Tools",
-        "Azure AI Language – PII detection"
+        "Azure Document Intelligence in Foundry Tools"
       ],
       "statements": [
         {

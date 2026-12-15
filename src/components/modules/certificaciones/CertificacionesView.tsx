@@ -226,7 +226,7 @@ interface Question {
   explanation?: string
   options?: string[]
   correctAnswer?: string
-  statements?: { text: string; answer: string }[]
+  statements?: { text: string; answer: string; options?: string[] }[]
   dropdownOptions?: string[]
   learnMore?: Array<string | { text: string; url: string }>
   images?: (string | QuestionImage)[]
@@ -986,7 +986,7 @@ function QuestionCard({
                     const val      = mdRowAnswers[si] ?? ''
                     const isRight  = val.trim().toLowerCase() === q.statements![si].answer.toLowerCase()
                     const revealed = verified || showAns
-                    const opts     = q.dropdownOptions ?? []
+                    const opts     = q.statements![si].options ?? q.dropdownOptions ?? []
                     return (
                       <tr key={si} className="border-b border-white/5 last:border-0">
                         <td className="py-2 pr-3 text-slate-400 align-top w-1/2">{stmt.text}</td>
@@ -1557,7 +1557,7 @@ function ExamScreen({
                     const confirmed = ans.confirmed
                     const userVal   = mdAnswers[current]?.[si] ?? ''
                     const isRight   = userVal.trim().toLowerCase() === stmt.answer.toLowerCase()
-                    const opts      = q.dropdownOptions ?? []
+                    const opts      = stmt.options ?? q.dropdownOptions ?? []
                     return (
                       <tr key={si} className="border-b border-white/5">
                         <td className="py-2.5 pr-4 text-slate-300 text-[13px] leading-snug align-top w-1/2">{stmt.text}</td>
