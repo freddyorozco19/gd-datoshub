@@ -20,13 +20,14 @@ const avatarOf = (name: string) => AVATAR[[...name].reduce((s, c) => s + c.charC
 const isInt = (l: Lead) => norm(l.compania || "").includes("international");
 
 export default function PresalesPreventaModal({
-  name, roleLabel, active, leads, timeline, year, limit, teamOcup, teamStale, peers, staleDays, daysSince, fmtCOP, fmtUSD,
+  name, roleLabel, active, leads, openLeads, timeline, year, limit, teamOcup, teamStale, peers, staleDays, daysSince, fmtCOP, fmtUSD,
   blocked, onClose, onOpenLead, onList, onOpenPreventa,
 }: {
   name: string;
   roleLabel: string;                         // Profesional, Líder o Gerente
   active: boolean;
   leads: Lead[];                             // todos los leads de Odoo (la ficha filtra los de este preventa)
+  openLeads: Lead[];                         // leads con los filtros de la página (misma base que la tabla de carga)
   timeline: PresalesTimeline | null;
   year: number | "ALL";
   limit: number;                             // máximo de leads abiertos (100 % de ocupación)
@@ -47,7 +48,8 @@ export default function PresalesPreventaModal({
     const mine = leads.filter((l) => l.preventa === name);
     // carga real: Estado Preventa ABIERTO y lead activo (un lead archivado/perdido no ocupa al preventa aunque su estado siga en ABIERTO)
     const isOpenLoad = (l: Lead) => norm(l.etapaPreventa) === "abierto" && l.activo;
-    const open = mine.filter(isOpenLoad);
+    // los abiertos salen de la misma base filtrada que la tabla de carga; el resto de la ficha usa todo el histórico
+    const open = openLeads.filter((l) => l.preventa === name && isOpenLoad(l));
     const stale = open.filter((l) => daysSince(l) > staleDays);
     const ocup = Math.round((open.length / limit) * 100);
 
@@ -93,7 +95,7 @@ export default function PresalesPreventaModal({
       })(),
       openSorted: [...open].sort((a, b) => daysSince(b) - daysSince(a)),
     };
-  }, [leads, name, timeline, year, limit, peers, staleDays, daysSince, fmtCOP, fmtUSD]);
+  }, [leads, openLeads, name, timeline, year, limit, peers, staleDays, daysSince, fmtCOP, fmtUSD]);
 
   const maxMonth = Math.max(1, ...d.perMonth.map((a) => a.length));
   /* Frente al equipo: un strip plot por métrica. Cada punto gris es un preventa del equipo (clic abre su ficha); el punto de color es

@@ -984,7 +984,7 @@ export default function PresalesView({
       {fichaName && (
         <PresalesPreventaModal
           name={fichaName} roleLabel={({ profesional: "Profesional", lider: "Líder", gerente: "Gerente" } as const)[kindOf(fichaName)]}
-          active={!isInactive(fichaName)} leads={leads} timeline={timeline} year={cycYear} limit={CARGA_LIMIT}
+          active={!isInactive(fichaName)} leads={leads} openLeads={filtered} timeline={timeline} year={cycYear} limit={CARGA_LIMIT}
           teamOcup={ocupGlobal} teamStale={profRows.reduce((s, r) => s + r.stale, 0) / Math.max(1, profRows.length)}
           peers={profRows.map((r) => ({ name: r.name, open: r.open, stale: r.stale }))} onOpenPreventa={(n) => setFichaName(n)}
           staleDays={STALE_DAYS} daysSince={daysSince} fmtCOP={fmtCOP} fmtUSD={fmtUSD}
