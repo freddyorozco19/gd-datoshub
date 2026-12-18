@@ -361,6 +361,21 @@ export default function PresalesView({
     }
     return { rows, cols };
   }
+  // Los totales cuentan LEADS, no asignaciones: un lead con dos preventas aparece en la fila de cada uno, pero suma una sola vez abajo.
+  // (El pipeline no necesita esto: cada asignación lleva solo su parte del ingreso.)
+  function totalesUnicos(src: Lead[], rows: CargaRow[], cols: { key: string }[]) {
+    const names = new Set(rows.map((r) => r.name));
+    const base = src.filter((l) => names.has(l.preventa || "Sin asignar"));
+    const n = (f: (l: Lead) => boolean) => new Set(base.filter(f).map((l) => l.id)).size;
+    const abierto = (l: Lead) => isOpen(l) && l.activo;
+    return {
+      open:   n(abierto),
+      won:    n((l) => l.ganado === "Ganado"),
+      lost:   n((l) => l.ganado === "Perdido"),
+      stale:  n((l) => abierto(l) && daysSince(l) > STALE_DAYS),
+      counts: Object.fromEntries(cols.map((c) => [c.key, n((l) => (normText(l.etapaPreventa) || "sin etapa") === c.key)])) as Record<string, number>,
+    };
+  }
   const { byPreventa, etapaCols } = useMemo(() => {
     const r = buildCarga(filtered);
     return { byPreventa: r.rows, etapaCols: r.cols };
@@ -370,12 +385,8 @@ export default function PresalesView({
   const tableRows = onlyActive ? byPreventa.filter((r) => !isInactive(r.name)) : byPreventa;
 
   const totals = {
-    open:     tableRows.reduce((s, r) => s + r.open, 0),
-    won:      tableRows.reduce((s, r) => s + r.won, 0),
-    lost:     tableRows.reduce((s, r) => s + r.lost, 0),
+    ...totalesUnicos(filtered, tableRows, etapaCols),
     pipeline: tableRows.reduce((s, r) => s + r.pipeline, 0),
-    stale:    tableRows.reduce((s, r) => s + r.stale, 0),
-    counts:   Object.fromEntries(etapaCols.map((c) => [c.key, tableRows.reduce((s, r) => s + (r.counts[c.key] ?? 0), 0)])) as Record<string, number>,
   };
 
   /* tarjetas por compañía */
@@ -549,12 +560,8 @@ export default function PresalesView({
   const carga = buildCarga(cargaSrc);
   const cargaRows = onlyActive ? carga.rows.filter((r) => !isInactive(r.name)) : carga.rows;
   const cargaTotals = {
-    open:     cargaRows.reduce((s, r) => s + r.open, 0),
-    won:      cargaRows.reduce((s, r) => s + r.won, 0),
-    lost:     cargaRows.reduce((s, r) => s + r.lost, 0),
+    ...totalesUnicos(cargaSrc, cargaRows, carga.cols),
     pipeline: cargaRows.reduce((s, r) => s + r.pipeline, 0),
-    stale:    cargaRows.reduce((s, r) => s + r.stale, 0),
-    counts:   Object.fromEntries(carga.cols.map((c) => [c.key, cargaRows.reduce((s, r) => s + (r.counts[c.key] ?? 0), 0)])) as Record<string, number>,
   };
   const cargaProf = cargaRows.filter((r) => isProf(r.name));
   const cargaOcup = cargaProf.length ? Math.round((cargaProf.reduce((s, r) => s + r.open, 0) / (CARGA_LIMIT * cargaProf.length)) * 100) : 0;
@@ -762,7 +769,7 @@ export default function PresalesView({
               split={showSplit ? splitBy(enEtapaPreventa, undefined, (ls, c) => setListModal({ leads: ls, heading: `Estado preventa · ${c}`, suffix: " con Etapa Actual Preventa", chips: true })) : undefined}
               onClick={() => setListModal({ leads: enEtapaPreventa, heading: "Estado preventa", suffix: " con Etapa Actual Preventa", chips: true })} />
             <Kpi label="Preventa abierta" info={INFO.abierta} value={String(totals.open)}
-              split={showSplit ? splitBy(abiertosLeads, undefined, (ls, c) => setListModal({ leads: ls, heading: `Preventa abierta · ${c}` })) : undefined}
+              split={showSplit ? splitBy(uniqueById(abiertosLeads), undefined, (ls, c) => setListModal({ leads: ls, heading: `Preventa abierta · ${c}` })) : undefined}
               onClick={() => setListModal({ leads: abiertosLeads, heading: "Preventa abierta" })} />
             <Kpi label="Pipeline abierto" info={INFO.pipeline} value={fmtPipeline}
               split={showSplit ? [
