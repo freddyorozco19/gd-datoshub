@@ -516,7 +516,7 @@ export async function fetchLeadNotes(leadId: number): Promise<import("./types").
 export interface PresalesTimeline {
   entries: Record<string, string>;                 // leadId → fecha de la primera entrada a Preventa (GMT-5)
   closes: { leadId: number; date: string; slot: 1 | 2 | 3 }[];      // cierres Abierto → Cerrado (GMT-5)
-  cycles: { leadId: number; open: string; close: string; slot: 1 | 2 | 3 }[];   // ciclos completos: del último paso a Abierto al cierre (GMT-5)
+  cycles: { leadId: number; open: string; close: string; slot: 1 | 2 | 3; result: string }[];   // cada tramo en Abierto: desde que entra hasta que sale a otro estado (`result`) (GMT-5)
   since: string;                                   // fecha del evento más antiguo
 }
 let timelineCache: { at: number; data: PresalesTimeline } | null = null;
@@ -560,7 +560,7 @@ export async function fetchPresalesTimeline(): Promise<PresalesTimeline> {
     const lead = t.mail_message_id ? leadOf.get(t.mail_message_id[0]) : undefined;
     if (lead && !(lead in entries)) entries[String(lead)] = toGMTMinus5(t.create_date);   // ya vienen ordenados: queda la primera
   }
-  // cierres (Abierto → Cerrado) y ciclos (del último paso a Abierto hasta ese cierre); se ignoran mayúsculas: hay "Abierto" y "ABIERTO"
+  // cierres (Abierto → Cerrado) y ciclos (cada tramo en Abierto, termine en el estado que termine); se ignoran mayúsculas: hay "Abierto" y "ABIERTO"
   const nm = (v: string | false) => String(v || "").trim().toLowerCase();
   const closes: PresalesTimeline["closes"] = [];
   const cycles: PresalesTimeline["cycles"] = [];
@@ -571,11 +571,14 @@ export async function fetchPresalesTimeline(): Promise<PresalesTimeline> {
     const slot = t.field_id ? slotOfFieldId.get(t.field_id[0]) ?? 1 : 1;
     const key = `${lead}-${slot}`;
     const date = toGMTMinus5(t.create_date);
-    if (nm(t.new_value_char) === "abierto") openedAt.set(key, date);
-    if (nm(t.old_value_char) === "abierto" && nm(t.new_value_char) === "cerrado") {
-      closes.push({ leadId: lead, date, slot });
+    const from = nm(t.old_value_char), to = nm(t.new_value_char);
+    // entra a Abierto (un "Abierto" → "ABIERTO" no reinicia el reloj)
+    if (to === "abierto" && from !== "abierto") openedAt.set(key, date);
+    // sale de Abierto: termina el tramo; si vuelve a Abierto más adelante se mide como un tramo nuevo
+    if (from === "abierto" && to !== "abierto") {
+      if (to === "cerrado") closes.push({ leadId: lead, date, slot });
       const open = openedAt.get(key);
-      if (open) { cycles.push({ leadId: lead, open, close: date, slot }); openedAt.delete(key); }
+      if (open) { cycles.push({ leadId: lead, open, close: date, slot, result: to ? to.toUpperCase() : "SIN ESTADO" }); openedAt.delete(key); }
     }
   }
   const all = [...Object.values(entries), ...closes.map((c) => c.date)].sort();

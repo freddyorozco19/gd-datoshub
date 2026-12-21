@@ -2,7 +2,7 @@ import type { Lead } from "@/lib/odoo/types";
 import { eventMatcher } from "./presalesAsignaciones";
 import type { PresalesTimeline } from "@/lib/odoo/client";
 
-/* Cálculos del tiempo de ciclo en Preventa: de pasar a ABIERTO a pasar a CERRADO (fechas del historial de Odoo). */
+/* Cálculos del tiempo de ciclo en Preventa: el tiempo que cada lead está en ABIERTO, salga a CERRADO o a otro estado (fechas del historial de Odoo). */
 
 export type Cycle = PresalesTimeline["cycles"][number];
 
@@ -27,7 +27,7 @@ export const BUCKETS = [
 ] as const;
 export const bucketOf = (days: number) => BUCKETS.find((b) => days <= b.max)!.key;
 
-/** Ciclos de los leads dados, cerrados en el año indicado ("ALL" = todos). */
+/** Ciclos de los leads dados, terminados en el año indicado ("ALL" = todos). */
 export function cyclesFor(timeline: PresalesTimeline | null, leads: Lead[], year: number | "ALL"): { cycle: Cycle; lead: Lead; days: number }[] {
   if (!timeline) return [];
   // un lead puede tener un ciclo por línea (Consultoría, Datos y SI, TI): se enlaza por lead + línea

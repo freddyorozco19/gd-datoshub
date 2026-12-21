@@ -6,7 +6,7 @@ import type { Lead } from "@/lib/odoo/types";
 import type { PresalesTimeline } from "@/lib/odoo/client";
 import { BUCKETS, bucketOf, cyclesFor, avg, median, fmtDays } from "./presalesCycle";
 
-/* Tiempo de ciclo en Preventa: cuántos días pasan entre que un lead pasa a ABIERTO y pasa a CERRADO. */
+/* Tiempo de ciclo en Preventa: cuántos días está un lead en ABIERTO, termine en CERRADO, DECLINADO, SUSPENDIDO u otro. */
 
 const SIN = "Sin preventa";
 const norm = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -39,7 +39,13 @@ export default function PresalesCycleCard({
     const people = [...byPrev.entries()]
       .map(([name, e]) => ({ name, n: e.days.length, avg: avg(e.days), med: median(e.days), leads: [...e.leads.values()] }))
       .sort((a, b) => b.n - a.n);
-    return { n: rows.length, avg: avg(days), med: median(days), buckets, people, open: scope.filter((l) => norm(l.etapaPreventa) === "abierto").length };
+    const byResult = new Map<string, { n: number; leads: Map<number, Lead> }>();
+    for (const r of rows) {
+      const e = byResult.get(r.cycle.result) ?? { n: 0, leads: new Map<number, Lead>() };
+      e.n++; e.leads.set(r.lead.id, r.lead); byResult.set(r.cycle.result, e);
+    }
+    const results = [...byResult.entries()].map(([key, e]) => ({ key, n: e.n, leads: [...e.leads.values()] })).sort((a, b) => b.n - a.n);
+    return { results, n: rows.length, avg: avg(days), med: median(days), buckets, people, open: scope.filter((l) => norm(l.etapaPreventa) === "abierto").length };
   }, [timeline, scope, year]);
 
   if (error) return <p className="text-xs text-rose-500 text-center py-8">{error}</p>;
@@ -61,20 +67,20 @@ export default function PresalesCycleCard({
       <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
         {stat("Promedio", d.n ? fmtDays(d.avg) : "—")}
         {stat("Mediana", d.n ? fmtDays(d.med) : "—")}
-        {stat(year === "ALL" ? "Ciclos cerrados" : `Ciclos cerrados ${year}`, d.n.toLocaleString("es-CO"))}
+        {stat(year === "ALL" ? "Ciclos" : `Ciclos ${year}`, d.n.toLocaleString("es-CO"))}
         {stat("Abiertos hoy", d.open.toLocaleString("es-CO"))}
       </div>
 
       {d.n === 0 ? (
-        <p className="text-xs text-slate-500 text-center py-6">No hay ciclos cerrados con estos filtros{year === "ALL" ? "" : ` en ${year}`}</p>
+        <p className="text-xs text-slate-500 text-center py-6">No hay ciclos terminados con estos filtros{year === "ALL" ? "" : ` en ${year}`}</p>
       ) : (
         <>
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 mb-1.5">Distribución de los cierres</p>
+            <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 mb-1.5">Distribución por duración</p>
             <div className="flex items-end gap-2 h-[84px]">
               {d.buckets.map((b) => (
-                <button key={b.key} type="button" disabled={b.n === 0} onClick={() => onList(b.leads, `Cerrados en ${b.key}`)}
-                  title={`Ver los leads cerrados en ${b.key}`}
+                <button key={b.key} type="button" disabled={b.n === 0} onClick={() => onList(b.leads, `Ciclos de ${b.key}`)}
+                  title={`Ver los leads con ciclos de ${b.key}`}
                   className="row-hover flex-1 h-full flex flex-col items-center justify-end gap-1 rounded-md px-1 pt-1 text-[11px] text-slate-400 disabled:cursor-default cursor-pointer">
                   <span className="tabular-nums text-slate-300">{b.n}</span>
                   <span className="w-full rounded-t" style={{ height: `${(b.n / maxBucket) * 52}px`, minHeight: b.n ? 3 : 0, backgroundColor: b.key === ">30 d" ? "#E24B4A" : "#378ADD" }} />
@@ -85,7 +91,20 @@ export default function PresalesCycleCard({
           </div>
 
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 mb-1">Por preventa · de Abierto a Cerrado</p>
+            <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 mb-1.5">Cómo terminaron</p>
+            <div className="flex flex-wrap gap-1.5">
+              {d.results.map((r) => (
+                <button key={r.key} type="button" onClick={() => onList(r.leads, `Salieron de Abierto a ${r.key}`)} title="Ver los leads"
+                  className="row-hover flex items-center gap-1.5 rounded-lg border border-white/[0.08] px-2 py-1 text-[11px] text-slate-400 cursor-pointer">
+                  <span className="font-medium">{r.key}</span>
+                  <span className="tabular-nums font-semibold text-slate-200">{r.n}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 mb-1">Por preventa · tiempo en Abierto</p>
             <div className="max-h-[15rem] overflow-y-auto pr-1 space-y-0.5">
               {d.people.map((p) => (
                 <button key={p.name} type="button" onClick={() => (p.name === SIN ? onList(p.leads, p.name) : onOpenPreventa(p.name))}
