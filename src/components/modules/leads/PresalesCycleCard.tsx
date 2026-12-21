@@ -39,13 +39,7 @@ export default function PresalesCycleCard({
     const people = [...byPrev.entries()]
       .map(([name, e]) => ({ name, n: e.days.length, avg: avg(e.days), med: median(e.days), leads: [...e.leads.values()] }))
       .sort((a, b) => b.n - a.n);
-    const byResult = new Map<string, { n: number; leads: Map<number, Lead> }>();
-    for (const r of rows) {
-      const e = byResult.get(r.cycle.result) ?? { n: 0, leads: new Map<number, Lead>() };
-      e.n++; e.leads.set(r.lead.id, r.lead); byResult.set(r.cycle.result, e);
-    }
-    const results = [...byResult.entries()].map(([key, e]) => ({ key, n: e.n, leads: [...e.leads.values()] })).sort((a, b) => b.n - a.n);
-    return { results, n: rows.length, avg: avg(days), med: median(days), buckets, people, open: scope.filter((l) => norm(l.etapaPreventa) === "abierto").length };
+    return { n: rows.length, avg: avg(days), med: median(days), buckets, people, open: scope.filter((l) => norm(l.etapaPreventa) === "abierto").length };
   }, [timeline, scope, year]);
 
   if (error) return <p className="text-xs text-rose-500 text-center py-8">{error}</p>;
@@ -85,19 +79,6 @@ export default function PresalesCycleCard({
                   <span className="tabular-nums text-slate-300">{b.n}</span>
                   <span className="w-full rounded-t" style={{ height: `${(b.n / maxBucket) * 52}px`, minHeight: b.n ? 3 : 0, backgroundColor: b.key === ">30 d" ? "#E24B4A" : "#378ADD" }} />
                   <span>{b.key}</span>
-                </button>
-              ))}
-            </div>
-          </div>
-
-          <div>
-            <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 mb-1.5">Cómo terminaron</p>
-            <div className="flex flex-wrap gap-1.5">
-              {d.results.map((r) => (
-                <button key={r.key} type="button" onClick={() => onList(r.leads, `Salieron de Abierto a ${r.key}`)} title="Ver los leads"
-                  className="row-hover flex items-center gap-1.5 rounded-lg border border-white/[0.08] px-2 py-1 text-[11px] text-slate-400 cursor-pointer">
-                  <span className="font-medium">{r.key}</span>
-                  <span className="tabular-nums font-semibold text-slate-200">{r.n}</span>
                 </button>
               ))}
             </div>
