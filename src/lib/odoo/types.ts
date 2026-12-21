@@ -42,6 +42,7 @@ export interface OdooLead {
   date_deadline: string | false;
   x_studio_fecha_efectiva_de_cierre: string | false;
   date_closed: string | false;
+  x_studio_fecha_present_oferta?: string | false;
   write_date: string;
   x_studio_tipo_de_producto: string | false;
   x_studio_proyecto: string | false;
@@ -84,6 +85,7 @@ export interface Lead {
   cierreEsperado: string;
   fechaEfectivaCierre: string;
   fechaCierre: string;
+  fechaPresentacion?: string;       // x_studio_fecha_present_oferta (GMT-5)
   ultimaModificacion: string;   // write_date ajustado GMT-5
   tipoCliente: string;
   tipoVenta:   string;

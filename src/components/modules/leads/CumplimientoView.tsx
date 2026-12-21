@@ -7,9 +7,9 @@ import type { PresalesTimeline } from "@/lib/odoo/client";
 import FilterSelect from "./FilterSelect";
 import LeadDetailModal from "./LeadDetailModal";
 import { expandAsignaciones } from "./presalesAsignaciones";
-import { medir, resumir, RESULTADO_LABEL, type Medicion, type Resultado } from "./cumplimiento";
+import { medir, resumir, RESULTADO_LABEL, REFERENCIA_LABEL, type Medicion, type Referencia, type Resultado } from "./cumplimiento";
 
-/* Cumplimiento de preventa: asignación → Cierre Previsto frente a la fecha en que la preventa pasó a CERRADO. */
+/* Cumplimiento de preventa: asignación → fecha límite (Cierre Previsto o Presentación de Oferta) frente a la fecha en que la preventa pasó a CERRADO. */
 
 const PILL: Record<Resultado, string> = {
   a_tiempo: "bg-emerald-500/10 text-emerald-400", tarde: "bg-amber-500/10 text-amber-500", vencida: "bg-rose-500/10 text-rose-400",
@@ -25,6 +25,7 @@ export default function CumplimientoView({ leads, loading, error }: { leads: Lea
   const [timeline, setTimeline] = useState<PresalesTimeline | null>(null);
   const [tlError, setTlError] = useState<string | null>(null);
   const [modo, setModo] = useState<"hab" | "cal">("hab");
+  const [ref, setRef] = useState<Referencia>("cierre");
   const [anio, setAnio] = useState(() => String(new Date().getFullYear()));
   const [fLinea, setFLinea] = useState("ALL");
   const [fPreventa, setFPreventa] = useState("ALL");
@@ -40,7 +41,7 @@ export default function CumplimientoView({ leads, loading, error }: { leads: Lea
   }, []);
 
   const rows = useMemo(() => expandAsignaciones(leads), [leads]);
-  const todas = useMemo(() => (timeline ? medir(rows, timeline, hoyISO()) : []), [rows, timeline]);
+  const todas = useMemo(() => (timeline ? medir(rows, timeline, hoyISO(), ref) : []), [rows, timeline, ref]);
   const anios = useMemo(() => ["ALL", ...Array.from(new Set(todas.map((m) => m.previsto.slice(0, 4)).filter(Boolean))).sort().reverse()], [todas]);
   const filtradas = useMemo(() => todas.filter((m) =>
     (anio === "ALL" || m.previsto.startsWith(anio)) &&
@@ -81,11 +82,17 @@ export default function CumplimientoView({ leads, loading, error }: { leads: Lea
   return (
     <div className="flex-1 overflow-auto px-5 pb-5 pt-2.5 space-y-4 relative">
       <div className="flex flex-wrap items-end gap-3">
-        <FilterSelect label="Año (cierre previsto)" value={anio} onChange={setAnio} options={anios} widthClass="w-40" />
+        <FilterSelect label="Año (fecha límite)" value={anio} onChange={setAnio} options={anios} widthClass="w-40" />
         <FilterSelect label="Línea" value={fLinea} onChange={setFLinea} options={uniq(todas.map((m) => m.lead.linea))} />
         <FilterSelect label="Preventa" value={fPreventa} onChange={(v) => { setFPreventa(v); setPersona(null); }} options={uniq(todas.map((m) => m.lead.preventa))} widthClass="w-56" />
         <FilterSelect label="Compañía" value={fCompania} onChange={setFCompania} options={uniq(todas.map((m) => m.lead.compania))} widthClass="w-48" />
-        <div className="ml-auto flex gap-1" role="group" aria-label="Tipo de días">
+        <div className="ml-auto flex gap-1" role="group" aria-label="Medir contra">
+          {(Object.keys(REFERENCIA_LABEL) as Referencia[]).map((k) => (
+            <button key={k} type="button" aria-pressed={ref === k} onClick={() => setRef(k)}
+              className={`pill-option px-3 py-2 rounded-lg text-xs font-medium border ${ref === k ? "!border-blue-500/60 !bg-blue-500/10 !text-blue-400" : ""}`}>{REFERENCIA_LABEL[k]}</button>
+          ))}
+        </div>
+        <div className="flex gap-1" role="group" aria-label="Tipo de días">
           {([["hab", "Días hábiles"], ["cal", "Días calendario"]] as const).map(([k, label]) => (
             <button key={k} type="button" aria-pressed={modo === k} onClick={() => setModo(k)}
               className={`pill-option px-3 py-2 rounded-lg text-xs font-medium border ${modo === k ? "!border-blue-500/60 !bg-blue-500/10 !text-blue-400" : ""}`}>{label}</button>
@@ -106,7 +113,7 @@ export default function CumplimientoView({ leads, loading, error }: { leads: Lea
           <thead><tr className="border-b border-white/[0.07]">
             <th className={`${th} !text-left`}>Preventa</th><th className={`${th} !text-left w-64`}>Cumplimiento</th>
             <th className={th}>A tiempo</th><th className={th}>Tarde</th><th className={th}>Vencidas</th><th className={th}>En plazo</th>
-            <th className={th} title="Promedio de días entre la asignación y el cierre previsto">Plazo prom.</th>
+            <th className={th} title="Promedio de días entre la asignación y la fecha límite">Plazo prom.</th>
             <th className={th} title="Promedio de días entre la asignación y la entrega (o hoy, si está vencida)">Usado prom.</th>
           </tr></thead>
           <tbody>
@@ -141,7 +148,7 @@ export default function CumplimientoView({ leads, loading, error }: { leads: Lea
         <div className="max-h-[26rem] overflow-y-auto">
           <table className="w-full text-xs">
             <thead><tr className="border-b border-white/[0.07]">
-              <th className={`${th} !text-left`}>Lead</th><th className={`${th} !text-left`}>Preventa</th><th className={th}>Asignado</th><th className={th}>Cierre previsto</th>
+              <th className={`${th} !text-left`}>Lead</th><th className={`${th} !text-left`}>Preventa</th><th className={th}>Asignado</th><th className={th}>{REFERENCIA_LABEL[ref]}</th>
               <th className={th}>Entregado</th><th className={th}>Plazo</th><th className={th}>Usado</th><th className={th}>Resultado</th>
             </tr></thead>
             <tbody>
@@ -162,7 +169,7 @@ export default function CumplimientoView({ leads, loading, error }: { leads: Lea
           </table>
         </div>
         <p className="mt-2 text-[11px] text-slate-500">
-          Se mide contra el Cierre Previsto que tiene hoy el lead (Odoo no guarda sus cambios). Sin datos: falta la fecha de asignación o el cierre previsto, o este es anterior a la asignación. Días hábiles: sin sábados, domingos ni festivos de Colombia.
+          Se mide contra la fecha que tiene hoy el lead. Sin datos: falta la fecha de asignación o la fecha límite, o esta es anterior a la asignación. Días hábiles: sin sábados, domingos ni festivos de Colombia.
         </p>
       </div>
 

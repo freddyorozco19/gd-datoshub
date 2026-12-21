@@ -3,7 +3,8 @@ import type { PresalesTimeline } from "@/lib/odoo/client";
 import { diasCalendario, diasHabiles } from "@/lib/festivos";
 import { eventMatcher, rowKey } from "./presalesAsignaciones";
 
-/* Cumplimiento de preventa: cada asignación (lead + preventa + línea) se compara contra el Cierre Previsto.
+/* Cumplimiento de preventa: cada asignación (lead + preventa + línea) se compara contra una fecha límite
+   del lead: el Cierre Previsto o la Fecha Presentación de Oferta.
    Entrega = primer paso de ABIERTO a CERRADO desde la asignación. */
 
 export type Resultado = "a_tiempo" | "tarde" | "vencida" | "en_plazo" | "sin_datos" | "no_aplica";
@@ -11,11 +12,14 @@ export const RESULTADO_LABEL: Record<Resultado, string> = {
   a_tiempo: "A tiempo", tarde: "Tarde", vencida: "Vencida", en_plazo: "En plazo", sin_datos: "Sin datos", no_aplica: "No aplica",
 };
 
+export type Referencia = "cierre" | "oferta";
+export const REFERENCIA_LABEL: Record<Referencia, string> = { cierre: "Cierre previsto", oferta: "Presentación de oferta" };
+
 export interface Medicion {
   key: string;
   lead: Lead;
   asignado: string;            // fecha de asignación a preventa
-  previsto: string;            // cierre previsto actual (Odoo no guarda historial de este campo)
+  previsto: string;            // fecha límite actual según la referencia elegida
   entregado: string;
   resultado: Resultado;
   plazo: { cal: number; hab: number } | null;
@@ -25,7 +29,7 @@ export interface Medicion {
 const dia = (s: string | undefined) => (s ?? "").slice(0, 10);
 const dias = (a: string, b: string) => ({ cal: diasCalendario(a, b), hab: diasHabiles(a, b) });
 
-export function medir(rows: Lead[], timeline: PresalesTimeline, hoy: string): Medicion[] {
+export function medir(rows: Lead[], timeline: PresalesTimeline, hoy: string, ref: Referencia): Medicion[] {
   const match = eventMatcher(rows);
   const closes = new Map<string, string[]>();   // fila → fechas de entrega, en orden
   for (const c of timeline.closes) {
@@ -34,7 +38,7 @@ export function medir(rows: Lead[], timeline: PresalesTimeline, hoy: string): Me
   }
   return rows.filter((l) => l.preventa).map((lead): Medicion => {
     const asignado = dia(lead.fechaAsignacion);
-    const previsto = dia(lead.cierreEsperado);
+    const previsto = dia(ref === "cierre" ? lead.cierreEsperado : lead.fechaPresentacion);
     const entregado = asignado ? (closes.get(rowKey(lead)) ?? []).find((d) => d >= asignado) ?? "" : "";
     const base = { key: rowKey(lead), lead, asignado, previsto, entregado };
     if (!asignado || !previsto || previsto < asignado) return { ...base, resultado: "sin_datos", plazo: null, usado: null };
