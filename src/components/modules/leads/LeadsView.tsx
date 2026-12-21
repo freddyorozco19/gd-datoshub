@@ -8,7 +8,7 @@ import {
   ChevronLeft, ChevronRight,
   ChevronsLeft, ChevronsRight, X,
   Sparkles, Calendar,
-  Trophy, Maximize2, Briefcase, ClipboardList,
+  Trophy, Target, Maximize2, Briefcase, ClipboardList,
   Paperclip,
 } from "lucide-react";
 import type { Lead } from "@/lib/odoo/types";
@@ -23,6 +23,7 @@ import PresalesView from "./PresalesView";
 import LeadDetailModal from "./LeadDetailModal";
 import { uniqueEtapaActual } from "./etapaOrder";
 import InfoTip, { type InfoContent } from "@/components/ui/InfoTip";
+import CumplimientoView from "./CumplimientoView";
 import { agoHoverProps } from "@/components/ui/UpdatedAgo";
 
 /* ── helpers ─────────────────────────────────────────────────────────── */
@@ -919,14 +920,14 @@ interface Filters {
 
 
 /* ── componente principal ────────────────────────────────────────────── */
-type LeadsTab = "business" | "presales";
+type LeadsTab = "business" | "presales" | "cumplimiento";
 
 export default function LeadsView() {
   // la pestaña activa vive en la URL (/leads, /leads/business, /leads/presales) para
   // que las tabs sean enlaces reales: se pueden abrir en pestaña/ventana nueva, copiar el link, etc.
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  const urlTab: LeadsTab = pathname.endsWith("/presales") ? "presales" : "business";
+  const urlTab: LeadsTab = pathname.endsWith("/presales") ? "presales" : pathname.endsWith("/cumplimiento") ? "cumplimiento" : "business";
   // Presales solo para perfiles Líder y Administrador (rol en app_metadata)
   const [canViewPresales, setCanViewPresales] = useState(false);
   useEffect(() => {
@@ -1187,6 +1188,7 @@ export default function LeadsView() {
   const tabItems: { id: LeadsTab; href: string; label: string; icon: typeof Users }[] = [
     { id: "business", href: "/leads/business", label: "Business", icon: Briefcase },
     { id: "presales", href: "/leads/presales", label: "Presales", icon: ClipboardList },
+    { id: "cumplimiento", href: "/leads/cumplimiento", label: "Cumplimiento", icon: Target },
   ];
   const topbarTabs = (
     <>
@@ -1219,7 +1221,9 @@ export default function LeadsView() {
     <div className="flex flex-col h-full overflow-hidden">
       <Topbar title="Leads" subtitle="Oportunidades sincronizadas desde ODOO CRM" tabs={canViewPresales ? topbarTabs : undefined} />
 
-      {tab === "presales" && canViewPresales ? (
+      {tab === "cumplimiento" && canViewPresales ? (
+        <CumplimientoView leads={leads} loading={loading} error={error} />
+      ) : tab === "presales" && canViewPresales ? (
         <PresalesView leads={leads} loading={loading} error={error} onReload={loadLeads} updatedAt={lastFetch} LeadsListModal={DayLeadsModal} />
       ) : (
       <div className="flex-1 overflow-auto px-5 pb-5 pt-2.5 space-y-4 relative">
