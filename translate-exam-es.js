@@ -70,7 +70,7 @@ async function translateQuestion(page, q) {
   const optLetters   = (q.options || []).map(o => (o.match(/^([A-Z][.)]\s*)/) || [''])[0]);
   const iOpts        = (q.options || []).map((o, k) => push(optLetters[k] ? o.slice(optLetters[k].length) : o));
   const caRaw        = (q.correctAnswer || '').trim();
-  const iCa          = /^[A-E]{1,5}$/.test(caRaw) || q.statements?.length ? -1 : push(q.correctAnswer);
+  const iCa          = /^[A-F]{1,6}$/.test(caRaw) || q.statements?.length ? -1 : push(q.correctAnswer);
   const iExpl        = push(q.explanation);
   const iStmts       = (q.statements || []).map(s => push(s.text));
 

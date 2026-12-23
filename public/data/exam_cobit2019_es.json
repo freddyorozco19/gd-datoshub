@@ -1,0 +1,2852 @@
+{
+  "examTitle": "COBIT 2019",
+  "totalQuestions": 149,
+  "scrapedAt": "2026-10-06T14:48:47.806Z",
+  "questions": [
+    {
+      "number": "1",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes forma parte de los objetivos empresariales?",
+      "translation": "",
+      "options": [
+        "A. Necesidades de las partes interesadas",
+        "B. Objetivos organizacionales",
+        "C. estrategia empresarial"
+      ],
+      "correctAnswer": "A",
+      "explanation": "La cascada de objetivos de COBIT traduce las necesidades de las partes interesadas en objetivos empresariales, que posteriormente se utilizan para establecer objetivos de alineación y prioridades de gobierno o gestión.",
+      "learnMore": [
+        {
+          "text": "Applying the Goals Cascade to the COBIT 5 Principle Meeting Stakeholder Needs",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2017/applying-the-goals-cascade-to-the-cobit-5-principle-meeting-stakeholder-needs"
+        },
+        {
+          "text": "Employing COBIT 2019 for Enterprise Governance Strategy",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/employing-cobit-2019-for-enterprise-governance-strategy"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "2",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes es un componente de la gobernanza?",
+      "translation": "",
+      "options": [
+        "A. Elaborar planes para alinearse con la dirección marcada por el órgano de gobierno.",
+        "B. Actividades de seguimiento diseñadas para lograr los objetivos empresariales.",
+        "C. Evaluación de las necesidades de las partes interesadas para determinar los objetivos empresariales."
+      ],
+      "correctAnswer": "C",
+      "explanation": "La gobernanza incluye la evaluación de las necesidades, condiciones y opciones de las partes interesadas para establecer objetivos empresariales equilibrados y acordados. Esta es la parte de evaluación del modelo de gobernanza Evaluar, Dirigir y Monitorear (EDM).",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "3",
+      "questionType": "mc",
+      "questionText": "En la mayoría de las circunstancias, la responsabilidad de la gestión de la empresa recae en:",
+      "translation": "",
+      "options": [
+        "A. la oficina de gestión de proyectos.",
+        "B. el equipo de dirección ejecutiva.",
+        "C. la junta directiva."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La gestión planifica, construye, ejecuta y monitorea las actividades empresariales en consonancia con la dirección establecida por el órgano de gobierno. En la mayoría de las empresas, la dirección ejecutiva, encabezada por el director general, tiene esta responsabilidad; la junta directiva es principalmente responsable del gobierno más que de la gestión.",
+      "learnMore": [
+        {
+          "text": "COBIT 5 Mapping Exercise for Establishing Enterprise IT Strategy",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2016/cobit-5-mapping-exercise-for-establishing-enterprise-it-strategy"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "4",
+      "questionType": "mc",
+      "questionText": "¿Qué principio COBIT aborda la necesidad de considerar cómo los cambios en tecnología o estrategia afectan el sistema de gobierno empresarial en su conjunto?",
+      "translation": "",
+      "options": [
+        "A. Un sistema de gobierno debe adaptarse a las necesidades de la empresa.",
+        "B. Un sistema de gobernanza debe cubrir la empresa de principio a fin.",
+        "C. Un sistema de gobernanza debe ser dinámico."
+      ],
+      "correctAnswer": "C",
+      "explanation": "Un sistema de gobernanza debe ser dinámico porque los cambios en los factores de diseño, como la estrategia o la tecnología empresarial, requieren una evaluación de su impacto en la gobernanza empresarial del sistema de información y tecnología.",
+      "learnMore": [
+        {
+          "text": "COBIT 2019 and the IIA 2019 Guiding Principles of Corporate Governance",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-2019-and-the-iia-2019-guiding-principles-of-corporate-governance"
+        }
+      ],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "5",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes es un principio relacionado con los componentes clave de un marco de gobernanza?",
+      "translation": "",
+      "options": [
+        "A. La interacción entre componentes clave impedirá la automatización y, por lo tanto, debería ser limitada.",
+        "B. Las relaciones entre los componentes clave deben identificarse para maximizar la coherencia.",
+        "C. Los componentes clave deben funcionar de forma independiente para mantener la integridad."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Se deben identificar las relaciones entre los componentes del marco de gobernanza para que operen de manera cohesiva y consistente. Los componentes de la gobernanza están interrelacionados en lugar de ser independientes, y sus interacciones deben considerarse para respaldar una gobernanza eficaz.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "6",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes marcos ha servido como base para desarrollar una guía para el componente de gobernanza de COBIT de personas, habilidades y competencias?",
+      "translation": "",
+      "options": [
+        "A. Marco de políticas de seguridad sin",
+        "B. Marco de seguridad cibernética",
+        "C. Marco de habilidades para la era de la información"
+      ],
+      "correctAnswer": "C",
+      "explanation": "El Marco de Habilidades para la Era de la Información (SFIA) es un marco de competencias y habilidades que se utiliza para definir las habilidades y capacidades de la fuerza laboral. ISACA identifica SFIA como una guía relacionada para el componente de personas, habilidades y competencias de COBIT.",
+      "learnMore": [
+        {
+          "text": "ISACA: A Systematic Approach to Implementing a Governance System Using COBIT 2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2021/a-systematic-approach-to-implementing-a-governance-system-using-cobit-2019"
+        }
+      ],
+      "images": [],
+      "topic": "Introducción al marco"
+    },
+    {
+      "number": "7",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes es un principio clave asociado con el rol de Responsable (A) en una estructura organizacional?",
+      "translation": "",
+      "options": [
+        "A. La responsabilidad se puede delegar.",
+        "B. La rendición de cuentas debe ser aprobada por la junta.",
+        "C. La responsabilidad no se puede compartir."
+      ],
+      "correctAnswer": "C",
+      "explanation": "El rol de Responsable tiene la propiedad y la responsabilidad final por un resultado. Para preservar una propiedad clara, la responsabilidad no se puede compartir.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "8",
+      "questionType": "mc",
+      "questionText": "¿En COBIT, la creación de valor para las partes interesadas se define como cuál de las siguientes?",
+      "translation": "",
+      "options": [
+        "A. Obtención de beneficios a un costo de recursos controlado mientras se controla el riesgo.",
+        "B. Obtención de beneficios a un costo de recursos óptimo y al mismo tiempo optimizar el riesgo.",
+        "C. Obtención de beneficios a un costo de recursos reducido y al mismo tiempo mitigar el riesgo."
+      ],
+      "correctAnswer": "B",
+      "explanation": "COBIT define la creación de valor para las partes interesadas como equilibrar la realización de beneficios con la optimización de riesgos y la optimización de recursos; esto se expresa como la obtención de beneficios a un costo de recursos óptimo y al mismo tiempo se optimiza el riesgo.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "9",
+      "questionType": "mc",
+      "questionText": "El valor entregado por I&T debe ser:",
+      "translation": "",
+      "options": [
+        "A. alineados directamente con los valores en los que se centra el negocio.",
+        "B. enfocado exclusivamente en inversiones en I&T que generen beneficios financieros.",
+        "C. restringido a mantener y aumentar el valor derivado de las inversiones existentes en I&T."
+      ],
+      "correctAnswer": "A",
+      "explanation": "La I&T empresarial crea valor al respaldar las necesidades de las partes interesadas, los objetivos estratégicos y las metas empresariales de la empresa. Su valor es más amplio que los rendimientos financieros y no se limita a las inversiones existentes en I&T; debe estar alineado con los valores comerciales que la empresa prioriza.",
+      "learnMore": [
+        {
+          "text": "COBIT Foundation Certificate",
+          "url": "https://www.isaca.org/credentialing/cobit-foundation"
+        },
+        {
+          "text": "Employing COBIT 2019 for Enterprise Governance Strategy",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/employing-cobit-2019-for-enterprise-governance-strategy"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "10",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes beneficios resultantes del uso de COBIT está asociado principalmente con una parte interesada externa?",
+      "translation": "",
+      "options": [
+        "A. COBIT proporciona orientación sobre cómo organizar y monitorear el desempeño de I&T en toda la empresa.",
+        "B. COBIT ayuda a gestionar la dependencia del uso de proveedores de servicios externos.",
+        "C. COBIT ayuda a garantizar el cumplimiento de las normas y regulaciones aplicables."
+      ],
+      "correctAnswer": "C",
+      "explanation": "Las partes interesadas externas, como organismos gubernamentales y reguladores, exigen el cumplimiento de las leyes y regulaciones aplicables. COBIT apoya el cumplimiento gestionado de los requisitos externos, haciendo que el cumplimiento normativo sea el beneficio más directamente vinculado a esas partes interesadas.",
+      "learnMore": [
+        {
+          "text": "Applying the Goals Cascade to the COBIT 5 Principle Meeting Stakeholder Needs",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2017/applying-the-goals-cascade-to-the-cobit-5-principle-meeting-stakeholder-needs"
+        },
+        {
+          "text": "Optimizing Crypto Custody Operations With COBIT",
+          "url": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-3/optimizing-crypto-custody-operations-with-cobit"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "11",
+      "questionType": "mc",
+      "questionText": "El principal público objetivo de COBIT es:",
+      "translation": "",
+      "options": [
+        "A. cualquier persona responsable de la solución de gobernanza.",
+        "B. Profesionales de aseguramiento responsables de evaluar e informar sobre la existencia de controles internos.",
+        "C. Gestión empresarial y de TI responsable de la construcción e implementación de soluciones de I&T."
+      ],
+      "correctAnswer": "C",
+      "explanation": "El principal público objetivo de COBIT es la gestión empresarial y de TI, que son responsables de crear, implementar y ejecutar soluciones y servicios habilitados para I&T que respalden los objetivos empresariales; Los profesionales de aseguramiento y auditoría son una audiencia secundaria que utiliza COBIT como referencia para evaluar los controles en lugar de ser el público objetivo principal.",
+      "learnMore": [
+        {
+          "text": "ISACA - COBIT",
+          "url": "https://www.isaca.org/resources/cobit"
+        }
+      ],
+      "images": [],
+      "topic": "Introducción al marco"
+    },
+    {
+      "number": "12",
+      "questionType": "mc",
+      "questionText": "Dentro de un sistema de gobierno empresarial personalizado, un modelo de abastecimiento de información y tecnología está vinculado a:",
+      "translation": "",
+      "options": [
+        "A. factores de diseño.",
+        "B. marcos industriales relevantes.",
+        "C. áreas de enfoque."
+      ],
+      "correctAnswer": "A",
+      "explanation": "COBIT 2019 clasifica el modelo de abastecimiento de información y tecnología como un factor de diseño que influye en cómo se adapta un sistema de gobierno empresarial.",
+      "learnMore": [
+        {
+          "text": "ISACA: COBIT Design Factors",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/cobit-design-factors"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "13",
+      "questionType": "mc",
+      "questionText": "¿Qué componente de gobernanza es esencial para una toma de decisiones eficaz?",
+      "translation": "",
+      "options": [
+        "A. Personas, habilidades y competencias",
+        "B. Procesos",
+        "C. Estructuras organizativas"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Las estructuras organizacionales definen la autoridad para la toma de decisiones, la rendición de cuentas, los roles y las rutas de escalamiento, lo que permite que las decisiones de gobernanza se tomen de manera efectiva.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de Gobernanza y Componentes"
+    },
+    {
+      "number": "14",
+      "questionType": "mc",
+      "questionText": "La innovación y la diferenciación son ejemplos de:",
+      "translation": "",
+      "options": [
+        "A. Factores de riesgo del objetivo empresarial.",
+        "B. Factores de diseño de objetivos empresariales.",
+        "C. Factores de diseño de la estrategia empresarial."
+      ],
+      "correctAnswer": "C",
+      "explanation": "COBIT 2019 clasifica la Innovación/Diferenciación como un factor de diseño de la Estrategia Empresarial, que representa el posicionamiento estratégico y el enfoque comercial de una organización.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "15",
+      "questionType": "mc",
+      "questionText": "¿Cuál es el enfoque de una empresa con un factor de diseño de estrategia de liderazgo en costos?",
+      "translation": "",
+      "options": [
+        "A. Optimización de costes a largo plazo",
+        "B. Igualación de costos a mediano plazo",
+        "C. Minimización de costes a corto plazo"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Una estrategia de liderazgo en costos prioriza la minimización inmediata de los costos para mantener una posición de costos más bajos que los competidores. Esto respalda la eficiencia operativa y la entrega a bajo costo en lugar de limitarse a igualar los costos o perseguir un objetivo de optimización más amplio a largo plazo.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "16",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes debe definirse antes de poder determinar los objetivos de alineación?",
+      "translation": "",
+      "options": [
+        "A. Leyes y regulaciones externas",
+        "B. Impulsores y necesidades de las partes interesadas",
+        "C. Objetivos de gobernanza y gestión"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Los impulsores y necesidades de las partes interesadas proporcionan información para definir los objetivos de alineación a través de la cascada de objetivos. Las leyes y regulaciones externas pueden influir en esas necesidades, mientras que los objetivos de gobernanza y gestión se derivan después de que se establecen las metas de alineación.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "17",
+      "questionType": "mc",
+      "questionText": "Los diferentes niveles de involucramiento relacionados con roles y estructura organizacional se dividen PRINCIPALMENTE en:",
+      "translation": "",
+      "options": [
+        "A. niveles de gobierno y gestión.",
+        "B. niveles de responsabilidad y rendición de cuentas.",
+        "C. niveles operativos y profesionales."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Los roles y la estructura organizacional se dividen principalmente entre gobierno y gestión. La gobernanza proporciona supervisión y dirección, mientras que la dirección ejecuta actividades alineadas con esa dirección.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de Gobernanza y Componentes"
+    },
+    {
+      "number": "18",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes componentes debería actualizarse en un gráfico COBIT RACI para alinearlo con el contexto, las prioridades y la terminología preferida de la empresa?",
+      "translation": "",
+      "options": [
+        "A. Prácticas y actividades de procesos empresariales.",
+        "B. Roles empresariales y estructuras organizativas.",
+        "C. Procedimientos empresariales y descripciones de puestos."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Un gráfico COBIT RACI asigna responsabilidad y rendición de cuentas a los roles empresariales y estructuras organizativas. Esos roles y estructuras deben adaptarse al contexto, las prioridades y la terminología de la empresa. ISACA: Un nuevo COBIT está en la ciudad y realmente me gusta cómo se ve",
+      "learnMore": [
+        {
+          "text": "ISACA: A New COBIT Is in Town and I Really Like How It Looks",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "19",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes componentes de COBIT contiene una lista de artefactos con enlaces a las prácticas de gobernanza y gestión relevantes?",
+      "translation": "",
+      "options": [
+        "A. Flujo de información y elementos.",
+        "B. Estructuras organizativas",
+        "C. Políticas y procedimientos"
+      ],
+      "correctAnswer": "A",
+      "explanation": "El componente Elementos y flujos de información identifica artefactos de información y sus relaciones con las prácticas de gobernanza y gestión, incluidas las entradas y salidas utilizadas por esas prácticas.",
+      "learnMore": [
+        {
+          "text": "Building a Governance System: A Review of Information Flow and Items Component",
+          "url": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2020/building-a-governance-system-a-review-of-information-flow-and-items-component"
+        },
+        {
+          "text": "Strategies to Customize and Implement COBIT Best Practices",
+          "url": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2022/volume-36/strategies-to-customize-and-implement-cobit-best-practices"
+        }
+      ],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "20",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes es un requisito CRÍTICO cuando la función de TI es estratégica y esencial para el éxito del negocio?",
+      "translation": "",
+      "options": [
+        "A. Políticas y procedimientos de TI documentados.",
+        "B. Alta participación de roles relacionados con TI en las estructuras organizacionales.",
+        "C. Procesos relacionados con la seguridad de alta capacidad y optimización de riesgos garantizada"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Cuando la TI es estratégica y vital para el éxito del negocio, los roles relacionados con TI deben tener una fuerte participación en las estructuras organizacionales para que las prioridades, decisiones y gobernanza de TI se integren con la dirección del negocio.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "21",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes es la acción FINAL antes de completar el diseño de un sistema de gobierno de TI?",
+      "translation": "",
+      "options": [
+        "A. Resolver conflictos de prioridad inherentes",
+        "B. Determinar un modelo de abastecimiento",
+        "C. Seleccionar un método de implementación"
+      ],
+      "correctAnswer": "C",
+      "explanation": "En el flujo de trabajo de diseño del sistema de gobernanza de COBIT 2019, un modelo de abastecimiento es un factor de diseño de entrada y los conflictos de prioridad se abordan durante el análisis del diseño. Seleccionar el método de implementación es la acción final enumerada porque establece cómo se pondrá en práctica el sistema de gobernanza personalizado.",
+      "learnMore": [
+        {
+          "text": "COBIT Design Factors",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/cobit-design-factors"
+        },
+        {
+          "text": "Designing Your Organization’s Custom COBIT",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/designing-your-organizations-custom-cobit"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "22",
+      "questionType": "mc",
+      "questionText": "¿Cuál es la razón principal para que la gerencia realice una evaluación de la capacidad del proceso?",
+      "translation": "",
+      "options": [
+        "A. Para comprender mejor el estado actual en comparación con el objetivo.",
+        "B. Comprender mejor el costo de implementar el proceso mejorado.",
+        "C. Para comprender mejor el nivel actual de riesgo versus el riesgo futuro"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Una evaluación de la capacidad del proceso mide el desempeño actual del proceso en comparación con sus requisitos objetivo o de especificación, lo que permite a la gerencia comprender el estado existente y cualquier brecha de desempeño.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "23",
+      "questionType": "mc",
+      "questionText": "¿Qué función empresarial garantiza que la junta directiva se mantenga informada sobre las decisiones importantes relativas a la entrega de valor del despliegue de I&T, de acuerdo con la estrategia empresarial?",
+      "translation": "",
+      "options": [
+        "A. director de información",
+        "B. comité ejecutivo",
+        "C. director ejecutivo"
+      ],
+      "correctAnswer": "A",
+      "explanation": "El director de información lidera y dirige la función de I&T empresarial y garantiza que la junta reciba información sobre decisiones importantes de I&T y la entrega de valor para que esas decisiones permanezcan alineadas con la estrategia empresarial.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "24",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes es el objetivo PRINCIPAL de revisar la efectividad de un nuevo sistema de gobierno de TI que ha estado en funcionamiento durante 6 meses?",
+      "translation": "",
+      "options": [
+        "A. Obtención de apoyo de la dirección ejecutiva para el gobierno de TI",
+        "B. Identificación de requisitos de gobernanza adicionales",
+        "C. Evaluación de informes de desempeño empresarial"
+      ],
+      "correctAnswer": "B",
+      "explanation": "La revisión de un sistema operativo de gobierno de TI identifica si los procesos, controles, roles y mecanismos de toma de decisiones de gobierno necesitan refinamiento o requisitos adicionales. Esto respalda la mejora continua del marco de gobernanza.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "25",
+      "questionType": "mc",
+      "questionText": "Mientras que la entrega de valor se concentra en la creación de valor, la gestión de riesgos se concentra en ¿en cuál de los siguientes?",
+      "translation": "",
+      "options": [
+        "A. Logro de valor",
+        "B. Preservación del valor",
+        "C. Optimización de valor"
+      ],
+      "correctAnswer": "B",
+      "explanation": "La gestión de riesgos identifica, evalúa y trata la incertidumbre que podría dañar los objetivos, ayudando a salvaguardar el valor organizacional existente.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "26",
+      "questionType": "mc",
+      "questionText": "¿Cómo beneficia a una empresa la adaptabilidad de los factores de diseño de COBIT?",
+      "translation": "",
+      "options": [
+        "A. Permite a los usuarios definir y construir la estrategia de TI empresarial desde el marco.",
+        "B. Permite a los usuarios adaptar el marco para alinearlo con las necesidades empresariales específicas.",
+        "C. Permite a los usuarios modificar áreas de enfoque existentes y garantiza que no se puedan agregar otras nuevas."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Los factores de diseño de COBIT permiten a una empresa adaptar y priorizar su sistema de gobierno para que se alinee con sus necesidades, contexto, estrategia, perfil de riesgo y entorno tecnológico particulares.",
+      "learnMore": [
+        {
+          "text": "COBIT Design Factors",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/cobit-design-factors"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "27",
+      "questionType": "mc",
+      "questionText": "¿Qué componente del sistema de gobierno representa las entidades clave de toma de decisiones en una empresa?",
+      "translation": "",
+      "options": [
+        "A. Estructuras organizativas",
+        "B. Personas, habilidades y competencias",
+        "C. Principios, políticas y marcos"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Las estructuras organizativas son las entidades clave para la toma de decisiones de la empresa. Asignan autoridad y responsabilidad para las decisiones de gobernanza y gestión, mientras que las personas y las competencias proporcionan capacidades y los principios y políticas proporcionan orientación.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de Gobernanza y Componentes"
+    },
+    {
+      "number": "28",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes objetivos empresariales sería MÁS probable evaluado utilizando la métrica “porcentaje de servicios que cumplen o superan los objetivos de ingresos y participación de mercado”?",
+      "translation": "",
+      "options": [
+        "A. Optimización de los costes de los procesos de negocio.",
+        "B. Cultura de servicio orientada al cliente.",
+        "C. Portafolio de servicios competitivos"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Una cartera de servicios competitivos se evalúa en función de si sus servicios alcanzan objetivos de ingresos y participación de mercado, ya que esas medidas indican el desempeño del mercado y el éxito competitivo.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "29",
+      "questionType": "mc",
+      "questionText": "Al perfeccionar el alcance de un nuevo sistema de gobierno de TI en la fase de diseño, ¿cuál de los siguientes es el factor MÁS importante a considerar?",
+      "translation": "",
+      "options": [
+        "A. El tamaño de la empresa.",
+        "B. Ubicaciones nacionales o internacionales",
+        "C. Servicios en la nube versus servicios locales"
+      ],
+      "correctAnswer": "C",
+      "explanation": "El modelo de abastecimiento de TI es un factor de diseño utilizado para refinar el alcance de un sistema de gobierno empresarial. La elección entre servicios en la nube y servicios locales afecta las prioridades de gobernanza, los controles, las responsabilidades y los objetivos de gestión relacionados.",
+      "learnMore": [
+        {
+          "text": "COBIT 2019 and COBIT 5 Comparison",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-2019-and-cobit-5-comparison"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "30",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes debe completarse antes de que una empresa pueda determinar medidas de desempeño para una iniciativa de mejora de procesos?",
+      "translation": "",
+      "options": [
+        "A. Realizar una evaluación de capacidades.",
+        "B. Calcular el retorno de la inversión (ROI).",
+        "C. Realizar una evaluación de riesgos del proceso."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Una evaluación de capacidades establece el estado actual y la línea de base de un proceso, incluidas sus fortalezas, deficiencias y nivel de desempeño. Esa línea de base es necesaria para definir medidas y objetivos relevantes para una iniciativa de mejora de procesos.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "31",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes es MÁS esencial para garantizar el objetivo de disponibilidad y capacidad gestionadas?",
+      "translation": "",
+      "options": [
+        "A. Asignación de presupuestos para la continuidad del negocio",
+        "B. Predicción futura de las necesidades de recursos de I&T",
+        "C. Identificación de puntos únicos de falla."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La disponibilidad y la capacidad gestionadas requieren planificación de la demanda anticipada para que los recursos de I&T puedan satisfacer las necesidades futuras de disponibilidad, rendimiento y capacidad de manera rentable. La previsión de las necesidades futuras de recursos de I&T permite directamente esa planificación.",
+      "learnMore": [
+        {
+          "text": "Evaluating Business Service Continuity and Availability Using COBIT 2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/evaluating-business-service-continuity-and-availability-using-cobit-2019"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "32",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes objetivos empresariales se encuentra dentro de la dimensión Cliente del cuadro de mando integral de TI?",
+      "translation": "",
+      "options": [
+        "A. Entrega de programas a tiempo y dentro del presupuesto.",
+        "B. Innovación de productos y negocios.",
+        "C. Calidad de la información de gestión."
+      ],
+      "correctAnswer": "C",
+      "explanation": "La dimensión Cliente evalúa qué tan bien la TI satisface las necesidades de los usuarios comerciales. La calidad de la información de gestión es un resultado de cara al usuario, mientras que la entrega a tiempo y dentro del presupuesto mide la ejecución del proyecto y la innovación de productos/negocios mide la orientación futura.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "33",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes métricas permitiría MEJOR a una empresa evaluar un objetivo de alineación específicamente relacionado con la seguridad y privacidad de la información?",
+      "translation": "",
+      "options": [
+        "A. Proporción y alcance de decisiones empresariales erróneas en las que la información errónea relacionada con I&T fue un factor clave",
+        "B. Número de procesos comerciales críticos respaldados por infraestructura y aplicaciones actualizadas",
+        "C. Número de incidentes de confidencialidad que causaron pérdidas financieras, interrupción del negocio o vergüenza pública."
+      ],
+      "correctAnswer": "C",
+      "explanation": "La cantidad de incidentes de confidencialidad que causan pérdidas financieras, interrupciones comerciales o vergüenza pública mide directamente la efectividad de proteger la información confidencial y preservar la privacidad.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "34",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes métricas se alinearía adecuadamente con el objetivo de entrega de programas a tiempo, dentro del presupuesto y cumpliendo con los requisitos y estándares de calidad?",
+      "translation": "",
+      "options": [
+        "A. Porcentaje de partes interesadas satisfechas con la calidad del programa/proyecto",
+        "B. Porcentaje de personal empresarial satisfecho de que la prestación de servicios de TI cumple con los niveles de servicio acordados",
+        "C. Nivel de satisfacción de los usuarios con la calidad y disponibilidad de la información de gestión relacionada con I&T"
+      ],
+      "correctAnswer": "A",
+      "explanation": "La satisfacción de las partes interesadas con la calidad del programa/proyecto mide si los programas entregados cumplen con los estándares y requisitos de calidad esperados, alineándolos directamente con el objetivo establecido de ejecución del programa.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "35",
+      "questionType": "mc",
+      "questionText": "¿En qué dimensión del Cuadro de Mando Integral (BSC) de TI se clasifica el objetivo de alineación? La prestación de servicios de I&T en línea con los requisitos del negocio.",
+      "translation": "",
+      "options": [
+        "A. Cliente",
+        "B. Financiero",
+        "C. Interno"
+      ],
+      "correctAnswer": "A",
+      "explanation": "La prestación de servicios de I&T que cumplen con los requisitos comerciales refleja el valor y el resultado del servicio experimentado por las partes interesadas del negocio, que se mide en la dimensión Cliente del cuadro de mando integral de TI.",
+      "learnMore": [
+        {
+          "text": "ISACA: Evaluating Business Service Continuity and Availability Using COBIT 2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/evaluating-business-service-continuity-and-availability-using-cobit-2019"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "36",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes es MÁS importante para brindar confianza en las operaciones, confianza en que se lograrán los objetivos empresariales y una comprensión adecuada del riesgo residual?",
+      "translation": "",
+      "options": [
+        "A. Un plan de respuesta de continuidad de las operaciones",
+        "B. Un marco de gestión de riesgos",
+        "C. Un sistema gestionado de controles internos."
+      ],
+      "correctAnswer": "C",
+      "explanation": "Un sistema gestionado de controles internos proporciona seguridad continua sobre las operaciones y el logro de objetivos mediante la identificación, operación, seguimiento y mejora de los controles. También respalda la evaluación del riesgo que queda después de aplicar los controles, que es el riesgo residual.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "37",
+      "questionType": "mc",
+      "questionText": "¿Qué atributo es MÁS esencial para el nivel más alto de capacidad del proceso (Nivel 5)?",
+      "translation": "",
+      "options": [
+        "A. Búsqueda de la mejora continua",
+        "B. Pleno logro del objetivo del proceso.",
+        "C. Medidas cuantitativas de desempeño"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Capacidad de proceso El nivel 5 enfatiza la optimización del proceso a través de una mejora constante y continua. El logro total del propósito del proceso caracteriza un nivel de capacidad más bajo, y las medidas cuantitativas de desempeño son fundamentales para la gestión de Nivel 4.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "38",
+      "questionType": "mc",
+      "questionText": "¿A cuál de los siguientes es probable que el factor de diseño de una empresa altamente regulada le dé MÁS importancia?",
+      "translation": "",
+      "options": [
+        "A. Estrategia y operaciones gestionadas.",
+        "B. Productos y políticas de trabajo documentados.",
+        "C. Comprensión del negocio por parte de los profesionales de TI."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Los altos requisitos de cumplimiento normativo aumentan la necesidad de evidencia formal y auditable de que se definen y siguen los controles y las prácticas requeridas. Los productos y políticas de trabajo documentados proporcionan esa evidencia y respaldan el cumplimiento constante. COBIT 2019 trata los requisitos de cumplimiento como un factor de diseño que influye en las prioridades de gobernanza y gestión.",
+      "learnMore": [
+        {
+          "text": "Transitioning an Enterprise From COBIT 5 to COBIT 2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/transitioning-an-enterprise-from-cobit-5-to-cobit-2019"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "39",
+      "questionType": "mc",
+      "questionText": "¿Qué concepto de gestión de riesgos empresariales es MÁS importante comprender completamente antes de finalizar el diseño de un sistema de gobierno de TI?",
+      "translation": "",
+      "options": [
+        "A. La tolerancia al riesgo de la empresa.",
+        "B. El perfil de riesgo de la empresa.",
+        "C. El apetito por el riesgo de la empresa."
+      ],
+      "correctAnswer": "C",
+      "explanation": "El apetito por el riesgo establece la cantidad y el tipo de riesgo que la empresa está dispuesta a aceptar para alcanzar sus objetivos. Proporciona el límite estratégico para las decisiones, los controles, la supervisión y las respuestas a los riesgos de gobierno de TI. La tolerancia al riesgo define una desviación aceptable de ese apetito, y un perfil de riesgo describe la exposición actual.",
+      "learnMore": [
+        {
+          "text": "ISACA: Risk Appetite vs. Risk Tolerance—What Is the Difference?",
+          "url": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2022/risk-appetite-vs-risk-tolerance-what-is-the-difference"
+        }
+      ],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "40",
+      "questionType": "mc",
+      "questionText": "¿Qué elemento del caso de negocio MEJOR permite a la alta dirección evaluar el éxito futuro del programa de gobierno de TI?",
+      "translation": "",
+      "options": [
+        "A. Beneficios cuantificados",
+        "B. Perspectiva cualitativa",
+        "C. Justificación de la inversión"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Los beneficios cuantificados establecen resultados esperados mensurables, lo que permite a los altos directivos evaluar si el programa de gobierno de TI ofrece el valor previsto y tiene éxito con el tiempo.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Caso de negocio"
+    },
+    {
+      "number": "41",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes es esencial para ayudar a garantizar que los beneficios de un proyecto sean identificados y monitoreados continuamente?",
+      "translation": "",
+      "options": [
+        "A. Un caso de negocio bien desarrollado",
+        "B. Informes de gestión del valor ganado",
+        "C. Revisiones de etapa por parte de un equipo de gobierno"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Un caso de negocio bien desarrollado documenta los beneficios previstos, su justificación y las medidas utilizadas para realizar un seguimiento de la realización durante el ciclo de vida del proyecto. Proporciona la base para la gestión continua de beneficios.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "42",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes beneficios resultantes del uso de COBIT está asociado PRINCIPALMENTE con una parte interesada interna?",
+      "translation": "",
+      "options": [
+        "A. COBIT proporciona información sobre cómo obtener valor del uso de I&T.",
+        "B. COBIT ayuda a garantizar que las operaciones de un proveedor externo sean seguras.",
+        "C. COBIT ayuda a garantizar que exista un sistema de gobernanza para sostener el cumplimiento normativo."
+      ],
+      "correctAnswer": "A",
+      "explanation": "COBIT ayuda a las partes interesadas internas de la empresa, como la dirección ejecutiva, los gerentes comerciales y los gerentes de TI, a gobernar y gestionar la I&T para generar valor. Los proveedores y reguladores externos son partes interesadas externas; Por lo tanto, la seguridad de los proveedores y el cumplimiento normativo abordan principalmente las preocupaciones de las partes interesadas externas.",
+      "learnMore": [
+        {
+          "text": "Seven Key Features: Lessons and Tips From a COBIT Journey of 27 Years",
+          "url": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2023/volume-46/seven-key-features-lessons-and-tips-from-a-cobit-journey-of-27-years"
+        },
+        {
+          "text": "The Time for Sustainable Business Is Now: Leveraging COBIT 5 in Sustainable Businesses",
+          "url": "https://www.isaca.org/resources/isaca-journal/issues/2015/volume-3/the-time-for-sustainable-business-is-now-leveraging-cobit-5-in-sustainable-businesses"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "43",
+      "questionType": "mc",
+      "questionText": "Para obtener el MAYOR beneficio del marco COBIT, una parte interesada debe poseer un cierto nivel de experiencia y un conocimiento profundo de:",
+      "translation": "",
+      "options": [
+        "A. la función de cumplimiento normativo.",
+        "B. toda la empresa.",
+        "C. la función de TI."
+      ],
+      "correctAnswer": "B",
+      "explanation": "COBIT está destinado a la gobernanza y gestión de la información y la tecnología empresarial en toda la organización. Su orientación debe adaptarse a las necesidades de las partes interesadas, la misión, los objetivos, los procesos comerciales, la estructura organizacional, la tecnología y los requisitos de cumplimiento de la empresa; esto requiere una comprensión de toda la empresa. ISACA: Factores de diseño COBIT",
+      "learnMore": [
+        {
+          "text": "ISACA: COBIT Design Factors",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/cobit-design-factors"
+        }
+      ],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "44",
+      "questionType": "mc",
+      "questionText": "¿Qué publicación de COBIT 2019 incluye un flujo de trabajo para planificar un sistema de gobierno personalizado para una empresa?",
+      "translation": "",
+      "options": [
+        "A. Guía de implementación de COBIT 2019: Implementación y optimización de una solución de gobernanza de la información y la tecnología",
+        "B. Marco COBIT 2019: Objetivos de Gobernanza y Gestión",
+        "C. Guía de diseño COBIT 2019: Diseño de una solución de gobernanza de la información y la tecnología"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Guía de diseño COBIT 2019: Diseño de una solución de gobernanza de la información y la tecnología proporciona el flujo de trabajo de diseño del sistema de gobernanza. Aplica factores de diseño para adaptar y priorizar el sistema de gobierno empresarial de acuerdo con el contexto y la estrategia de la empresa.",
+      "learnMore": [
+        {
+          "text": "ISACA: Designing Your Organization’s Custom COBIT",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/designing-your-organizations-custom-cobit"
+        },
+        {
+          "text": "ISACA: New COBIT 2019 Resources Help Organizations Design and Implement Tailored Governance Systems",
+          "url": "https://www.isaca.org/about-us/newsroom/press-releases/2018/new-cobit-2019-resources-help-organizations-design-and-implement-tailored-governance-systems"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "45",
+      "questionType": "mc",
+      "questionText": "¿Qué componente del sistema de gobernanza convierte el comportamiento deseado en una guía práctica?",
+      "translation": "",
+      "options": [
+        "A. Cultura, ética y comportamiento.",
+        "B. Principios, políticas y marcos",
+        "C. Personas, habilidades y competencias"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Los principios, políticas y marcos traducen el comportamiento esperado o deseado en una guía práctica que se puede aplicar en toda la empresa.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de Gobernanza y Componentes"
+    },
+    {
+      "number": "46",
+      "questionType": "mc",
+      "questionText": "¿Qué factor de diseño del “papel de TI” se considera un impulsor de la innovación de servicios y procesos de negocio?",
+      "translation": "",
+      "options": [
+        "A. Cambio de rumbo",
+        "B. estratégico",
+        "C. Soporte"
+      ],
+      "correctAnswer": "B",
+      "explanation": "El papel estratégico de la TI la posiciona como un impulsor de la innovación de servicios y procesos de negocio.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "47",
+      "questionType": "mc",
+      "questionText": "¿Qué opción caracteriza MEJOR los objetivos del dominio Evaluar, Dirigir y Monitorear (EDM)?",
+      "translation": "",
+      "options": [
+        "A. Abordar la prestación operativa y el soporte de los servicios de I&T, incluida la seguridad.",
+        "B. Abordar la organización general, la estrategia y las actividades de soporte para TI.",
+        "C. Evaluar opciones estratégicas y orientar a la alta dirección sobre las opciones elegidas."
+      ],
+      "correctAnswer": "C",
+      "explanation": "El dominio EDM cubre actividades de gobernanza que evalúan opciones estratégicas, dirigen a la alta dirección estableciendo prioridades y decisiones y monitorean los resultados. Su objetivo es, por tanto, evaluar alternativas estratégicas y orientar a la alta dirección sobre las opciones seleccionadas.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "48",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes es un componente del sistema de gobierno que proporciona a una empresa las herramientas y sistemas para el procesamiento de I&T?",
+      "translation": "",
+      "options": [
+        "A. Principios, políticas y marcos",
+        "B. Información",
+        "C. Servicios, infraestructura y aplicaciones."
+      ],
+      "correctAnswer": "C",
+      "explanation": "En COBIT, los servicios, la infraestructura y las aplicaciones son los componentes que proporcionan a la empresa las herramientas y sistemas necesarios para el procesamiento de la información y la tecnología (I&T).",
+      "learnMore": [
+        {
+          "text": "ISACA: A Systematic Approach to Implementing a Governance System Using COBIT 2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2021/a-systematic-approach-to-implementing-a-governance-system-using-cobit-2019"
+        }
+      ],
+      "images": [],
+      "topic": "Sistema de Gobernanza y Componentes"
+    },
+    {
+      "number": "49",
+      "questionType": "mc",
+      "questionText": "COBIT 2019 Por Isaca · Modo de preguntas EXAMEN CADEMI Buscar Ctrl K MODOS Navegar Guardado Aprender Examen JUEGOS Blitz Supervivencia HERRAMIENTAS Preparación BETA Notas del AstroTutor freddy.orozco729 freddy.orozco729@gmail.com Exámenes / Isaca / COBIT 2019 / Qué figura representa MEJOR el contexto de un sistema de gobierno empresarial de la información y la tecnología (EGIT)... Pregunta 49 Marco Introducción Qué figura representa MEJOR el contexto de ¿Un sistema de gobernanza empresarial de la información y la tecnología (EGIT)?",
+      "translation": "",
+      "options": [
+        "A. [imagen]",
+        "B. [imagen]",
+        "C. [imagen]",
+        "D. [imagen]"
+      ],
+      "correctAnswer": "B",
+      "explanation": "La gobernanza empresarial de la información y la tecnología permite a las empresas y a las partes interesadas de TI cumplir con sus responsabilidades en apoyo de la alineación entre el negocio y la TI y la creación de valor empresarial a partir de inversiones habilitadas por I&T. La secuencia correspondiente es EGIT → Alineación empresarial/TI → Creación de valor.",
+      "learnMore": [
+        {
+          "text": "ISACA: A COBIT 2019 Use Case: Financial Institutions in Georgia",
+          "url": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2022/a-cobit-2019-use-case-financial-institutions-in-georgia"
+        }
+      ],
+      "images": [],
+      "topic": "Introducción al marco"
+    },
+    {
+      "number": "50",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes opciones caracteriza MEJOR el objetivo de mantener una cultura de servicio orientada al cliente?",
+      "translation": "",
+      "options": [
+        "A. Objetivo de gobernanza",
+        "B. Objetivo de alineación",
+        "C. Objetivo empresarial"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Una cultura de servicio orientada al cliente se clasifica como un objetivo empresarial en la cascada de objetivos de COBIT porque refleja un resultado empresarial centrado en los clientes y la prestación de servicios.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "51",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes componentes del sistema de gobernanza es MÁS probable que se subestime como factor del éxito de las actividades de gobernanza y gestión?",
+      "translation": "",
+      "options": [
+        "A. Cultura, ética y comportamiento.",
+        "B. Personas, habilidades y competencias",
+        "C. Principios, políticas y marcos"
+      ],
+      "correctAnswer": "A",
+      "explanation": "La cultura, la ética y el comportamiento dan forma a la conducta individual y empresarial que permite que la gobernanza y la gestión funcionen en la práctica. COBIT caracteriza este componente como a menudo subestimado como un factor de éxito en las actividades de gobierno y gestión.",
+      "learnMore": [
+        {
+          "text": "Using COBIT 2019 to Proactively Mitigate the Impact of COVID-19",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2021/using-cobit-2019-to-proactively-mitigate-the-impact-of-covid-19"
+        }
+      ],
+      "images": [],
+      "topic": "Sistema de Gobernanza y Componentes"
+    },
+    {
+      "number": "52",
+      "questionType": "mc",
+      "questionText": "¿Qué dimensión del cuadro de mando integral (BSC) se alinea con el objetivo empresarial titulado Optimización de los costos de los procesos comerciales?",
+      "translation": "",
+      "options": [
+        "A. Crecimiento",
+        "B. Cliente",
+        "C. Interno"
+      ],
+      "correctAnswer": "C",
+      "explanation": "En la agrupación de objetivos empresariales basada en el Cuadro de Mando Integral de COBIT, la optimización de los costos de los procesos de negocio es un objetivo de dimensión interna porque apunta a la eficiencia y el costo de los procesos internos de la empresa. ISACA identifica las dimensiones del BSC como financiera, de clientes, interna y de aprendizaje y crecimiento.",
+      "learnMore": [
+        {
+          "text": "Performance Measurement Metrics for IT Governance",
+          "url": "https://www.isaca.org/resources/isaca-journal/issues/2016/volume-6/performance-measurement-metrics-for-it-governance"
+        },
+        {
+          "text": "Implementing COBIT 5 at ENTSO-E",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2016/implementing-cobit-5-at-entso-e"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "53",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes es una métrica adecuada asociada con un objetivo empresarial de continuidad y disponibilidad del servicio empresarial?",
+      "translation": "",
+      "options": [
+        "A. Niveles de satisfacción de la junta directiva y la dirección ejecutiva con las capacidades de los procesos de negocio.",
+        "B. Relación de incidentes significativos que no fueron identificados en las evaluaciones de riesgos vs. incidentes totales",
+        "C. Número de horas de procesamiento comercial perdidas debido a interrupciones no planificadas del servicio"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Las horas de procesamiento comercial perdidas como resultado de interrupciones del servicio no planificadas miden directamente el impacto operativo de las interrupciones y, por lo tanto, indican la continuidad y disponibilidad del servicio comercial.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "54",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes objetivos de gestión se relaciona con la optimización del rendimiento del sistema?",
+      "translation": "",
+      "options": [
+        "A. Marco de gestión de I&T gestionado",
+        "B. Disponibilidad y capacidad gestionadas",
+        "C. Acuerdos de servicios gestionados"
+      ],
+      "correctAnswer": "B",
+      "explanation": "La disponibilidad y la capacidad administradas abordan el mantenimiento de suficiente disponibilidad del servicio y capacidad de recursos para satisfacer las necesidades de rendimiento. COBIT identifica esto como objetivo BAI04.",
+      "learnMore": [
+        {
+          "text": "Evaluating Business Service Continuity and Availability Using COBIT 2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/evaluating-business-service-continuity-and-availability-using-cobit-2019"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "55",
+      "questionType": "mc",
+      "questionText": "¿Qué opción caracteriza MEJOR el objetivo de gestión de la innovación gestionada en el modelo central de COBIT?",
+      "translation": "",
+      "options": [
+        "A. Optimice las capacidades de TI disponibles para respaldar la estrategia y la hoja de ruta de TI.",
+        "B. Lograr una ventaja competitiva, mejorar la experiencia del cliente y mejorar la eficacia operativa.",
+        "C. Apoyar la estrategia de transformación digital de la organización y entregar el valor deseado."
+      ],
+      "correctAnswer": "B",
+      "explanation": "COBIT APO04 (Innovación Gestionada) tiene como objetivo crear una ventaja competitiva, mejorar la experiencia del cliente y mejorar la eficacia operativa mediante el uso de desarrollos de I&T y tecnologías emergentes.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "56",
+      "questionType": "mc",
+      "questionText": "Una vez que los objetivos del departamento de TI se han alineado con los objetivos empresariales, el SIGUIENTE paso es vincular los objetivos de alineación a:",
+      "translation": "",
+      "options": [
+        "A. objetivos de gobernanza y gestión.",
+        "B. prácticas de gobierno y gestión.",
+        "C. métricas de desempeño de gobierno y gestión."
+      ],
+      "correctAnswer": "A",
+      "explanation": "En la cascada de objetivos de COBIT, los objetivos de alineación se asignan a los objetivos de gobernanza y gestión aplicables. Posteriormente, esos objetivos pueden respaldarse con prácticas asociadas y medirse mediante métricas.",
+      "learnMore": [
+        {
+          "text": "A Systematic Approach to Implementing a Governance System Using COBIT 2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2021/a-systematic-approach-to-implementing-a-governance-system-using-cobit-2019"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "57",
+      "questionType": "mc",
+      "questionText": "¿Qué componente de los objetivos de gobernanza y gestión incluye el nivel de capacidad esperado?",
+      "translation": "",
+      "options": [
+        "A. Actividades de proceso",
+        "B. Objetivos de alineación",
+        "C. Estructura organizativa"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Las actividades de proceso son parte del componente de proceso de un objetivo de gestión o gobierno de COBIT, cuya información documentada incluye el nivel de capacidad esperado. Los objetivos de alineación vinculan los objetivos empresariales con los objetivos relacionados con TI, mientras que las estructuras organizativas definen las entidades y responsabilidades de toma de decisiones.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "58",
+      "questionType": "mc",
+      "questionText": "¿Cómo apoyan los niveles de capacidad asignados en el modelo central de COBIT el logro de los diferentes niveles de capacidad?",
+      "translation": "",
+      "options": [
+        "A. Definiendo una estructura organizacional con roles y responsabilidades específicas.",
+        "B. Estableciendo métricas de rendimiento para los objetivos facilitadores",
+        "C. Proporcionando una definición clara de los procesos y actividades requeridas."
+      ],
+      "correctAnswer": "C",
+      "explanation": "COBIT asigna niveles de capacidad a las actividades de proceso de modo que cada nivel de capacidad tenga una definición clara de los procesos relevantes y las actividades requeridas. Esto permite a una organización determinar las actividades necesarias para alcanzar un nivel de capacidad particular.",
+      "learnMore": [
+        {
+          "text": "COBIT and IT Audit: A Partnership for Eternity",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-and-it-audit-a-partnership-for-eternity"
+        }
+      ],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "59",
+      "questionType": "mc",
+      "questionText": "Según la Integración del Modelo de Madurez de Capacidad (CMMI), ¿cuál de los siguientes caracteriza MEJOR el Nivel 2 entre los cinco niveles de madurez del proceso?",
+      "translation": "",
+      "options": [
+        "A. El proceso logra su propósito mediante la aplicación de un conjunto básico, pero completo, de actividades que pueden caracterizarse como realizadas.",
+        "B. El proceso logra su propósito de una manera mucho más organizada utilizando los activos organizacionales y los procesos generalmente están bien definidos.",
+        "C. El proceso logra más o menos su propósito mediante la aplicación de un conjunto incompleto de actividades que pueden caracterizarse como intuitivas y poco organizadas."
+      ],
+      "correctAnswer": "A",
+      "explanation": "El nivel 2 se logra cuando un proceso cumple su propósito utilizando un conjunto básico, pero completo, de actividades caracterizadas como realizadas. Los procesos que utilizan activos organizacionales y típicamente están bien definidos corresponden al Nivel 3; Las actividades incompletas e intuitivas corresponden al nivel 1.",
+      "learnMore": [
+        {
+          "text": "ISACA: Defining Target Capability Levels in COBIT 2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/defining-target-capability-levels-in-cobit-2019-a-proposal-for-refinement"
+        },
+        {
+          "text": "CMMI Institute: CMMI Levels of Capability and Performance",
+          "url": "https://cmmiinstitute.com/learning/appraisals/levels?source=post_page-----a9f68d143039--------------------------------"
+        }
+      ],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "60",
+      "questionType": "mc",
+      "questionText": "¿Qué aspecto de una estructura organizacional es MÁS crítico para garantizar un desempeño efectivo?",
+      "translation": "",
+      "options": [
+        "A. Se definen y aplican procedimientos de escalamiento.",
+        "B. Los recursos necesarios se ponen a disposición, se asignan y se utilizan.",
+        "C. Existe un mandato claramente entendido y bien documentado."
+      ],
+      "correctAnswer": "C",
+      "explanation": "Un mandato claramente entendido y bien documentado establece el propósito, el alcance, la autoridad y la responsabilidad de una estructura organizacional. Esto permite a los miembros actuar de manera coherente y hace que las prácticas de apoyo, como la asignación de recursos y los procedimientos de escalamiento, sean efectivas.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "61",
+      "questionType": "mc",
+      "questionText": "¿Qué componente de COBIT es el principal impulsor para llevar a cabo las acciones correctivas necesarias para cumplir con los objetivos de gobernanza o gestión?",
+      "translation": "",
+      "options": [
+        "A. Personas, habilidades y competencias",
+        "B. Estructuras organizativas",
+        "C. Principios, políticas y marcos"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Los principios, políticas y marcos proporcionan las directivas y la orientación práctica que impulsan las acciones correctivas necesarias para lograr los objetivos de gobernanza o gestión.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "62",
+      "questionType": "mc",
+      "questionText": "Al priorizar las iniciativas de mejora, ¿cuál de las siguientes debería programarse para finalizar PRIMERO?",
+      "translation": "",
+      "options": [
+        "A. Iniciativas que son las menos costosas para reducir el riesgo por fracaso.",
+        "B. Iniciativas con el menor costo independientemente del valor comercial esperado",
+        "C. Iniciativas que son más fáciles de lograr y que generarán beneficios comerciales"
+      ],
+      "correctAnswer": "C",
+      "explanation": "El trabajo de mejora inicial debe favorecer iniciativas alcanzables que brinden beneficios comerciales, creando valor rápidamente y generando apoyo para futuras mejoras. El costo por sí solo no es un criterio de priorización suficiente cuando se desconoce o se ignora el valor comercial esperado.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "63",
+      "questionType": "mc",
+      "questionText": "Dentro de un diagrama de estructura organizacional (RACI), ¿qué rol impulsa una tarea o proceso en particular?",
+      "translation": "",
+      "options": [
+        "A. Rol Responsable (R)",
+        "B. Rol responsable (A)",
+        "C. Rol informado (yo)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "El rol de Responsable (R) lleva a cabo e impulsa el trabajo asociado con la tarea o proceso. El rol Responsable tiene la propiedad final y el rol Informado se mantiene actualizado.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de Gobernanza y Componentes"
+    },
+    {
+      "number": "64",
+      "questionType": "mc",
+      "questionText": "Una empresa especializada en desarrollo de software está diseñando un nuevo sistema de gobierno de TI mientras realiza la transición de un enfoque tradicional en cascada a un enfoque más ágil. ¿A qué paso de la fase de diseño afectaría MÁS esta transición?",
+      "translation": "",
+      "options": [
+        "A. Requisitos de cumplimiento",
+        "B. Método de implementación",
+        "C. Modelo de abastecimiento"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Una transición de cascada a ágil afecta principalmente al método de implementación de TI porque Agile cambia el enfoque de desarrollo y entrega. COBIT identifica los métodos de TI, incluidos Agile y DevOps, como factores tácticos de diseño del sistema de gobierno; Los requisitos de cumplimiento y el modelo de abastecimiento son factores separados.",
+      "learnMore": [
+        {
+          "text": "COBIT Design Factors",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/cobit-design-factors"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "65",
+      "questionType": "mc",
+      "questionText": "Según los principios del marco de gobernanza, ¿cuál de las siguientes es una consideración PRIMARIA al abordar nuevas cuestiones en un marco flexible y abierto?",
+      "translation": "",
+      "options": [
+        "A. Mantener la integridad y la coherencia",
+        "B. Alinearse con las políticas y procedimientos internos de TI",
+        "C. Identificación de estándares industriales relacionados"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Un marco de gobernanza COBIT flexible y abierto debe poder incorporar contenido nuevo y abordar problemas emergentes sin comprometer su integridad y coherencia. La alineación con los principales estándares es un principio marco distinto.",
+      "learnMore": [
+        {
+          "text": "COBIT 2019 and COBIT 5 Comparison",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-2019-and-cobit-5-comparison"
+        }
+      ],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "66",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes representa un principio de un marco de gobernanza apropiado?",
+      "translation": "",
+      "options": [
+        "A. Debe basarse en un modelo conceptual.",
+        "B. Debería ser independiente de otras normas, marcos y regulaciones.",
+        "C. Debe ser autónomo y no permitir la adición de contenido nuevo."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Un marco de gobernanza adecuado debe basarse en un modelo conceptual que defina sus componentes clave y sus relaciones, promoviendo la coherencia y permitiendo la automatización. También debe permanecer abierto y flexible y alinearse con los estándares, marcos y regulaciones relacionados.",
+      "learnMore": [
+        {
+          "text": "COBIT 2019 and COBIT 5 Comparison",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-2019-and-cobit-5-comparison"
+        }
+      ],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "67",
+      "questionType": "mc",
+      "questionText": "El gobierno de TI ha funcionado durante tres años y está logrando satisfactoriamente los resultados previstos. ¿Cuál es el propósito PRINCIPAL de reevaluar el plan estratégico de TI?",
+      "translation": "",
+      "options": [
+        "A. Para reducir los costos de prestación de servicios",
+        "B. Para identificar nuevos riesgos emergentes",
+        "C. Para evaluar oportunidades de mejora"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Reevaluar un plan estratégico de TI después de un desempeño satisfactorio sostenido respalda principalmente la mejora continua al identificar oportunidades para mejorar el plan, su alineación y su efectividad a lo largo del tiempo.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "68",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes dominios aborda la definición de soluciones de TI y su integración en los procesos de negocio?",
+      "translation": "",
+      "options": [
+        "A. Alinear, planificar y organizar (APO)",
+        "B. Entrega, servicio y soporte (DSS)",
+        "C. Construir, adquirir e implementar (BAI)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "El dominio Construir, Adquirir e Implementar (BAI) cubre la identificación y definición de soluciones de TI, su adquisición o desarrollo, y su implementación e integración en procesos de negocio.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "69",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes es CRÍTICO para garantizar que las decisiones relacionadas con I&T se alineen con las estrategias y objetivos de la empresa?",
+      "translation": "",
+      "options": [
+        "A. Se confirma el cumplimiento de los requisitos legales, contractuales y reglamentarios.",
+        "B. Los procesos de tecnología e innovación son supervisados por el directorio.",
+        "C. La garantía de los controles se obtiene de auditores de TI independientes."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La supervisión de la tecnología y la innovación por parte de la junta es esencial para la gobernanza porque proporciona dirección estratégica y ayuda a garantizar que las decisiones relacionadas con I&T respalden las estrategias y objetivos de la empresa. La validación del cumplimiento y la garantía de auditoría independiente abordan la garantía de conformidad y control en lugar de la alineación estratégica.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "70",
+      "questionType": "mc",
+      "questionText": "Al evaluar estructuras organizativas, lo MÁS útil es que los subcriterios de cada criterio estén definidos y conectados con:",
+      "translation": "",
+      "options": [
+        "A. descripciones de trabajo.",
+        "B. niveles de capacidad.",
+        "C. métricas de desempeño."
+      ],
+      "correctAnswer": "C",
+      "explanation": "Las métricas de desempeño proporcionan evidencia objetiva y mensurable para evaluar si una estructura organizacional es efectiva y respalda los resultados organizacionales previstos.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "71",
+      "questionType": "mc",
+      "questionText": "Los gerentes de línea de negocios en una empresa han expresado su preocupación de que el costo de las mejoras requeridas por la gobernanza se perciba como demasiado alto. ¿Cómo puede el equipo de gobierno de TI abordar MEJOR esta preocupación?",
+      "translation": "",
+      "options": [
+        "A. Mejorar la comunicación de los beneficios empresariales.",
+        "B. Involucrar a los gerentes de línea de negocio en el proceso de planificación de mejoras.",
+        "C. Comparta el análisis del retorno de la inversión (ROI)."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Involucrar a los gerentes de línea de negocios en la planificación de mejoras crea una propiedad compartida de las prioridades, los costos y el valor comercial esperado. Su participación ayuda a garantizar que las mejoras de la gobernanza tengan el alcance adecuado y estén alineadas con las necesidades del negocio, reduciendo la percepción de que el gasto se impone sin valor suficiente.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Caso de negocio"
+    },
+    {
+      "number": "72",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes representa un principio rector en el desarrollo de COBIT?",
+      "translation": "",
+      "options": [
+        "A. COBIT se alinea con otros estándares, marcos y regulaciones de I&T relevantes y relacionados",
+        "B. COBIT incluye contenido relevante de otros estándares, marcos y regulaciones de I&T relacionados.",
+        "C. COBIT sirve como un marco independiente integral que cubre todas las actividades relevantes relacionadas con I&T."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Un principio del marco de gobernanza de COBIT es la alineación con los principales estándares, marcos y regulaciones relacionados. COBIT es un marco general: hace referencia y ayuda a integrar estándares externos y requisitos regulatorios relacionados en lugar de incluir todo su contenido o actuar como un reemplazo completo e independiente de ellos.",
+      "learnMore": [
+        {
+          "text": "COBIT 2019 and COBIT 5 Comparison",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-2019-and-cobit-5-comparison"
+        },
+        {
+          "text": "COBIT 2019 and the IIA 2019 Guiding Principles of Corporate Governance",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-2019-and-the-iia-2019-guiding-principles-of-corporate-governance"
+        }
+      ],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "73",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes es una característica compartida de los niveles de capacidad del proceso 2 a 5?",
+      "translation": "",
+      "options": [
+        "A. Se monitorea el desempeño del proceso.",
+        "B. Se logra el propósito del proceso.",
+        "C. La descripción del proceso está bien definida."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Todos los niveles de capacidad del proceso 2 a 5 incluyen el atributo fundamental de desempeño del proceso: el proceso logra su propósito. Los atributos adicionales en niveles superiores añaden capacidades de gestión, definición, control cuantitativo e innovación.",
+      "learnMore": [
+        {
+          "text": "ISO/IEC 33020:2019 — Process measurement framework for assessment of process capability",
+          "url": "https://www.iso.org/standard/78526.html"
+        }
+      ],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "74",
+      "questionType": "mc",
+      "questionText": "Al diseñar un sistema de gobierno de TI, el siguiente paso después de considerar los objetivos comerciales estratégicos de la empresa es evaluar:",
+      "translation": "",
+      "options": [
+        "A. el perfil de riesgo de la empresa.",
+        "B. El método de implementación de TI.",
+        "C. El papel de TI dentro de la empresa."
+      ],
+      "correctAnswer": "A",
+      "explanation": "El perfil de riesgo empresarial identifica los riesgos relacionados con TI a los que está expuesta la empresa y destaca los riesgos que exceden su apetito de riesgo. Se evalúa con la estrategia y los objetivos empresariales en el alcance inicial del diseño del sistema de gobierno, mientras que el papel de TI y los métodos de implementación de TI se refinan posteriormente los factores de diseño.",
+      "learnMore": [
+        {
+          "text": "COBIT 2019 and COBIT 5 Comparison",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-2019-and-cobit-5-comparison"
+        },
+        {
+          "text": "Developing the IT Audit Plan Using COBIT 2019",
+          "url": "https://www.isaca.org/resources/isaca-journal/issues/2019/volume-3/developing-the-it-audit-plan-using-cobit-2019"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "75",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes características caracteriza el modelo de desempeño COBIT?",
+      "translation": "",
+      "options": [
+        "A. El modelo de desempeño de COBIT es un modelo independiente que se puede utilizar junto con el modelo central de COBIT.",
+        "B. El modelo de desempeño de COBIT está integrado en el modelo central de COBIT.",
+        "C. El modelo de desempeño de COBIT es único y no está alineado con los modelos de madurez y capacidad existentes."
+      ],
+      "correctAnswer": "B",
+      "explanation": "El modelo de desempeño COBIT está integrado en el modelo conceptual/central de COBIT. También se alinea y amplía los conceptos de capacidad y madurez de CMMI, en lugar de ser un modelo separado o no alineado.",
+      "learnMore": [
+        {
+          "text": "Introducing COBIT 2019: The Motivation for the Update",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2018/introducing-cobit-2019-the-motivation-for-the-update"
+        },
+        {
+          "text": "Using COBIT 2019 Performance Management Model to Assess Governance and Management Objectives",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/using-cobit-2019-performance-management-model-to-assess-governance-and-management-objectives"
+        }
+      ],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "76",
+      "questionType": "mc",
+      "questionText": "¿A qué dimensión del cuadro de mando integral de TI (BSQ) pertenece el objetivo de alineación “Personal competente y motivado con conocimiento mutuo de la tecnología y el negocio”?",
+      "translation": "",
+      "options": [
+        "A. Interno",
+        "B. Cliente",
+        "C. Aprendizaje y crecimiento"
+      ],
+      "correctAnswer": "C",
+      "explanation": "La dimensión de aprendizaje y crecimiento cubre las habilidades de los empleados, la motivación, el intercambio de conocimientos y las capacidades organizativas necesarias para mejorar y respaldar los objetivos comerciales.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "77",
+      "questionType": "mc",
+      "questionText": "Dentro del componente de estructuras organizacionales de COBIT, ¿qué rol es exclusivamente responsable del éxito y cumplimiento de las tareas asignadas?",
+      "translation": "",
+      "options": [
+        "A. Responsable (R)",
+        "B. Responsable (A)",
+        "C. Consultado (C)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "En un gráfico COBIT RACI, el rol Responsable (A) representa el éxito de la tarea. El responsable (R) realiza el trabajo, mientras que el consultado (C) proporciona información.",
+      "learnMore": [
+        {
+          "text": "ISACA: Improving the RFP and Contracts Process With COBIT 5",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2014/improving-the-rfp-and-contracts-process-with-cobit-5"
+        }
+      ],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "78",
+      "questionType": "mc",
+      "questionText": "Según los principios de un sistema de gobernanza, el valor creado mediante el uso de I&T refleja:",
+      "translation": "",
+      "options": [
+        "A. la relación entre costos y niveles de servicio alcanzados.",
+        "B. un equilibrio entre beneficios, riesgos y recursos.",
+        "C. maximizar los beneficios financieros para la cartera de inversiones."
+      ],
+      "correctAnswer": "B",
+      "explanation": "COBIT define la creación de valor a partir de la información y la tecnología como un equilibrio entre la realización de beneficios, la optimización de riesgos y la optimización de recursos.",
+      "learnMore": [
+        {
+          "text": "COBIT 2019 and the IIA 2019 Guiding Principles of Corporate Governance",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-2019-and-the-iia-2019-guiding-principles-of-corporate-governance"
+        }
+      ],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "79",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes opciones MEJOR permite a una empresa maximizar el valor del uso de I&T?",
+      "translation": "",
+      "options": [
+        "A. Una estructura de gestión de I&T claramente definida",
+        "B. Una estrategia viable y un sistema de gobernanza",
+        "C. Procesos de negocio bien documentados y monitoreados"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Una estrategia viable y un sistema de gobierno alinean la I&T con los objetivos empresariales, dirigen y supervisan las decisiones de I&T y equilibran los beneficios, riesgos y recursos para crear valor para las partes interesadas. COBIT identifica un sistema de gobernanza como necesario para satisfacer las necesidades de las partes interesadas y generar valor a partir del uso de I&T.",
+      "learnMore": [
+        {
+          "text": "COBIT Framework | ISACA",
+          "url": "https://isaca.info/pages/resources/frameworks/cobit.php"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "80",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes acciones debería tomar una parte interesada para optimizar el uso de COBIT?",
+      "translation": "",
+      "options": [
+        "A. Personalice la guía COBIT para cumplir con las mejores prácticas de la industria.",
+        "B. Personalice la guía COBIT para satisfacer necesidades empresariales específicas.",
+        "C. Asegúrese de que la guía COBIT se siga estrictamente y sin modificaciones."
+      ],
+      "correctAnswer": "B",
+      "explanation": "COBIT es un marco genérico diseñado para adaptarse a las propias prioridades, contexto y necesidades específicas de una empresa. Sus factores de diseño se utilizan para personalizar y priorizar los componentes del sistema de gobernanza para que la implementación sea adecuada para su propósito.",
+      "learnMore": [
+        {
+          "text": "Designing Your Organization’s Custom COBIT",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/designing-your-organizations-custom-cobit"
+        }
+      ],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "81",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes representa un principio CLAVE de un sistema de gobierno empresarial?",
+      "translation": "",
+      "options": [
+        "A. Debería centrarse en toda la tecnología y el procesamiento de la información, independientemente de dónde se realice el procesamiento.",
+        "B. Debería centrarse únicamente en la tecnología y el procesamiento de la información que tiene lugar dentro de la función de TI.",
+        "C. Debe centrarse únicamente en la tecnología y el procesamiento de la información que se lleva a cabo en los centros de costos."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Un sistema de gobierno empresarial es de extremo a extremo: cubre todas las funciones empresariales y toda la tecnología y el procesamiento de información utilizados para lograr los objetivos empresariales, independientemente de dónde se produzca ese procesamiento. Por tanto, no se limita a la función de TI ni a los centros de costes.",
+      "learnMore": [
+        {
+          "text": "ISACA: 3 Things COBIT Is & 3 Things It Isn’t",
+          "url": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2021/volume-19/3-things-cobit-is-3-things-it-isnt"
+        },
+        {
+          "text": "ISACA: Introducing COBIT 2019—The Motivation for the Update",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2018/introducing-cobit-2019-the-motivation-for-the-update"
+        }
+      ],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "82",
+      "questionType": "mc",
+      "questionText": "¿Cuáles de los siguientes se basan en los componentes genéricos de un sistema de gobernanza pero se adaptan a un propósito o contexto particular dentro de un área de enfoque?",
+      "translation": "",
+      "options": [
+        "A. Principios rectores",
+        "B. Componentes variantes",
+        "C. Factores de diseño"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Las áreas de enfoque de COBIT pueden contener componentes de gobernanza genéricos y componentes variantes. Los componentes variantes son las versiones adaptadas al propósito o contexto específico de esa área de enfoque.",
+      "learnMore": [
+        {
+          "text": "Introducing COBIT 2019: The Motivation for the Update",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2018/introducing-cobit-2019-the-motivation-for-the-update"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "83",
+      "questionType": "mc",
+      "questionText": "El número de áreas de enfoque que describen un tema o cuestión de gobernanza particular y que pueden abordarse mediante objetivos de gobernanza es:",
+      "translation": "",
+      "options": [
+        "A. dependiente de la madurez del proceso",
+        "B. determinado por el tamaño de la empresa",
+        "C. prácticamente ilimitado"
+      ],
+      "correctAnswer": "C",
+      "explanation": "COBIT 2019 trata las áreas de enfoque como abiertas. Se pueden agregar nuevas áreas de enfoque para abordar temas de gobernanza emergentes o específicos, por lo que su número es prácticamente ilimitado.",
+      "learnMore": [
+        {
+          "text": "Introducing COBIT 2019: The Motivation for the Update",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2018/introducing-cobit-2019-the-motivation-for-the-update"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "84",
+      "questionType": "mc",
+      "questionText": "¿Qué dimensión del cuadro de mando integral (BSC) se alinea con el objetivo empresarial de cumplir con las leyes y regulaciones externas?",
+      "translation": "",
+      "options": [
+        "A. Financiero",
+        "B. Crecimiento",
+        "C. Interno"
+      ],
+      "correctAnswer": "A",
+      "explanation": "En la cascada de objetivos empresariales de COBIT, el cumplimiento de leyes y regulaciones externas es un objetivo empresarial en la dimensión del cuadro de mando integral financiero.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "85",
+      "questionType": "mc",
+      "questionText": "¿Qué opción MEJOR permite que un sistema de gobernanza cumpla con sus objetivos de gobernanza y gestión?",
+      "translation": "",
+      "options": [
+        "A. El sistema de gobernanza incluye muchos componentes que funcionan juntos de manera holística.",
+        "B. El sistema de gobernanza aborda principalmente la cultura y el comportamiento de los individuos involucrados en el sistema.",
+        "C. El sistema de gobernanza se centra específicamente en las estructuras organizativas para la toma de decisiones."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Un sistema de gobernanza logra objetivos de gobernanza y gestión a través de múltiples componentes interrelacionados que operan juntos de manera integral. La cultura, el comportamiento y las estructuras organizativas para la toma de decisiones son componentes individuales importantes, pero no son suficientes como base principal por sí solos.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "86",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes criterios debe cumplirse para que un proceso alcance un mayor nivel de capacidad?",
+      "translation": "",
+      "options": [
+        "A. Todas las actividades de ese nivel se realizan con éxito.",
+        "B. La capacidad se demuestra en las actividades de proceso más relevantes.",
+        "C. Un subconjunto identificado de las actividades de ese nivel se puede ejecutar de manera efectiva."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Un nivel de capacidad de proceso más alto requiere el desempeño exitoso de todas las actividades definidas para ese nivel; demostrar una ejecución eficaz sólo para un subconjunto relevante o seleccionado no establece ese nivel de capacidad.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "87",
+      "questionType": "mc",
+      "questionText": "¿Cómo aborda COBIT las cuestiones de gobernanza?",
+      "translation": "",
+      "options": [
+        "A. Agrupar los componentes de gobernanza relevantes en objetivos que puedan gestionarse hasta el nivel de capacidad requerido.",
+        "B. Proporcionar una descripción completa de todo el entorno de TI dentro de una empresa.",
+        "C. Definir estrategias y procesos de gobernanza específicos para implementar en situaciones específicas."
+      ],
+      "correctAnswer": "A",
+      "explanation": "COBIT agrupa componentes de gobernanza relevantes dentro de objetivos de gobernanza y gestión que las organizaciones pueden gestionar y evaluar hasta el nivel de capacidad requerido.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de Gobernanza y Componentes"
+    },
+    {
+      "number": "88",
+      "questionType": "mc",
+      "questionText": "¿En qué dimensión del cuadro de mando integral (BSC) se clasifica el objetivo empresarial “Habilidades del personal, motivación y productividad”?",
+      "translation": "",
+      "options": [
+        "A. Crecimiento",
+        "B. Interno",
+        "C. Cliente"
+      ],
+      "correctAnswer": "A",
+      "explanation": "La capacidad, la motivación y la productividad del personal son resultados del desarrollo de las personas. En el marco de objetivos empresariales de COBIT, se alinean con la dimensión de Aprendizaje y Crecimiento del Cuadro de Mando Integral, representada por Crecimiento. ISACA identifica esto como objetivo empresarial EG10 en COBIT 2019.",
+      "learnMore": [
+        {
+          "text": "COBIT 2019 Hot Off the Press",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/cobit-2019-hot-off-the-press"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "89",
+      "questionType": "mc",
+      "questionText": "¿DevOps es un ejemplo de cuál de los siguientes?",
+      "translation": "",
+      "options": [
+        "A. Un factor de diseño y un método híbrido.",
+        "B. Una variante de componente y un área de enfoque",
+        "C. Un proceso y servicio"
+      ],
+      "correctAnswer": "B",
+      "explanation": "COBIT 2019 trata a DevOps como un área de enfoque porque es un tema actual de gobernanza y gestión que requiere orientación personalizada. También utiliza DevOps como ejemplo de variante de componente, ya que un área de enfoque de DevOps puede adaptar componentes del modelo central, como procesos y estructuras organizativas.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "90",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes se puede utilizar para mapear la documentación de las prácticas de gobierno y gestión?",
+      "translation": "",
+      "options": [
+        "A. Entradas y salidas relevantes con origen y destino.",
+        "B. Actividades de proceso con procedimientos detallados.",
+        "C. Políticas y estándares utilizados dentro de la empresa."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Los flujos y elementos de información de COBIT identifican los documentos o productos de trabajo utilizados como insumos y producidos como resultados para las prácticas de gobierno y gestión, junto con sus fuentes y destinos. Por lo tanto, se pueden mapear para evaluar y abordar las lagunas de documentación.",
+      "learnMore": [
+        {
+          "text": "Strategies to Customize and Implement COBIT Best Practices",
+          "url": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2022/volume-36/strategies-to-customize-and-implement-cobit-best-practices"
+        }
+      ],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "91",
+      "questionType": "mc",
+      "questionText": "¿Qué dominio de objetivos de gestión de COBIT incluye controles de procesos de negocio gestionados?",
+      "translation": "",
+      "options": [
+        "A. Construir, adquirir e implementar (BAI)",
+        "B. Alinear, planificar y organizar (APO)",
+        "C. Entrega, servicio y soporte (DSS)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Los controles de procesos de negocio gestionados son el objetivo DSS06 de COBIT. La designación DSS pertenece al dominio de entrega, servicio y soporte.",
+      "learnMore": [
+        {
+          "text": "Digital Transformation Realized Through COBIT 2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/digital-transformation-realized-through-cobit-2019"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "92",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes representa un beneficio PRIMARIO asociado con el objetivo de gestión “estrategia gestionada”?",
+      "translation": "",
+      "options": [
+        "A. El valor deseado se entrega a través de una hoja de ruta de cambios incrementales.",
+        "B. Se establecen canales de comunicación eficaces en todos los niveles de gestión.",
+        "C. La prestación de servicios se facilita mediante la adopción de las últimas innovaciones tecnológicas."
+      ],
+      "correctAnswer": "A",
+      "explanation": "La estrategia administrada proporciona una hoja de ruta de cambios incrementales que guía a la organización hacia la entrega del valor deseado.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "93",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes publicaciones de COBIT también hace referencia a otros estándares y marcos?",
+      "translation": "",
+      "options": [
+        "A. Objetivos de Gobernanza y Gestión del marco COBIT 2019",
+        "B. Guía de implementación de COBIT 2019: Implementación y optimización de una solución de gobernanza de la información y la tecnología",
+        "C. Guía de diseño COBIT 2019: Diseño de una solución de gobernanza de la información y la tecnología"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Marco COBIT 2019: Objetivos de gobernanza y gestión describe los 40 objetivos principales de gobernanza y gestión, sus procesos y componentes relacionados, e incluye referencias a orientación relacionada de otros estándares y marcos.",
+      "learnMore": [
+        {
+          "text": "COBIT | Control Objectives for Information Technologies",
+          "url": "https://www.isaca.org/resources/cobit"
+        }
+      ],
+      "images": [],
+      "topic": "Introducción al marco"
+    },
+    {
+      "number": "94",
+      "questionType": "mc",
+      "questionText": "Una empresa que quiera adaptar los componentes de COBIT utilizando documentación relacionada, como referencias de entrada y salida, debe consultar:",
+      "translation": "",
+      "options": [
+        "A. actividades del proceso.",
+        "B. prácticas de proceso.",
+        "C. objetivos y métricas."
+      ],
+      "correctAnswer": "B",
+      "explanation": "COBIT asocia flujos y elementos de información, incluidas entradas y salidas documentadas y sus orígenes y destinos, con prácticas de gobierno y gestión. Por lo tanto, las prácticas de proceso proporcionan el punto de referencia apropiado para adaptar los componentes COBIT relacionados.",
+      "learnMore": [
+        {
+          "text": "ISACA: A New COBIT Is in Town and I Really Like How It Looks",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks"
+        },
+        {
+          "text": "ISACA Interactive Glossary",
+          "url": "https://www.isaca.org/resources/glossary"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "95",
+      "questionType": "mc",
+      "questionText": "¿Cuál es el objetivo PRIMARIO de implementar el proceso de innovación gestionada?",
+      "translation": "",
+      "options": [
+        "A. Mejorando la experiencia del cliente",
+        "B. Evitar la obsolescencia tecnológica",
+        "C. Mejorar la reputación de la marca"
+      ],
+      "correctAnswer": "B",
+      "explanation": "La innovación gestionada se centra en identificar, evaluar y adoptar avances tecnológicos relevantes para que la organización se mantenga actualizada y evite la obsolescencia tecnológica. La experiencia del cliente y la reputación de la marca pueden mejorar como resultados secundarios, pero ninguno define el objetivo principal de la práctica.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "96",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes representa un objetivo de alineación según COBIT?",
+      "translation": "",
+      "options": [
+        "A. Cumplimiento de leyes y regulaciones externas",
+        "B. Agilidad para convertir los requisitos comerciales en soluciones operativas",
+        "C. Optimización de la funcionalidad de los procesos de negocio."
+      ],
+      "correctAnswer": "B",
+      "explanation": "COBIT 2019 define el objetivo de alineación AG06 como \"Agilidad para convertir los requisitos comerciales en soluciones operativas\".",
+      "learnMore": [
+        {
+          "text": "ISACA Journal: Applying Agile to Digital Audit Transformation",
+          "url": "https://www.isaca.org/resources/isaca-journal/issues/2020/volume-5/applying-agile-to-digital-audit-transformation"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "97",
+      "questionType": "mc",
+      "questionText": "¿Quién es responsable de supervisar las estructuras y mecanismos que impulsan la gobernanza empresarial de la información y la tecnología (EGIT)?",
+      "translation": "",
+      "options": [
+        "A. Unidades de negocio individuales",
+        "B. Reguladores externos",
+        "C. el tablero"
+      ],
+      "correctAnswer": "C",
+      "explanation": "La junta proporciona supervisión a nivel empresarial de las estructuras y mecanismos de gobierno que dirigen y monitorean la información y la tecnología en apoyo de los objetivos organizacionales.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "98",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes es esencial para la implementación exitosa del gobierno de TI?",
+      "translation": "",
+      "options": [
+        "A. El gobierno de TI identifica estándares de evaluación comparativa.",
+        "B. El gobierno de TI incluye la identificación del riesgo empresarial.",
+        "C. El gobierno de TI está patrocinado por ejecutivos."
+      ],
+      "correctAnswer": "C",
+      "explanation": "El patrocinio ejecutivo proporciona la autoridad, la dirección, los recursos y el compromiso de liderazgo continuo necesarios para implementar y sostener el gobierno de TI en toda la empresa. ISACA identifica la dirección ejecutiva continua y el apoyo visible del liderazgo como factores clave de éxito para la implementación exitosa de la gobernanza de TI en la empresa.",
+      "learnMore": [
+        {
+          "text": "ISACA: Holistic IT Governance, Risk Management, Security and Privacy Needed for Effective Implementation",
+          "url": "https://www.isaca.org/resources/isaca-journal/issues/2016/volume-5/holistic-it-governance-risk-management-security-and-privacy-needed-for-effective-implementation-and"
+        }
+      ],
+      "images": [],
+      "topic": "Implementación"
+    },
+    {
+      "number": "99",
+      "questionType": "mc",
+      "questionText": "¿Cuál es la MEJOR manera de determinar si el gobierno de TI está logrando los resultados previstos un año después de la implementación?",
+      "translation": "",
+      "options": [
+        "A. Evaluar las medidas de desempeño identificadas en el caso de negocio.",
+        "B. Revise los impulsores del cambio para determinar si los cambios correspondientes tuvieron éxito.",
+        "C. Encuesta el nivel de satisfacción de las partes interesadas clave del negocio."
+      ],
+      "correctAnswer": "A",
+      "explanation": "El logro de los resultados previstos de gobierno de TI se determina mejor evaluando las medidas de desempeño definidas en el caso de negocio, porque esas medidas proporcionan los criterios acordados para el éxito.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "100",
+      "questionType": "mc",
+      "questionText": "¿Qué métrica de desempeño se utiliza para evaluar un área de enfoque particular?",
+      "translation": "",
+      "options": [
+        "A. Nivel de madurez",
+        "B. Indicador de objetivo clave",
+        "C. Calificación de capacidad del proceso"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Un nivel de madurez es la medida de desempeño utilizada para evaluar un área de enfoque de COBIT. Las áreas de enfoque utilizan modelos de madurez, mientras que las calificaciones de capacidad de proceso se aplican a los procesos y los indicadores clave de objetivos miden el logro de objetivos.",
+      "learnMore": [
+        {
+          "text": "A COBIT 2019 Use Case: Financial Institutions in Georgia",
+          "url": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2022/a-cobit-2019-use-case-financial-institutions-in-georgia"
+        }
+      ],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "101",
+      "questionType": "mc",
+      "questionText": "Al personalizar la estructura organizacional de COBIT, ¿cuál es el propósito PRINCIPAL de alinear las descripciones de roles con el contexto comercial, la organización y el entorno operativo de la empresa?",
+      "translation": "",
+      "options": [
+        "A. Preparar áreas de objetivos clave y métricas para cada rol.",
+        "B. Desarrollar jerarquía y estructura de informes",
+        "C. Asignar niveles de rendición de cuentas y responsabilidad"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Las estructuras organizativas de COBIT establecen los roles involucrados en la gobernanza y la gestión, incluido quién es responsable de las prácticas y decisiones relevantes. Alinear las descripciones de roles con el contexto empresarial hace que esas asignaciones de responsabilidad y rendición de cuentas sean apropiadas para esa empresa.",
+      "learnMore": [
+        {
+          "text": "COBIT Tool Kit Enhancements",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-tool-kit-enhancements"
+        },
+        {
+          "text": "A New COBIT Is in Town and I Really Like How It Looks",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "102",
+      "questionType": "mc",
+      "questionText": "¿A través de cuál de las siguientes dimensiones están organizados los objetivos empresariales definidos en el marco COBIT?",
+      "translation": "",
+      "options": [
+        "A. Análisis de impacto empresarial",
+        "B. Racionalización corporativa",
+        "C. cuadro de mando integral"
+      ],
+      "correctAnswer": "C",
+      "explanation": "COBIT organiza los objetivos empresariales de acuerdo con las dimensiones del Cuadro de Mando Integral, vinculando los objetivos de gobierno y gestión con las perspectivas financieras, de clientes, internas y de aprendizaje y crecimiento.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "103",
+      "questionType": "mc",
+      "questionText": "¿Qué factor de diseño de COBIT se clasifica en estrategias de pionero, seguidor y rezagado?",
+      "translation": "",
+      "options": [
+        "A. implementación de TI",
+        "B. Adopción de tecnología",
+        "C. Papel de TI"
+      ],
+      "correctAnswer": "B",
+      "explanation": "El factor de diseño de la estrategia de adopción de tecnología de COBIT clasifica el enfoque de una empresa para adoptar nueva tecnología como primero, seguidor o rezagado.",
+      "learnMore": [
+        {
+          "text": "COBIT Design Factors",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/cobit-design-factors"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "104",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes es un objetivo empresarial de COBIT?",
+      "translation": "",
+      "options": [
+        "A. Riesgos gestionados relacionados con TI",
+        "B. Cumplimiento de TI de las políticas internas",
+        "C. Continuidad y disponibilidad del servicio empresarial"
+      ],
+      "correctAnswer": "C",
+      "explanation": "La continuidad y disponibilidad de los servicios comerciales es un objetivo empresarial de COBIT porque aborda la capacidad de la organización para mantener sus servicios comerciales operativos y disponibles. Los riesgos gestionados relacionados con TI y el cumplimiento de las políticas internas de TI son objetivos orientados a la alineación/TI.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "105",
+      "questionType": "mc",
+      "questionText": "¿Qué se determina en cada nivel de un modelo de madurez de capacidad?",
+      "translation": "",
+      "options": [
+        "A. ¿Quién es responsable de garantizar que todas las actividades en un nivel determinado se realicen con éxito?",
+        "B. Qué tan bien se implementa y funciona un proceso en un nivel determinado",
+        "C. ¿Qué políticas internas son relevantes para un proceso en un nivel determinado?"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Cada nivel de madurez de capacidad indica con qué eficacia se ha implementado un proceso y se está desempeñando en ese nivel, progresando desde procesos menos maduros y menos controlados a otros más administrados, medidos y optimizados.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "106",
+      "questionType": "mc",
+      "questionText": "Al adaptar la estructura organizacional de COBIT al contexto y las prioridades de la organización, ¿qué se debe hacer a continuación después de mapear las estructuras organizacionales con responsabilidades o rendición de cuentas específicas?",
+      "translation": "",
+      "options": [
+        "A. Añadir dos niveles de implicación para consultados e informados.",
+        "B. Adaptar los roles y estructuras organizativas de COBIT.",
+        "C. Revisar la jerarquía organizacional con descripciones de puestos."
+      ],
+      "correctAnswer": "A",
+      "explanation": "COBIT 2019 centra su orientación básica de RACI en roles responsables y responsables. Una vez establecidas esas tareas clave, la organización determina las tareas Consultadas e Informadas de acuerdo con su propio contexto y prioridades.",
+      "learnMore": [
+        {
+          "text": "ISACA Now Blog: RACI Light",
+          "url": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2020/raci-light"
+        },
+        {
+          "text": "COBIT Tool Kit Enhancements",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-tool-kit-enhancements"
+        }
+      ],
+      "images": [],
+      "topic": "Diseño de un sistema de gobernanza a medida"
+    },
+    {
+      "number": "107",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes acciones se debe realizar PRIMERO al implementar un componente de gobernanza de cultura y comportamiento para garantizar una gobernanza y gestión efectivas de TI?",
+      "translation": "",
+      "options": [
+        "A. Definir un enfoque para evaluar el nivel de cumplimiento.",
+        "B. Definir un conjunto de conductas deseables o indeseables.",
+        "C. Determinar los niveles de capacidad."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Un componente de cultura, ética y comportamiento comienza por definir los comportamientos deseados y los que son inaceptables. Esas definiciones proporcionan la base para la comunicación, los incentivos, la aplicación y la posterior evaluación del cumplimiento. ISACA describe este componente como una guía sobre los elementos culturales deseados que apoyan los objetivos de gobernanza o gestión.",
+      "learnMore": [
+        {
+          "text": "A New COBIT Is in Town and I Really Like How It Looks",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks"
+        }
+      ],
+      "images": [],
+      "topic": "Implementación"
+    },
+    {
+      "number": "108",
+      "questionType": "mc",
+      "questionText": "¿Qué enfoque de implementación de gobierno de TI se debe utilizar para lograr los mayores beneficios empresariales?",
+      "translation": "",
+      "options": [
+        "A. Tratar la implementación como un programa",
+        "B. Incluir iniciativas de mejora en la implementación.",
+        "C. Separar las actividades comerciales y las relacionadas con TI durante la implementación"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Una implementación de gobierno de TI debe gestionarse como un programa porque los cambios de gobierno requieren un trabajo coordinado y sostenido entre múltiples iniciativas, partes interesadas y capacidades comerciales para lograr beneficios en toda la empresa. La separación de las actividades empresariales y de TI socava la alineación empresarial necesaria para una gobernanza eficaz.",
+      "learnMore": [
+        {
+          "text": "COBIT Design & Implementation Certificate Program",
+          "url": "https://www.isaca.org/credentialing/cobit-design-and-implementation"
+        }
+      ],
+      "images": [],
+      "topic": "Implementación"
+    },
+    {
+      "number": "109",
+      "questionType": "mc",
+      "questionText": "¿Cómo puede una empresa determinar si se están logrando los resultados previstos de las iniciativas?",
+      "translation": "",
+      "options": [
+        "A. Realice un seguimiento de los indicadores clave de riesgo (KRI).",
+        "B. Implementar un sistema de seguimiento.",
+        "C. Evaluar la satisfacción del líder empresarial."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Un sistema de seguimiento permite la medición continua del desempeño de una iniciativa y la obtención de beneficios en comparación con los objetivos de su caso de negocio y sus metas definidas. Los KRI proporcionan una alerta temprana sobre la exposición al riesgo, mientras que la satisfacción del líder por sí sola no establece si se lograron los resultados previstos.",
+      "learnMore": [
+        {
+          "text": "Use of COBIT 5 for ISACA Strategy Implementation",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2014/use-of-cobit-5-for-isaca-strategy-implementation"
+        },
+        {
+          "text": "Integrating KRIs and KPIs for Effective Technology Risk Management",
+          "url": "https://www.isaca.org/resources/isaca-journal/issues/2018/volume-4/integrating-kris-and-kpis-for-effective-technology-risk-management"
+        }
+      ],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "110",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes publicaciones de COBIT se puede utilizar para crear una hoja de ruta para la mejora continua de la gobernanza?",
+      "translation": "",
+      "options": [
+        "A. Guía de diseño COBIT 2019: Diseño de una solución de gobernanza de la información y la tecnología",
+        "B. Marco COBIT 2019: Objetivos de Gobernanza y Gestión",
+        "C. Guía de implementación de COBIT 2019: Implementación y optimización de una solución de gobernanza de la información y la tecnología"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Guía de implementación COBIT 2019: Implementación y optimización de una solución de gobernanza de la información y la tecnología proporciona una hoja de ruta para la mejora continua de la gobernanza.",
+      "learnMore": [
+        {
+          "text": "ISACA: New COBIT 2019 Resources Help Organizations Design and Implement Tailored Governance Systems for Their Information and Technology",
+          "url": "https://www.isaca.org/about-us/newsroom/press-releases/2018/new-cobit-2019-resources-help-organizations-design-and-implement-tailored-governance-systems"
+        }
+      ],
+      "images": [],
+      "topic": "Caso de negocio"
+    },
+    {
+      "number": "111",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes objetivos de alineación se encuentra dentro de la dimensión de aprendizaje y crecimiento del cuadro de mando integral (BSC) de TI?",
+      "translation": "",
+      "options": [
+        "A. Personal competente y motivado con conocimiento mutuo de la tecnología y los negocios.",
+        "B. Beneficios obtenidos de la cartera de inversiones y servicios facilitados por I&T",
+        "C. Entrega de servicios de I&T en línea con los requisitos del negocio."
+      ],
+      "correctAnswer": "A",
+      "explanation": "La dimensión Aprendizaje y Crecimiento aborda las capacidades, habilidades, motivación y conocimiento compartido de negocios y tecnología de las personas necesarios para mejorar el desempeño de I&T. Por lo tanto, a esta dimensión pertenece el objetivo de contar con personal competente, motivado y con un conocimiento mutuo de la tecnología y el negocio. ISACA identifica el aprendizaje y el crecimiento como una perspectiva de cuadro de mando integral y lo describe en términos de capital humano y desarrollo de competencias.",
+      "learnMore": [
+        {
+          "text": "ISACA: Challenges and Lessons Learned Implementing ITIL, Part 1",
+          "url": "https://www.isaca.org/resources/isaca-journal/issues/2017/volume-4/challenges-and-lessons-learned-implementing-itil-part-1-realizing-value-through-business-it-alignmen"
+        },
+        {
+          "text": "ISACA: COBIT 5 Mapping Exercise for Establishing Enterprise IT Strategy",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2016/cobit-5-mapping-exercise-for-establishing-enterprise-it-strategy"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "112",
+      "questionType": "mc",
+      "questionText": "Un consultor asignado para facilitar la implementación de COBIT de una empresa se reunió con el CEO e identificó los objetivos empresariales a partir de la misión y la visión. ¿Cuál de los siguientes roles es MEJOR para reunirse con el consultor para identificar objetivos de alineación?",
+      "translation": "",
+      "options": [
+        "A. director de riesgos",
+        "B. director de información",
+        "C. director financiero"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Los objetivos de alineación de COBIT traducen los objetivos empresariales en resultados deseados relacionados con I&T y proporcionan el vínculo con los objetivos de gobierno y gestión. El CIO está mejor posicionado para definir estos objetivos porque su función lidera la alineación de la estrategia, los servicios y las capacidades de I&T empresarial con los objetivos comerciales.",
+      "learnMore": [
+        {
+          "text": "ISACA: A Systematic Approach to Implementing a Governance System Using COBIT 2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2021/a-systematic-approach-to-implementing-a-governance-system-using-cobit-2019"
+        },
+        {
+          "text": "ISACA Interactive Glossary",
+          "url": "https://www.isaca.org/resources/glossary"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "113",
+      "questionType": "mc",
+      "questionText": "Un objetivo de gobierno o gestión siempre se refiere a:",
+      "translation": "",
+      "options": [
+        "A. un grupo de procesos relacionados.",
+        "B. un único componente relacionado.",
+        "C. un solo proceso."
+      ],
+      "correctAnswer": "C",
+      "explanation": "COBIT 2019 define cada objetivo de gobierno o gestión como relacionado con un (y solo uno) proceso, respaldado por otros componentes relacionados que ayudan a lograr el objetivo.",
+      "learnMore": [
+        {
+          "text": "A New COBIT Is in Town and I Really Like How It Looks",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "114",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes constituye el componente de flujo de información de un sistema de gobernanza?",
+      "translation": "",
+      "options": [
+        "A. Personas, habilidades y competencias",
+        "B. Asignación de roles de responsabilidad y rendición de cuentas",
+        "C. Prácticas de proceso que incluyen entradas y salidas."
+      ],
+      "correctAnswer": "C",
+      "explanation": "En COBIT, el componente de flujos y elementos de información especifica la información asociada con las prácticas de los procesos, incluidas sus entradas y salidas y los orígenes y destinos indicados. ISACA: Un nuevo COBIT está en la ciudad y realmente me gusta cómo se ve",
+      "learnMore": [
+        {
+          "text": "ISACA: A New COBIT Is in Town and I Really Like How It Looks",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks"
+        }
+      ],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "115",
+      "questionType": "mc",
+      "questionText": "¿Qué rol de la estructura organizacional de COBIT cumple con la práctica y produce el resultado deseado?",
+      "translation": "",
+      "options": [
+        "A. Responsable (A)",
+        "B. Responsable (R)",
+        "C. Consultado (C)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "El rol de Responsable (R) realiza el trabajo requerido por la práctica y crea el resultado previsto. El rol Responsable conserva la propiedad y los roles Consultados brindan información.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "116",
+      "questionType": "mc",
+      "questionText": "¿Qué componente de gobernanza identifica las necesidades de recursos humanos que deben satisfacerse para lograr los objetivos de gobernanza y gestión?",
+      "translation": "",
+      "options": [
+        "A. Cultura, ética y comportamiento.",
+        "B. Personas, habilidades y competencias",
+        "C. Flujo de información y elementos."
+      ],
+      "correctAnswer": "B",
+      "explanation": "COBIT define Personas, Habilidades y Competencias como el componente de gobernanza que identifica los recursos humanos y las habilidades necesarios para lograr un objetivo de gobernanza o gestión.",
+      "learnMore": [
+        {
+          "text": "ISACA: A New COBIT Is in Town and I Really Like How It Looks",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks"
+        }
+      ],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "117",
+      "questionType": "mc",
+      "questionText": "Un año después de implementar el gobierno de TI, ¿qué pregunta CLAVE debería formularse y evaluarse?",
+      "translation": "",
+      "options": [
+        "A. ¿La empresa ha aprovechado las lecciones aprendidas?",
+        "B. ¿Ha reducido la empresa su exposición al riesgo?",
+        "C. ¿Ha logrado la empresa los beneficios esperados?"
+      ],
+      "correctAnswer": "C",
+      "explanation": "El gobierno de TI se evalúa principalmente en función de si ha producido los beneficios y el valor empresarial esperados. La reducción de riesgos y las lecciones aprendidas pueden ser indicadores de apoyo, pero la obtención de beneficios es la medida de resultado clave.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "118",
+      "questionType": "mc",
+      "questionText": "La gobernanza empresarial de la información y la tecnología (EGIT) es una parte esencial de:",
+      "translation": "",
+      "options": [
+        "A. gobernanza del riesgo.",
+        "B. gobernanza financiera.",
+        "C. gobierno corporativo."
+      ],
+      "correctAnswer": "C",
+      "explanation": "El gobierno empresarial de la información y la tecnología es parte del gobierno corporativo porque proporciona supervisión dirigida por la junta directiva de la información y la tecnología para respaldar los objetivos empresariales y el valor para las partes interesadas.",
+      "learnMore": [
+        {
+          "text": "A COBIT 2019 Use Case: Financial Institutions in Georgia",
+          "url": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2022/a-cobit-2019-use-case-financial-institutions-in-georgia"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "119",
+      "questionType": "mc",
+      "questionText": "¿El marco COBIT está destinado a cumplir los objetivos de I&T de cuál de los siguientes?",
+      "translation": "",
+      "options": [
+        "A. Sólo la junta directiva y la dirección ejecutiva",
+        "B. Solo departamento de TI",
+        "C. Toda la empresa"
+      ],
+      "correctAnswer": "C",
+      "explanation": "COBIT es un marco empresarial para el gobierno y la gestión de la información y la tecnología, diseñado para respaldar los objetivos de I&T en toda la empresa.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Introducción al marco"
+    },
+    {
+      "number": "120",
+      "questionType": "mc",
+      "questionText": "¿Cuál es el propósito PRINCIPAL de implementar un sistema de gobierno empresarial de la información y la tecnología (EGIT)?",
+      "translation": "",
+      "options": [
+        "A. Documentar los objetivos y procesos de negocio de I&T.",
+        "B. Ofrecer valor a las partes interesadas a partir de inversiones habilitadas en I&T",
+        "C. Para cumplir con los requisitos regulatorios de I&T"
+      ],
+      "correctAnswer": "B",
+      "explanation": "EGIT permite principalmente la creación y entrega de valor para las partes interesadas a partir de inversiones comerciales habilitadas en I&T. La documentación y el cumplimiento normativo respaldan las actividades de gobernanza, no su propósito general.",
+      "learnMore": [
+        {
+          "text": "A COBIT 2019 Use Case: Financial Institutions in Georgia",
+          "url": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2022/a-cobit-2019-use-case-financial-institutions-in-georgia"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "121",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes representa un principio importante de un marco de gobernanza eficaz?",
+      "translation": "",
+      "options": [
+        "A. El marco de gobernanza debe ser riguroso y centrarse exclusivamente en cuestiones prioritarias existentes.",
+        "B. El marco de gobernanza debe basarse en una única norma, marco o reglamento relevante.",
+        "C. El marco de gobernanza debería permitir flexibilidad para abordar nuevas cuestiones."
+      ],
+      "correctAnswer": "C",
+      "explanation": "Un marco de gobernanza eficaz necesita suficiente flexibilidad para abordar las cuestiones emergentes, los riesgos en evolución y los requisitos organizacionales cambiantes. No debe limitarse únicamente a cuestiones existentes o a una única norma rectora.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "122",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes representa un área de enfoque dentro de COBIT?",
+      "translation": "",
+      "options": [
+        "A. Automatización robótica de procesos",
+        "B. Internet de las cosas",
+        "C. Transformación digital"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Las áreas de enfoque de COBIT abordan temas, dominios o cuestiones de gobernanza particulares utilizando un conjunto relacionado de objetivos de gobernanza y gestión. ISACA identifica la transformación digital como un ejemplo de un área de enfoque de COBIT.",
+      "learnMore": [
+        {
+          "text": "Introducing COBIT 2019: The Motivation for the Update",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2018/introducing-cobit-2019-the-motivation-for-the-update"
+        }
+      ],
+      "images": [],
+      "topic": "Introducción al marco"
+    },
+    {
+      "number": "123",
+      "questionType": "mc",
+      "questionText": "¿Qué factor de diseño del método de implementación de TI se concentra en el desarrollo, la implementación y las operaciones de software?",
+      "translation": "",
+      "options": [
+        "A. Tradicional",
+        "B. Ágil",
+        "C. DevOps"
+      ],
+      "correctAnswer": "C",
+      "explanation": "DevOps unifica el desarrollo de software y las operaciones de TI y abarca prácticas para crear, implementar y operar software, comúnmente a través de entrega automatizada y colaboración operativa.",
+      "learnMore": [
+        {
+          "text": "What is DevOps?",
+          "url": "https://learn.microsoft.com/en-us/devops/what-is-devops"
+        }
+      ],
+      "images": [],
+      "topic": "Implementación"
+    },
+    {
+      "number": "124",
+      "questionType": "mc",
+      "questionText": "¿Qué dimensión del cuadro de mando integral (BSC) de TI se alinea con el objetivo de alineación titulado “Habilitar y respaldar procesos de negocios mediante la integración de aplicaciones y tecnología”?",
+      "translation": "",
+      "options": [
+        "A. Financiero",
+        "B. Interno",
+        "C. Cliente"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Habilitar y respaldar los procesos de negocios a través de la integración de aplicaciones y tecnologías tiene que ver con la efectividad de las operaciones y procesos internos de TI. Por lo tanto, se alinea con la dimensión del cuadro de mando integral de TI interno.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "125",
+      "questionType": "mc",
+      "questionText": "¿A qué dimensión del cuadro de mando integral de TI (BSC) pertenece el objetivo de alineación “Seguridad de la información, infraestructura de procesamiento y privacidad”?",
+      "translation": "",
+      "options": [
+        "A. Interno",
+        "B. Aprendizaje y crecimiento",
+        "C. Cliente"
+      ],
+      "correctAnswer": "A",
+      "explanation": "COBIT coloca el objetivo de alineación para la seguridad de la información, la infraestructura de procesamiento, las aplicaciones y la privacidad en la dimensión del cuadro de mando integral de TI interno porque se refiere a la efectividad y el control de los procesos e infraestructura internos de información y tecnología.",
+      "learnMore": [
+        {
+          "text": "Evaluating Business Service Continuity and Availability Using COBIT 2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/evaluating-business-service-continuity-and-availability-using-cobit-2019"
+        },
+        {
+          "text": "ISACA Interactive Glossary — Balanced scorecard (BSC)",
+          "url": "https://www.isaca.org/resources/glossary"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "126",
+      "questionType": "mc",
+      "questionText": "El modelo Goals Cascade muestra que cada objetivo de gobernanza o gestión respalda el logro de objetivos de alineación relacionados con:",
+      "translation": "",
+      "options": [
+        "A. objetivos de cada unidad de negocio.",
+        "B. Objetivos específicos de TI.",
+        "C. objetivos empresariales más amplios."
+      ],
+      "correctAnswer": "C",
+      "explanation": "Goals Cascade de COBIT traduce las metas empresariales en metas de alineación, y los objetivos de gobierno o gestión respaldan esas metas de alineación. Por lo tanto, los objetivos de alineación se relacionan con objetivos empresariales más amplios.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "127",
+      "questionType": "mc",
+      "questionText": "¿Qué función es responsable de gestionar el desarrollo, la implementación, la evaluación y el mantenimiento continuo de productos y servicios nuevos y existentes?",
+      "translation": "",
+      "options": [
+        "A. Dueño del proceso de negocio",
+        "B. Gerente de servicio",
+        "C. Gerente de producto"
+      ],
+      "correctAnswer": "C",
+      "explanation": "COBIT 2019 define al Gerente de Producto como el rol responsable de gestionar el desarrollo, implementación, evaluación y mantenimiento continuo de productos y servicios nuevos y existentes, proporcionando propiedad del ciclo de vida que es distinta de la responsabilidad del Propietario del Proceso de Negocio por los resultados de los procesos de negocio individuales y la responsabilidad del Gerente de Servicio para entregar servicios según los niveles acordados.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "128",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes se considera una buena práctica con respecto a la gestión del desempeño de las estructuras organizacionales?",
+      "translation": "",
+      "options": [
+        "A. Los derechos de decisión de la estructura organizacional dependen de la situación para facilitar los procesos de escalamiento.",
+        "B. La estructura organizacional se establece informalmente para permitir una gestión ágil del cambio.",
+        "C. Los informes/minutas de las reuniones organizativas están disponibles y son significativos para garantizar la transparencia."
+      ],
+      "correctAnswer": "C",
+      "explanation": "Los informes y actas de las reuniones de la organización deben estar disponibles y ser significativos porque documentan las decisiones, las acciones y la rendición de cuentas, apoyando la transparencia en la gobernanza.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "129",
+      "questionType": "mc",
+      "questionText": "¿Cuál es el MEJOR método para que la alta dirección comunique sus expectativas sobre el gobierno de TI antes de comenzar un plan de implementación de gobierno?",
+      "translation": "",
+      "options": [
+        "A. Incluya una declaración de alcance en el caso de negocio.",
+        "B. Agregue indicadores clave de desempeño (KPI) a un cuadro de mando integral.",
+        "C. Generar una política de gobierno de TI."
+      ],
+      "correctAnswer": "C",
+      "explanation": "Una política de gobierno de TI establece y comunica formalmente la dirección de gobierno requerida, las expectativas y los comportamientos que guían la implementación. Una declaración de alcance limita los límites de una iniciativa y los KPI miden el desempeño; ninguno de los dos sirve como expresión principal de las expectativas de gobernanza de los líderes. ISACA señala que las políticas documentan y comunican formalmente las actividades y comportamientos requeridos y prohibidos.",
+      "learnMore": [
+        {
+          "text": "ISACA: IT Governance",
+          "url": "https://www.isaca.org/career-center/career-journey/it-governance"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "130",
+      "questionType": "mc",
+      "questionText": "Al tomar decisiones relacionadas con I&T, las partes interesadas encontrarán que el marco COBIT es más útil para:",
+      "translation": "",
+      "options": [
+        "A. definir los componentes y los niveles en los que se deben tomar las decisiones.",
+        "B. decidir cuál es la mejor solución en una situación determinada.",
+        "C. Obtener decisiones prescritas o soluciones a problemas y cuestiones específicas."
+      ],
+      "correctAnswer": "A",
+      "explanation": "COBIT proporciona un marco de gobierno que define los componentes, las estructuras organizativas y las responsabilidades utilizadas para tomar decisiones relacionadas con I&T. Apoya las decisiones especificando qué decisiones deben tomarse, cómo y quién; no selecciona la mejor solución para una situación específica ni prescribe decisiones individuales.",
+      "learnMore": [
+        {
+          "text": "ISACA: 3 Things COBIT Is, 3 Things It Isn’t",
+          "url": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2021/volume-19/3-things-cobit-is-3-things-it-isnt"
+        }
+      ],
+      "images": [],
+      "topic": "Introducción al marco"
+    },
+    {
+      "number": "131",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes roles o estructuras está formado por un grupo de partes interesadas y expertos que son responsables de guiar los asuntos y decisiones relacionados con TI?",
+      "translation": "",
+      "options": [
+        "A. tablero de arquitectura",
+        "B. comité ejecutivo",
+        "C. junta de gobierno de I&T"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Una junta de gobierno de I&T es un grupo de partes interesadas y expertos relevantes responsables de dirigir y supervisar los asuntos y decisiones relacionados con la información y la tecnología en toda la empresa.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "132",
+      "questionType": "mc",
+      "questionText": "¿Cuál de estos objetivos de gestión recibiría MAYOR prioridad en un sistema de gobierno empresarial cuando la empresa tiene una gran aversión al riesgo?",
+      "translation": "",
+      "options": [
+        "A. Operaciones gestionadas",
+        "B. Seguridad gestionada",
+        "C. Portafolio administrado"
+      ],
+      "correctAnswer": "B",
+      "explanation": "En COBIT, el perfil de riesgo es un factor de diseño que influye en la prioridad relativa de los objetivos de gobierno y gestión. Una empresa con aversión al riesgo pone mayor énfasis en la gestión del riesgo de seguridad de la información, haciendo de la seguridad gestionada el objetivo más directamente relevante.",
+      "learnMore": [
+        {
+          "text": "COBIT 2019 and COBIT 5 Comparison",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-2019-and-cobit-5-comparison"
+        },
+        {
+          "text": "Selected COBIT 5 Processes for Essential Enterprise Security",
+          "url": "https://www.isaca.org/resources/isaca-journal/issues/2015/volume-2/selected-cobit-5-processes-for-essential-enterprise-security"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "133",
+      "questionType": "mc",
+      "questionText": "Es MÁS crítico que los objetivos de gobierno de TI:",
+      "translation": "",
+      "options": [
+        "A. aumentar la rentabilidad del negocio.",
+        "B. reducir el riesgo de TI absoluto.",
+        "C. alinearse con los objetivos empresariales."
+      ],
+      "correctAnswer": "C",
+      "explanation": "Los objetivos de gobierno de TI deben alinear la toma de decisiones, las inversiones, la gestión de riesgos y el desempeño de TI con los objetivos generales de la empresa. La rentabilidad y la reducción del riesgo de TI pueden ser objetivos en circunstancias particulares, pero la alineación con los objetivos empresariales es el requisito general.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "134",
+      "questionType": "mc",
+      "questionText": "¿Quién es responsable de supervisar las estructuras y mecanismos que impulsan la gobernanza empresarial de la información y la tecnología?",
+      "translation": "",
+      "options": [
+        "A. el tablero",
+        "B. Unidades de negocio individuales",
+        "C. Reguladores externos"
+      ],
+      "correctAnswer": "A",
+      "explanation": "La junta es responsable de gobernar y supervisar la información y la tecnología empresarial, incluidas las estructuras y mecanismos de gobierno utilizados para garantizar que se evalúen las necesidades de las partes interesadas y se persigan los objetivos organizacionales.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "135",
+      "questionType": "mc",
+      "questionText": "¿Cuál de las siguientes describe una característica del marco COBIT?",
+      "translation": "",
+      "options": [
+        "A. COBIT aborda las actividades necesarias para gestionar toda la I&T dentro de una empresa.",
+        "B. COBIT organiza los procesos de negocio empresariales.",
+        "C. COBIT distingue entre actividades de gobierno y gestión."
+      ],
+      "correctAnswer": "C",
+      "explanation": "COBIT separa explícitamente la gobernanza de la gestión. La gobernanza evalúa las necesidades y opciones de las partes interesadas, establece la dirección y monitorea los resultados; La gestión planifica, construye, ejecuta y monitorea actividades en línea con esa dirección. COBIT no es un marco para organizar procesos de negocios empresariales.",
+      "learnMore": [
+        {
+          "text": "ISACA: 3 Things COBIT Is & 3 Things It Isn’t",
+          "url": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2021/volume-19/3-things-cobit-is-3-things-it-isnt"
+        },
+        {
+          "text": "ISACA: Achieving Operational Excellence Using COBIT 2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2020/achieving-operational-excellence-using-cobit-2019"
+        }
+      ],
+      "images": [],
+      "topic": "Introducción al marco"
+    },
+    {
+      "number": "136",
+      "questionType": "mc",
+      "questionText": "¿Qué principio COBIT aborda la necesidad de considerar cómo los cambios en tecnología o estrategia afectan el sistema de gobierno empresarial en su conjunto?",
+      "translation": "",
+      "options": [
+        "A. Un sistema de gobernanza debe ser dinámico.",
+        "B. Un sistema de gobernanza debe cubrir la empresa de principio a fin.",
+        "C. Un sistema de gobierno debe adaptarse a las necesidades de la empresa."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Un sistema de gobierno debe ser dinámico porque los cambios en la estrategia empresarial, la tecnología y otros factores de diseño pueden afectar el sistema de gobierno y pueden requerir ajustes.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Principios"
+    },
+    {
+      "number": "137",
+      "questionType": "mc",
+      "questionText": "El nivel alcanzado cuando cada proceso en un área de enfoque alcanza un nivel de capacidad específico se denomina:",
+      "translation": "",
+      "options": [
+        "A. el nivel de calificación.",
+        "B. el nivel de madurez.",
+        "C. el nivel de rendimiento."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Un nivel de madurez representa una etapa definida de mejora del proceso lograda en todo el conjunto aplicable de áreas de proceso, mientras que un nivel de capacidad mide la mejora para un área de proceso individual.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "138",
+      "questionType": "mc",
+      "questionText": "En el modelo de implementación, ¿cuándo se gestiona MEJOR el riesgo de implementación para el gobierno de TI?",
+      "translation": "",
+      "options": [
+        "A. A lo largo del ciclo de vida",
+        "B. Durante la fase de planificación",
+        "C. Justo antes de la puesta en funcionamiento"
+      ],
+      "correctAnswer": "A",
+      "explanation": "El riesgo de implementación del gobierno de TI debe identificarse, evaluarse, monitorearse y abordarse durante todo el ciclo de vida porque los riesgos evolucionan a lo largo de la planificación, la implementación, la transición y la operación continua.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Implementación"
+    },
+    {
+      "number": "139",
+      "questionType": "mc",
+      "questionText": "Una vez que se ha implementado el gobierno de TI, ¿cuál es la PRÓXIMA fase en el ciclo de vida del gobierno?",
+      "translation": "",
+      "options": [
+        "A. Objetivos de medición",
+        "B. Iniciando mejoras",
+        "C. Actualizando el programa"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Después de la implementación, el desempeño de la gobernanza y el logro de los beneficios esperados deben monitorearse en comparación con objetivos definidos. Esta medición establece si el acuerdo de gobernanza implementado está funcionando de manera efectiva antes de que se inicien nuevas mejoras o actualizaciones del programa.",
+      "learnMore": [
+        {
+          "text": "Holistic IT Governance, Risk Management, Security and Privacy Needed for Effective Implementation and Sustainability",
+          "url": "https://www.isaca.org/resources/isaca-journal/issues/2016/volume-5/holistic-it-governance-risk-management-security-and-privacy-needed-for-effective-implementation-and"
+        }
+      ],
+      "images": [],
+      "topic": "Implementación"
+    },
+    {
+      "number": "140",
+      "questionType": "mc",
+      "questionText": "Antes de diseñar un sistema de gobierno de TI empresarial, una organización PRIMERO debe revisar y comprender:",
+      "translation": "",
+      "options": [
+        "A. el perfil de riesgo de la empresa.",
+        "B. la estrategia de la empresa.",
+        "C. Problemas actuales relacionados con TI."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La estrategia empresarial define los objetivos de negocio, las prioridades y los resultados deseados que el sistema de gobierno de TI debe soportar. Por lo tanto, el diseño de la gobernanza se basa en la alineación estratégica antes de considerar aportaciones más específicas, como el perfil de riesgo o los problemas actuales relacionados con TI.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Introducción al marco"
+    },
+    {
+      "number": "141",
+      "questionType": "mc",
+      "questionText": "¿El tiempo de comercialización es una métrica directamente asociada con cuál de los siguientes objetivos empresariales?",
+      "translation": "",
+      "options": [
+        "A. Optimización de la funcionalidad de los procesos de negocio internos.",
+        "B. Portafolio de productos y servicios competitivos",
+        "C. Programas de transformación digital gestionados"
+      ],
+      "correctAnswer": "B",
+      "explanation": "El time-to-market mide la velocidad con la que los productos y servicios llegan al mercado. Una entrega más rápida fortalece la capacidad de una empresa para ofrecer y mantener una cartera competitiva de productos y servicios.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "142",
+      "questionType": "mc",
+      "questionText": "¿Qué objetivo de alineación es MÁS probable que esté asociado con la métrica: “porcentaje de servicios de I&T con costos operativos definidos y beneficios esperados?”",
+      "translation": "",
+      "options": [
+        "A. Calidad de la información financiera relacionada con la tecnología",
+        "B. Agilidad para convertir los requisitos comerciales en soluciones operativas",
+        "C. Entrega de servicios de I&T en línea con los requisitos del negocio."
+      ],
+      "correctAnswer": "A",
+      "explanation": "La definición de los costos operativos y los beneficios esperados de los servicios de I&T proporciona información financiera confiable y completa relacionada con la tecnología para la planificación, supervisión y evaluación del valor.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "143",
+      "questionType": "mc",
+      "questionText": "Una empresa no logra implementar el gobierno de TI porque el personal clave no participa en las reuniones de planificación. ¿Cuál es la causa subyacente MÁS probable?",
+      "translation": "",
+      "options": [
+        "A. No utilizar los principios de gestión de programas.",
+        "B. Falta de consecuencias por no asistir",
+        "C. Falta de compromiso de la alta dirección"
+      ],
+      "correctAnswer": "C",
+      "explanation": "El compromiso del liderazgo senior proporciona la autoridad, dirección y prioridad organizacional necesaria para que el personal clave participe en la planificación del gobierno de TI. Sin el patrocinio ejecutivo, es poco probable que las actividades de gobernanza reciban el compromiso y el apoyo necesarios.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Implementación"
+    },
+    {
+      "number": "144",
+      "questionType": "mc",
+      "questionText": "¿Qué dominio de objetivos de gestión de COBIT incluye el riesgo gestionado?",
+      "translation": "",
+      "options": [
+        "A. Construir, adquirir e implementar (BAI)",
+        "B. Alinear, planificar y organizar (APO)",
+        "C. Entrega, servicio y soporte (DSS)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "El riesgo gestionado es el objetivo de COBIT APO12. El prefijo APO identifica el dominio Alinear, Planificar y Organizar.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "145",
+      "questionType": "mc",
+      "questionText": "Dentro de la cascada de objetivos de COBIT, los impulsores de las partes interesadas se convierten en:",
+      "translation": "",
+      "options": [
+        "A. la estrategia viable de la empresa.",
+        "B. Métricas de desempeño de la unidad de negocios.",
+        "C. el marco de gobierno de la empresa."
+      ],
+      "correctAnswer": "A",
+      "explanation": "COBIT utiliza la cascada de objetivos para traducir las necesidades de las partes interesadas (que surgen de sus impulsores) en una estrategia viable de una empresa. Esto se expresa a través de objetivos empresariales priorizados y objetivos de alineación que conectan las expectativas de las partes interesadas con los objetivos de gobierno y gestión.",
+      "learnMore": [
+        {
+          "text": "Using COBIT 2019 to Proactively Mitigate the Impact of COVID-19",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2021/using-cobit-2019-to-proactively-mitigate-the-impact-of-covid-19"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    },
+    {
+      "number": "146",
+      "questionType": "mc",
+      "questionText": "¿Cuál de los siguientes es un componente fundamental de un sistema de gobernanza?",
+      "translation": "",
+      "options": [
+        "A. Métricas de rendimiento",
+        "B. Procesos",
+        "C. Requisitos legales y reglamentarios"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Los procesos son un componente del sistema de gobernanza porque establecen las prácticas y actividades utilizadas para lograr los objetivos de gobernanza y gestión. Los requisitos legales y regulatorios son factores de diseño u obligaciones externas, mientras que las métricas de desempeño miden los resultados.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "147",
+      "questionType": "mc",
+      "questionText": "¿Cuáles de los siguientes componentes del sistema de gobernanza son necesarios para la finalización exitosa de todas las actividades? Elige tres",
+      "translation": "",
+      "options": [
+        "A. Personas, habilidades y competencias",
+        "B. Procesos",
+        "C. Principios, políticas y marcos"
+      ],
+      "correctAnswer": "ABC",
+      "explanation": "COBIT define personas, habilidades y competencias; procesos; y principios, políticas y marcos como componentes del sistema de gobernanza. Cada uno contribuye a la ejecución eficaz de las actividades de gobernanza y gestión.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Sistema de gobernanza y componentes"
+    },
+    {
+      "number": "148",
+      "questionType": "mc",
+      "questionText": "¿A qué dimensión del Cuadro de Mando Integral (BSC) de TI pertenece el objetivo de alineación titulado “Entrega de programas a tiempo, dentro del presupuesto y cumpliendo con los requisitos y estándares de calidad”?",
+      "translation": "",
+      "options": [
+        "A. Cliente",
+        "B. Financiero",
+        "C. Interno"
+      ],
+      "correctAnswer": "C",
+      "explanation": "En COBIT 2019, el objetivo de alineación AG09 (entrega de programas a tiempo, dentro del presupuesto y según los requisitos y estándares de calidad) se clasifica en la dimensión del cuadro de mando integral de TI interno. Se refiere a la eficacia y calidad de los procesos internos de ejecución de programas de I&T.",
+      "learnMore": [],
+      "images": [],
+      "topic": "Gestión del desempeño"
+    },
+    {
+      "number": "149",
+      "questionType": "mc",
+      "questionText": "¿Qué dimensión del cuadro de mando integral (BSC) de TI se alinea con el objetivo de alineación titulado “Conocimiento, experiencia e iniciativas para la innovación empresarial”?",
+      "translation": "",
+      "options": [
+        "A. Interno",
+        "B. Cliente",
+        "C. Aprendizaje y crecimiento"
+      ],
+      "correctAnswer": "C",
+      "explanation": "En COBIT 5, el objetivo relacionado con TI “Conocimiento, experiencia e iniciativas para la innovación empresarial” pertenece a la perspectiva de Aprendizaje y Crecimiento del cuadro de mando integral de TI. Esta perspectiva cubre capacidades como habilidades, conocimientos, experiencia e innovación necesarias para respaldar el desempeño futuro.",
+      "learnMore": [
+        {
+          "text": "ISACA Journal: HelpSource Q&A",
+          "url": "https://www.isaca.org/resources/isaca-journal/issues/2018/volume-2/helpsource-qa"
+        }
+      ],
+      "images": [],
+      "topic": "Objetivos de gobernanza y gestión"
+    }
+  ],
+  "language": "es",
+  "translatedAt": "2026-12-23T19:44:33.909Z"
+}
