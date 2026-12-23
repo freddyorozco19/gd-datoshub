@@ -219,10 +219,10 @@
       "images": [],
       "questionType": "multi-dropdown",
       "dropdownOptions": [
-        "site.",
-        "server.",
-        "user.",
-        "Microsoft 365 role."
+        "sitio.",
+        "servidor.",
+        "usuario.",
+        "Rol de Microsoft 365."
       ],
       "statements": [
         {
@@ -317,10 +317,10 @@
         }
       ],
       "dropdownOptions": [
-        "Communication Compliance",
-        "Data Loss Prevention",
-        "Information Protection",
-        "Insider Risk Management"
+        "Cumplimiento de la comunicación",
+        "Prevención de pérdida de datos",
+        "Protección de la información",
+        "Gestión de riesgos internos"
       ],
       "explanation": "Microsoft Purview Information Protection descubre y clasifica información confidencial en toda la organización. Microsoft Purview Data Loss Prevention utiliza políticas para evitar el uso compartido prohibido, incluido el intercambio de elementos confidenciales con usuarios externos.",
       "learnMore": [
@@ -1493,11 +1493,11 @@
         }
       ],
       "dropdownOptions": [
-        "Communication Compliance",
-        "Data Loss Prevention",
-        "DSPM for AI",
-        "Information Protection",
-        "Insider Risk Management"
+        "Cumplimiento de la comunicación",
+        "Prevención de pérdida de datos",
+        "DSPM para IA",
+        "Protección de la información",
+        "Gestión de riesgos internos"
       ],
       "explanation": "Las políticas de Microsoft Purview DLP identifican información confidencial y ayudan a evitar el uso compartido inadecuado de archivos confidenciales. Microsoft Purview Information Protection proporciona clasificación de datos, incluidos clasificadores entrenables que aprenden del contenido de ejemplo para identificar contenido confidencial.",
       "learnMore": [
@@ -1847,9 +1847,9 @@
         }
       ],
       "dropdownOptions": [
-        "The Microsoft 365 admin center",
-        "The Microsoft Entra admin center",
-        "The Microsoft Purview portal"
+        "El centro de administración de Microsoft 365",
+        "El centro de administración de Microsoft Entra",
+        "El portal de Microsoft Purview"
       ],
       "explanation": "La facturación de pago por uso de Microsoft 365 Copilot se configura en el centro de administración de Microsoft 365 a través de políticas de facturación. Una política de facturación asigna la responsabilidad de facturación entre departamentos, asocia a los usuarios con reglas de facturación y una suscripción de Azure, y admite la supervisión de presupuestos y gastos. Las políticas de reclamo automático asignan licencias, mientras que los conectores Copilot indexan contenido externo; tampoco proporciona facturación del consumo de Copilot.",
       "learnMore": [

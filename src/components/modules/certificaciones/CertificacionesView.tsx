@@ -988,9 +988,14 @@ function QuestionCard({
                 <tbody>
                   {(shown.statements ?? q.statements).map((stmt, si) => {
                     const val      = mdRowAnswers[si] ?? ''
-                    const isRight  = val.trim().toLowerCase() === q.statements![si].answer.toLowerCase()
+                    const enOpts   = q.statements![si].options ?? q.dropdownOptions ?? []
+                    const shownOpts = shown.statements?.[si]?.options ?? shown.dropdownOptions ?? []
+                    // opciones traducidas solo si calzan 1:1 con las originales; la calificación va por posición
+                    const opts     = shownOpts.length === enOpts.length ? shownOpts : enOpts
+                    const ansIdx   = enOpts.findIndex(o => o.trim().toLowerCase() === q.statements![si].answer.trim().toLowerCase())
+                    const answerText = (ansIdx >= 0 ? opts[ansIdx] : undefined) ?? stmt.answer
+                    const isRight  = val.trim().toLowerCase() === answerText.trim().toLowerCase()
                     const revealed = verified || showAns
-                    const opts     = q.statements![si].options ?? q.dropdownOptions ?? []
                     return (
                       <tr key={si} className="border-b border-white/5 last:border-0">
                         <td className="py-2 pr-3 text-slate-400 align-top w-1/2">{stmt.text}</td>
@@ -998,8 +1003,8 @@ function QuestionCard({
                           {revealed ? (
                             <div className={`px-2 py-1 rounded text-[11px] ${isRight ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30' : 'bg-red-500/10 text-red-300 border border-red-500/30'}`}>
                               {isRight
-                                ? <><CheckCircle size={10} className="inline mr-1" />{stmt.answer}</>
-                                : <><XCircle size={10} className="inline mr-1" />{val ? <><span className="line-through opacity-50">{val}</span> → </> : ''}<span className="text-emerald-300">{stmt.answer}</span></>
+                                ? <><CheckCircle size={10} className="inline mr-1" />{answerText}</>
+                                : <><XCircle size={10} className="inline mr-1" />{val ? <><span className="line-through opacity-50">{val}</span> → </> : ''}<span className="text-emerald-300">{answerText}</span></>
                               }
                             </div>
                           ) : opts.length > 0 ? (

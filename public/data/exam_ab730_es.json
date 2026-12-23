@@ -72,10 +72,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "an agent",
-        "a conversation",
-        "a notebook",
-        "a page"
+        "un agente",
+        "una conversación",
+        "un cuaderno",
+        "una pagina"
       ],
       "statements": [
         {
@@ -297,9 +297,9 @@
         }
       ],
       "dropdownOptions": [
-        "The Analyst agent",
-        "Chat",
-        "The Researcher agent"
+        "El agente analista",
+        "Charla",
+        "El agente investigador."
       ],
       "explanation": "Analyst está optimizado para consolidar datos de hojas de cálculo, calcular estadísticas y tendencias, y producir gráficos o tablas, por lo que se adapta mejor al mensaje 1. El investigador combina contenido de trabajo y fuentes web confiables para producir informes detallados, estructurados y con fuentes citadas, por lo que se adapta mejor al mensaje 2. Standard Chat está optimizado para la redacción diaria y puede usar un documento de Word adjunto como contexto, por lo que se adapta mejor al mensaje 3.",
       "learnMore": [
@@ -374,10 +374,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "users exploit vulnerabilities to elicit unauthorized behavior.",
-        "the model is tricked into exposing confidential information.",
-        "the model generates misleading, inaccurate, or irrelevant content.",
-        "users accept the AI-generated output without verifying its accuracy."
+        "Los usuarios aprovechan las vulnerabilidades para provocar comportamientos no autorizados.",
+        "el modelo es engañado para que exponga información confidencial.",
+        "el modelo genera contenido engañoso, inexacto o irrelevante.",
+        "los usuarios aceptan los resultados generados por la IA sin verificar su precisión."
       ],
       "statements": [
         {
@@ -504,10 +504,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "capabilities.",
-        "description.",
-        "instructions.",
-        "suggested prompts."
+        "capacidades.",
+        "descripción.",
+        "instrucciones.",
+        "indicaciones sugeridas."
       ],
       "statements": [
         {
@@ -606,10 +606,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "The Common Data Model",
-        "Enterprise data protection (EDP)",
-        "Sensitivity labels",
-        "Zero Trust"
+        "El modelo de datos común",
+        "Protección de datos empresariales (EDP)",
+        "Etiquetas de sensibilidad",
+        "Confianza cero"
       ],
       "statements": [
         {
@@ -802,25 +802,25 @@
           "text": "Puede programar el mensaje para que se ejecute con la frecuencia siguiente:",
           "answer": "Once per day",
           "options": [
-            "Once per hour",
-            "Once per day",
-            "Once per week"
+            "Una vez por hora",
+            "Una vez por dia",
+            "Una vez por semana"
           ]
         },
         {
           "text": "El número máximo de veces que se puede ejecutar un mensaje programado es:",
           "answer": "15 times",
           "options": [
-            "15 times",
-            "365 times",
-            "Unlimited"
+            "15 veces",
+            "365 veces",
+            "Ilimitado"
           ]
         }
       ],
       "dropdownOptions": [
-        "Once per hour",
-        "Once per day",
-        "Once per week"
+        "Una vez por hora",
+        "Una vez por dia",
+        "Una vez por semana"
       ],
       "explanation": "La recurrencia admitida más frecuente es una vez al día, por lo que la programación por horas no está disponible. Un mensaje programado no puede ejecutarse más de 15 veces antes de que finalice la programación.",
       "learnMore": [
@@ -852,10 +852,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "cannot modify the settings of",
-        "can modify the agent instructions of",
-        "can add an additional suggested prompt to",
-        "can delete one of the suggested prompts from"
+        "no se pueden modificar los ajustes de",
+        "puede modificar las instrucciones del agente de",
+        "puede agregar un mensaje sugerido adicional a",
+        "puede eliminar uno de los mensajes sugeridos de"
       ],
       "statements": [
         {
@@ -957,9 +957,9 @@
         }
       ],
       "dropdownOptions": [
-        "The Analyst agent",
-        "Chat",
-        "The Researcher agent"
+        "El agente analista",
+        "Charla",
+        "El agente investigador."
       ],
       "explanation": "El agente investigador es adecuado para una comparación compleja que requiere una investigación más profunda de múltiples fuentes, citas y un informe estructurado. El agente analista está diseñado para consolidar y analizar datos de hojas de cálculo, calcular tendencias y producir tablas o informes visuales. El chat es la mejor opción para transformar rápidamente el contenido accesible del chat de reuniones en un plan de acción estructurado sin el flujo de trabajo de investigación o análisis de datos más pesado.",
       "learnMore": [
@@ -1763,10 +1763,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "is in a notebook.",
-        "has a sensitivity label applied.",
-        "is NOT a supported file type.",
-        "is NOT accessible outside of your organization."
+        "está en un cuaderno.",
+        "tiene una etiqueta de sensibilidad aplicada.",
+        "NO es un tipo de archivo compatible.",
+        "NO es accesible fuera de su organización."
       ],
       "statements": [
         {
@@ -1976,10 +1976,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "schedule a follow-up meeting",
-        "create a summary of the meeting chat",
-        "identify content that was attached to the meeting",
-        "generate a recap of what was discussed during the meeting"
+        "programar una reunión de seguimiento",
+        "crear un resumen del chat de la reunión",
+        "identificar el contenido que se adjuntó a la reunión",
+        "generar un resumen de lo discutido durante la reunión"
       ],
       "statements": [
         {
@@ -2027,10 +2027,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "a specific conversation.",
-        "a specific date range of activity.",
-        "all the Microsoft 365 Copilot activity.",
-        "all conversations with a specific agent."
+        "una conversación específica.",
+        "un rango de fechas específico de actividad.",
+        "toda la actividad de Microsoft 365 Copilot.",
+        "todas las conversaciones con un agente específico."
       ],
       "statements": [
         {
@@ -2247,10 +2247,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "agent settings",
-        "capabilities",
-        "instructions",
-        "suggested prompts"
+        "configuración del agente",
+        "capacidades",
+        "instrucciones",
+        "indicaciones sugeridas"
       ],
       "statements": [
         {
@@ -2384,10 +2384,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "the Analyst agent.",
-        "a notebook.",
-        "a page.",
-        "the Researcher agent."
+        "el agente analista.",
+        "un cuaderno.",
+        "una página.",
+        "el agente investigador."
       ],
       "statements": [
         {
@@ -2448,10 +2448,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "the Configure tab",
-        "a Copilot notebook",
-        "a Copilot page",
-        "the Describe tab"
+        "la pestaña Configurar",
+        "un cuaderno copiloto",
+        "una página copiloto",
+        "la pestaña Describir"
       ],
       "statements": [
         {
@@ -2500,10 +2500,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "Microsoft Defender for Cloud",
-        "Microsoft Entra ID",
+        "Microsoft Defender para la nube",
+        "ID de entrada de Microsoft",
         "Microsoft Intune",
-        "Microsoft Purview"
+        "Competencia de Microsoft"
       ],
       "statements": [
         {
@@ -2529,10 +2529,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "deleted immediately.",
-        "deleted after one hour.",
-        "moved to a private notebook.",
-        "moved to your Microsoft OneDrive."
+        "eliminado inmediatamente.",
+        "eliminado después de una hora.",
+        "movido a un cuaderno privado.",
+        "movido a su Microsoft OneDrive."
       ],
       "statements": [
         {

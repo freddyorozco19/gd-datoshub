@@ -14,9 +14,9 @@
       "learnMore": [],
       "images": [],
       "dropdownOptions": [
-        "to analyze trends and classify data sources.",
-        "to create new content, such as text, images, or code.",
-        "to make predictions based on historical data."
+        "analizar tendencias y clasificar fuentes de datos.",
+        "para crear contenido nuevo, como texto, imágenes o código.",
+        "hacer predicciones basadas en datos históricos."
       ],
       "statements": [
         {
@@ -236,9 +236,9 @@
       "learnMore": [],
       "images": [],
       "dropdownOptions": [
-        "storage capacity required for AI data.",
-        "training time required for generative AI models.",
-        "accuracy and relevance of AI-generated responses."
+        "capacidad de almacenamiento necesaria para los datos de IA.",
+        "Tiempo de entrenamiento necesario para los modelos de IA generativa.",
+        "precisión y relevancia de las respuestas generadas por IA."
       ],
       "statements": [
         {
@@ -351,9 +351,9 @@
       "learnMore": [],
       "images": [],
       "dropdownOptions": [
-        "uses a smaller dataset.",
-        "produces more accurate results.",
-        "can produce new and original content."
+        "utiliza un conjunto de datos más pequeño.",
+        "produce resultados más precisos.",
+        "puede producir contenido nuevo y original."
       ],
       "statements": [
         {
@@ -472,10 +472,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "monitor network traffic and alerts in real time.",
-        "create a Microsoft Word document.",
-        "create a list in Microsoft SharePoint.",
-        "modify administrative permissions for Microsoft SharePoint files."
+        "monitorear el tráfico de la red y alertas en tiempo real.",
+        "crear un documento de Microsoft Word.",
+        "cree una lista en Microsoft SharePoint.",
+        "modificar los permisos administrativos para archivos de Microsoft SharePoint."
       ],
       "statements": [
         {
@@ -782,9 +782,9 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "Batch API",
-        "Provisioned (PTUs)",
-        "Standard (On-Demand)"
+        "API por lotes",
+        "Aprovisionado (PTU)",
+        "Estándar (bajo demanda)"
       ],
       "statements": [
         {
@@ -1023,10 +1023,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "launch an internal campaign to promote AI awareness.",
-        "offer a self-paced online training course for employees.",
-        "define performance metrics for AI tool usage.",
-        "establish a champions program for your company."
+        "lanzar una campaña interna para promover el conocimiento de la IA.",
+        "Ofrecer un curso de formación en línea a su propio ritmo para los empleados.",
+        "definir métricas de rendimiento para el uso de herramientas de IA.",
+        "Establezca un programa de campeones para su empresa."
       ],
       "statements": [
         {
@@ -1167,9 +1167,9 @@
         }
       ],
       "dropdownOptions": [
-        "Azure Language in Foundry Tools",
-        "Azure Document Intelligence in Foundry Tools",
-        "Azure Vision in Foundry Tools"
+        "Lenguaje Azure en herramientas de fundición",
+        "Inteligencia de documentos de Azure en herramientas de fundición",
+        "Azure Vision en herramientas de fundición"
       ],
       "explanation": "Azure Document Intelligence en Foundry Tools es un servicio especializado de procesamiento de documentos que utiliza OCR y modelos de aprendizaje automático para extraer texto, pares clave-valor, tablas y datos estructurados de formularios, facturas, recibos y documentos estructurados similares, lo que lo convierte en la opción correcta para extraer datos estructurados de formularios y facturas. Azure Language en Foundry Tools proporciona la capacidad de resumen, que ofrece resúmenes extractivos y abstractivos de texto sin formato y documentos, lo que lo convierte en la opción correcta para resumir contenido escrito, como informes comerciales. Azure Vision en Foundry Tools incluye capacidades de análisis de imágenes (títulos y subtítulos densos), que generan textos/títulos descriptivos legibles por humanos para el contenido de una imagen, lo que la convierte en la opción correcta para generar texto descriptivo para las imágenes cargadas.",
       "learnMore": [
@@ -1361,10 +1361,10 @@
       "learnMore": [],
       "images": [],
       "dropdownOptions": [
-        "data leakage.",
-        "model inaccuracy.",
-        "overreliance.",
-        "prompt injection."
+        "fuga de datos.",
+        "inexactitud del modelo.",
+        "dependencia excesiva.",
+        "inyección inmediata."
       ],
       "statements": [
         {
@@ -1571,10 +1571,10 @@
       "learnMore": [],
       "images": [],
       "dropdownOptions": [
-        "ensures that all responses are factually accurate.",
-        "increases performance of an AI model.",
-        "improves the accuracy and reliability of the predictions and outputs of AI.",
-        "increases the amount of storage required to host an AI model."
+        "garantiza que todas las respuestas sean objetivamente precisas.",
+        "aumenta el rendimiento de un modelo de IA.",
+        "mejora la precisión y confiabilidad de las predicciones y resultados de la IA.",
+        "aumenta la cantidad de almacenamiento necesario para alojar un modelo de IA."
       ],
       "statements": [
         {
@@ -1600,10 +1600,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "compiles background research for a new market or initiative.",
-        "enables you to generate audio summaries of select references.",
-        "uses a conversational agent to answer employee FAQs.",
-        "uses structured data and provides insights by using text, charts, tables, and other visuals."
+        "recopila investigaciones de antecedentes para un nuevo mercado o iniciativa.",
+        "le permite generar resúmenes de audio de referencias seleccionadas.",
+        "utiliza un agente conversacional para responder las preguntas frecuentes de los empleados.",
+        "utiliza datos estructurados y proporciona información mediante el uso de texto, gráficos, tablas y otros elementos visuales."
       ],
       "statements": [
         {
@@ -1624,10 +1624,10 @@
       "learnMore": [],
       "images": [],
       "dropdownOptions": [
-        "Azure Machine Learning",
-        "Azure AI Search",
-        "Azure OpenAI",
-        "Microsoft Foundry"
+        "Aprendizaje automático de Azure",
+        "Búsqueda de IA en Azure",
+        "Azure abierto AI",
+        "Fundición de Microsoft"
       ],
       "statements": [
         {
@@ -1696,10 +1696,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "ensure that AI models deliver consistent and equitable results.",
-        "help organizations increase trust in fully autonomous AI systems.",
-        "promote the ethical and accountable use of AI.",
-        "standardize model development practices across AI teams."
+        "Garantizar que los modelos de IA proporcionen resultados consistentes y equitativos.",
+        "ayudar a las organizaciones a aumentar la confianza en los sistemas de IA totalmente autónomos.",
+        "promover el uso ético y responsable de la IA.",
+        "estandarizar las prácticas de desarrollo de modelos en todos los equipos de IA."
       ],
       "statements": [
         {
@@ -1725,10 +1725,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "data classification",
-        "data compliance",
-        "data loss prevention (DLP)",
-        "data security"
+        "clasificación de datos",
+        "cumplimiento de datos",
+        "prevención de pérdida de datos (DLP)",
+        "seguridad de datos"
       ],
       "statements": [
         {
@@ -1749,10 +1749,10 @@
       "learnMore": [],
       "images": [],
       "dropdownOptions": [
-        "documents",
-        "requests",
-        "tokens",
-        "words"
+        "documentos",
+        "solicitudes",
+        "fichas",
+        "palabras"
       ],
       "statements": [
         {
@@ -1778,10 +1778,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "technical teams responsible for designing advanced analytics solutions to track adoption.",
-        "users who advocate for the value of AI by learning, sharing, and identifying use cases.",
-        "users who are dedicated to building the infrastructure required to support AI across the organization.",
-        "users who come together and define the organization's overall AI strategy."
+        "equipos técnicos responsables de diseñar soluciones de análisis avanzado para realizar un seguimiento de la adopción.",
+        "usuarios que defienden el valor de la IA aprendiendo, compartiendo e identificando casos de uso.",
+        "usuarios que se dedican a construir la infraestructura necesaria para respaldar la IA en toda la organización.",
+        "usuarios que se reúnen y definen la estrategia general de IA de la organización."
       ],
       "statements": [
         {
@@ -1934,9 +1934,9 @@
       "learnMore": [],
       "images": [],
       "dropdownOptions": [
-        "prescriptive",
-        "predictive",
-        "generative"
+        "prescriptivo",
+        "predictivo",
+        "generativo"
       ],
       "statements": [
         {
@@ -1984,10 +1984,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "creates visual dashboards from structured data in Microsoft Excel and Power BI.",
-        "generates a pivot table and performs time series forecasting.",
-        "performs complex, multi-step, data analysis and code execution tasks over arbitrary datasets.",
-        "uses reasoning capabilities to generate deep insights based on organizational data and the web."
+        "Crea paneles visuales a partir de datos estructurados en Microsoft Excel y Power BI.",
+        "genera una tabla dinámica y realiza pronósticos de series de tiempo.",
+        "realiza tareas complejas de ejecución de código y análisis de datos de varios pasos sobre conjuntos de datos arbitrarios.",
+        "utiliza capacidades de razonamiento para generar conocimientos profundos basados en datos organizacionales y la web."
       ],
       "statements": [
         {
@@ -2048,9 +2048,9 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "Azure AI Search",
-        "Microsoft Graph",
-        "Microsoft Purview",
+        "Búsqueda de IA en Azure",
+        "Gráfico de Microsoft",
+        "Competencia de Microsoft",
         "Microsoft SharePoint"
       ],
       "statements": [
@@ -2453,9 +2453,9 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "configure and deploy AI models in the organization’s Azure environment.",
-        "guide AI strategy, ensure responsible AI oversight, and promote alignment across business units.",
-        "manage day-to-day model training and labeling tasks for AI development teams."
+        "configurar e implementar modelos de IA en el entorno Azure de la organización.",
+        "guiar la estrategia de IA, garantizar una supervisión responsable de la IA y promover la alineación entre las unidades de negocio.",
+        "Gestione las tareas diarias de etiquetado y capacitación de modelos para los equipos de desarrollo de IA."
       ],
       "statements": [
         {
@@ -2560,9 +2560,9 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "Microsoft Foundry",
-        "Microsoft Power Platform",
-        "Azure Machine Learning"
+        "Fundición de Microsoft",
+        "Plataforma de energía de Microsoft",
+        "Aprendizaje automático de Azure"
       ],
       "statements": [
         {
@@ -2606,34 +2606,34 @@
           "text": "Extract information from invoices and credit notes:",
           "answer": "Azure Document Intelligence in Foundry Tools",
           "options": [
-            "Azure AI Search",
-            "Azure Document Intelligence in Foundry Tools",
-            "Azure Machine Learning"
+            "Búsqueda de IA en Azure",
+            "Inteligencia de documentos de Azure en herramientas de fundición",
+            "Aprendizaje automático de Azure"
           ]
         },
         {
           "text": "Identify discussion topics in customer service call recordings:",
           "answer": "Azure Content Understanding in Foundry Tools",
           "options": [
-            "Azure Content Understanding in Foundry Tools",
-            "Azure Speech in Foundry Tools",
-            "Azure Document Intelligence in Foundry Tools"
+            "Comprensión del contenido de Azure en Foundry Tools",
+            "Discurso de Azure en herramientas de fundición",
+            "Inteligencia de documentos de Azure en herramientas de fundición"
           ]
         },
         {
           "text": "Detectar sentimientos y opiniones de los clientes:",
           "answer": "Azure Language in Foundry Tools",
           "options": [
-            "Azure Language in Foundry Tools",
-            "Azure Machine Learning",
-            "Azure Document Intelligence in Foundry Tools"
+            "Lenguaje Azure en herramientas de fundición",
+            "Aprendizaje automático de Azure",
+            "Inteligencia de documentos de Azure en herramientas de fundición"
           ]
         }
       ],
       "dropdownOptions": [
-        "Azure AI Search",
-        "Azure Document Intelligence in Foundry Tools",
-        "Azure Machine Learning"
+        "Búsqueda de IA en Azure",
+        "Inteligencia de documentos de Azure en herramientas de fundición",
+        "Aprendizaje automático de Azure"
       ],
       "explanation": "El modelo de factura prediseñado de Azure Document Intelligence utiliza OCR más aprendizaje automático para extraer automáticamente campos clave como el nombre del proveedor, el ID de la factura, las fechas, los totales y las partidas de facturas y documentos financieros similares, sin necesidad de capacitación en modelos personalizados. El analizador de análisis posterior a la llamada prediseñado de Azure Content Understanding (prebuilt-callCenter) procesa el audio conversacional para producir transcripciones con diarios de los oradores, resúmenes de llamadas, opiniones y una lista de categorías/temas de llamadas relevantes, lo que la convierte en la herramienta prediseñada diseñada específicamente para identificar temas de discusión en grabaciones de llamadas, mientras que Azure Speech solo proporciona transcripción y no extrae temas. La característica Análisis de sentimientos y minería de opiniones de Azure Language es una capacidad prediseñadas que asigna etiquetas de sentimientos positivos/neutrales/negativos a nivel de oración y documento y realiza minería de opiniones basada en aspectos para mostrar opiniones específicas sobre atributos de productos o servicios.",
       "learnMore": [
@@ -2696,10 +2696,10 @@
       ],
       "images": [],
       "dropdownOptions": [
-        "Azure Language in Foundry Tools",
-        "Azure AI Search",
-        "Azure Vision in Foundry Tools",
-        "Azure Document Intelligence in Foundry Tools"
+        "Lenguaje Azure en herramientas de fundición",
+        "Búsqueda de IA en Azure",
+        "Azure Vision en herramientas de fundición",
+        "Inteligencia de documentos de Azure en herramientas de fundición"
       ],
       "statements": [
         {
@@ -2720,10 +2720,10 @@
       "learnMore": [],
       "images": [],
       "dropdownOptions": [
-        "integrating AI-powered tools into business workflows.",
-        "identifying and fixing errors in AI-generated content.",
-        "designing, developing, and training generative AI models to produce contextually relevant content.",
-        "crafting clear instructions to guide generative AI solutions in generating context-appropriate content."
+        "integrar herramientas impulsadas por IA en los flujos de trabajo empresariales.",
+        "identificar y corregir errores en el contenido generado por IA.",
+        "diseñar, desarrollar y entrenar modelos de IA generativa para producir contenido contextualmente relevante.",
+        "Elaborar instrucciones claras para guiar las soluciones de IA generativa en la generación de contenido apropiado para el contexto."
       ],
       "statements": [
         {
