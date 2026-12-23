@@ -19,6 +19,7 @@ import { usePathname, useSearchParams } from "next/navigation";
 import FilterSelect from "./FilterSelect";
 import DateRangeSlider from "./DateRangeSlider";
 import FitRow from "./FitRow";
+import { useIsMobile } from "@/lib/useIsMobile";
 import PresalesView from "./PresalesView";
 import LeadDetailModal from "./LeadDetailModal";
 import { uniqueEtapaActual } from "./etapaOrder";
@@ -823,7 +824,7 @@ function TodayLeadsWidget({ leads }: { leads: Lead[] }) {
   const fmtLabel = `${d}/${m}/${y}`;
 
   return (
-    <div className="w-56 shrink-0 flex flex-col gap-2">
+    <div className="w-full lg:w-56 shrink-0 flex flex-col gap-2">
       <div className="relative rounded-2xl border border-white/[0.08] bg-gradient-to-b from-white/[0.05] to-white/[0.015] backdrop-blur-xl p-4 shadow-[0_8px_30px_-4px_rgba(0,0,0,0.45)] overflow-hidden">
         {/* sheen superior, efecto de cristal */}
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/25 to-transparent pointer-events-none" />
@@ -926,6 +927,7 @@ export default function LeadsView() {
   // la pestaña activa vive en la URL (/leads, /leads/business, /leads/presales) para
   // que las tabs sean enlaces reales: se pueden abrir en pestaña/ventana nueva, copiar el link, etc.
   const pathname = usePathname();
+  const isMobile = useIsMobile();
   const searchParams = useSearchParams();
   const urlTab: LeadsTab = pathname.endsWith("/presales") ? "presales" : pathname.endsWith("/cumplimiento") ? "cumplimiento" : "business";
   // Presales solo para perfiles Líder y Administrador (rol en app_metadata)
@@ -1226,12 +1228,12 @@ export default function LeadsView() {
       ) : tab === "presales" && canViewPresales ? (
         <PresalesView leads={leads} loading={loading} error={error} onReload={loadLeads} updatedAt={lastFetch} LeadsListModal={DayLeadsModal} />
       ) : (
-      <div className="flex-1 overflow-auto px-5 pb-5 pt-2.5 space-y-4 relative">
+      <div className="flex-1 overflow-auto px-3 md:px-5 pb-5 pt-2.5 space-y-4 relative">
 
         {/* ── barra de filtros (sin panel envolvente) ── */}
         <div>
           {/* una sola línea siempre: si no cabe, toda la barra se reduce proporcionalmente (FitRow) */}
-          <FitRow compact={false} minScale={0.4}
+          <FitRow compact={isMobile} minScale={0.4}
             left={<>
             <FilterSelect label="Línea"          value={filters.linea}         onChange={(v) => setFilters((f) => ({ ...f, linea: v }))}         options={opts.linea} />
             <FilterSelect label="Comercial"      value={filters.comercial}     onChange={(v) => setFilters((f) => ({ ...f, comercial: v }))}     options={opts.comercial} />
@@ -1320,7 +1322,7 @@ export default function LeadsView() {
         {loading && !leads.length && (
           <div className="flex items-start gap-4">
             <TableSkeleton />
-            <div className="w-56 shrink-0 space-y-2">
+            <div className="hidden lg:block w-56 shrink-0 space-y-2">
               {[80, 120].map((h) => (
                 <div key={h} className="bg-white/[0.04] backdrop-blur-xl rounded-xl border border-white/[0.08] p-4 animate-pulse" style={{ height: h }}>
                   <div className="h-3 w-28 bg-white/[0.08] rounded mb-3" />
@@ -1341,15 +1343,15 @@ export default function LeadsView() {
         )}
 
         {leads.length > 0 && (
-          <div className="flex items-start gap-4">
+          <div className="flex flex-col lg:flex-row items-stretch lg:items-start gap-4">
 
             {/* ── tabla ── */}
             <div className="flex-1 min-w-0 bg-white/[0.04] backdrop-blur-xl rounded-xl border border-white/[0.08] overflow-hidden">
               {/* tabla — scrollbar nativo oculto con CSS; scrollbar externo debajo */}
-              <div className="relative" style={{ paddingLeft: 244 }}>
+              <div className="relative" style={{ paddingLeft: (isMobile ? 136 : 244) }}>
 
                 {/* ── columna NOMBRE: absoluta, nunca dentro del área scrollable ── */}
-                <div ref={frozenColRef} className="absolute left-0 top-0 z-20 border-r border-white/[0.07]" style={{ width: 244 }}>
+                <div ref={frozenColRef} className="absolute left-0 top-0 z-20 border-r border-white/[0.07]" style={{ width: (isMobile ? 136 : 244) }}>
                 <table className="leads-table text-xs w-full">
                   <thead>
                     <tr className="bg-black/20 backdrop-blur-md border-b border-white/[0.07]">
@@ -1380,9 +1382,9 @@ export default function LeadsView() {
                                 <span className="mt-0.5 shrink-0 text-[11px] font-bold px-1 py-px rounded bg-emerald-500 text-white uppercase leading-tight">NEW</span>
                               )}
                               <div className="min-w-0">
-                                <p className="font-semibold text-white max-w-[200px] truncate" title={lead.nombre}>{lead.nombre}</p>
+                                <p className="font-semibold text-white max-w-[100px] md:max-w-[200px] truncate" title={lead.nombre}>{lead.nombre}</p>
                                 <div className="flex items-center gap-2 mt-0.5">
-                                  {lead.correo && <p className="text-slate-500 truncate max-w-[170px] text-[11px]">{lead.correo}</p>}
+                                  {lead.correo && <p className="text-slate-500 truncate max-w-[100px] md:max-w-[170px] text-[11px]">{lead.correo}</p>}
                                   {lead.adjuntos > 0 && (
                                     <span className="flex items-center gap-0.5 text-[11px] text-slate-500 shrink-0">
                                       <Paperclip size={9} />{lead.adjuntos}
@@ -1504,7 +1506,7 @@ export default function LeadsView() {
               <div
                 ref={extScrollRef}
                 className="overflow-x-auto border-t border-white/[0.05]"
-                style={{ marginLeft: 244 }}
+                style={{ marginLeft: (isMobile ? 136 : 244) }}
               >
                 <div ref={extScrollInner} style={{ height: 1 }} />
               </div>

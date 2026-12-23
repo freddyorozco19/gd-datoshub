@@ -505,10 +505,11 @@ function TypeBadge({ type }: { type: ReturnType<typeof getType> }) {
 }
 
 function QuestionCard({
-  q, qEs, index, activeTag, onTagClick, examId, examTopicsPath,
+  q, qEs, globalEs, index, activeTag, onTagClick, examId, examTopicsPath,
 }: {
   q: Question
   qEs?: Question
+  globalEs?: boolean
   index: number
   activeTag: string | null
   onTagClick: (label: string) => void
@@ -545,8 +546,24 @@ function QuestionCard({
   const hasOptions  = (shown.options?.length ?? 0) > 0
   const hasAnswer   = !!shown.correctAnswer
 
-  const selectedIsCorrect = verified && selected !== null
-    && isCorrectOpt(shown.options![selected], shown.correctAnswer)
+  // respuesta correcta de cada fila dropdown, en el idioma que se está mostrando (se localiza por posición)
+  const stmtAnswerText = (si: number): string => {
+    const st = q.statements?.[si]
+    if (!st) return ''
+    const enOpts    = st.options ?? q.dropdownOptions ?? []
+    const shownOpts = shown.statements?.[si]?.options ?? shown.dropdownOptions ?? []
+    const opts      = shownOpts.length === enOpts.length ? shownOpts : enOpts
+    const idx       = enOpts.findIndex(o => o.trim().toLowerCase() === st.answer.trim().toLowerCase())
+    return (idx >= 0 ? opts[idx] : undefined) ?? st.answer
+  }
+  const mdAllRight = q.questionType === 'multi-dropdown' && !!q.statements?.length
+    && q.statements.every((_, si) => (mdRowAnswers[si] ?? '').trim().toLowerCase() === stmtAnswerText(si).trim().toLowerCase())
+
+  const selectedIsCorrect = verified && (
+    q.questionType === 'multi-dropdown'
+      ? mdAllRight
+      : selected !== null && isCorrectOpt(shown.options![selected], shown.correctAnswer)
+  )
 
   const handleSelect = (i: number) => {
     if (verified) return
@@ -554,6 +571,13 @@ function QuestionCard({
   }
 
   const reset = () => { setSelected(null); setVerified(false); setShowAns(false); setShowExpl(false); setExplEs(false); setMdRowAnswers({}); setYnRowAnswers({}); setOrderingAnswers({}); setOrderingOpenIdx(null) }
+
+  // explicación ya traducida en el _es.json (si no, con ES global se traduce sola al abrirla)
+  const esExplAvail = spanish && !!shown.explanation && shown.explanation !== q.explanation
+  const openExpl = () => {
+    setShowExpl(true)
+    if (globalEs && !showEn && !esExplAvail && !explEs && !explEsText && !explEsLoading) void toggleExplEs()
+  }
 
   const toggleExplEs = async () => {
     if (explEs) { setExplEs(false); return }
@@ -612,8 +636,9 @@ function QuestionCard({
     }`}>
 
       {/* ── Header ── */}
-      <button
+      <div role="button" tabIndex={0}
         onClick={handleToggleOpen}
+        onKeyDown={e => { if (e.target === e.currentTarget && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); handleToggleOpen() } }}
         className="w-full text-left hover:bg-white/5 transition-colors px-4 pt-3 pb-2.5"
       >
         <div className="flex items-center justify-between gap-3">
@@ -708,7 +733,7 @@ function QuestionCard({
           </div>
         </div>
 
-      </button>
+      </div>
 
       {/* ── Contenido expandido ── */}
       {open && (
@@ -923,7 +948,7 @@ function QuestionCard({
 
                 {!revealed && allFilled && (
                   <button
-                    onClick={() => { setVerified(true); setShowExpl(true) }}
+                    onClick={() => { setVerified(true); openExpl() }}
                     className="mt-2 flex items-center gap-1.5 px-4 py-2 rounded-xl bg-primary/20 border border-primary/50 text-primary text-xs font-semibold hover:bg-primary/30 transition-colors"
                   >
                     <CheckCircle size={13} /> Verificar respuesta
@@ -978,28 +1003,27 @@ function QuestionCard({
 
           {q.questionType === 'multi-dropdown' && q.statements?.length && (
             <div className="space-y-2">
-              <table className="w-full text-xs border-collapse">
-                <thead>
+              <table className="block sm:table w-full text-xs border-collapse">
+                <thead className="hidden sm:table-header-group">
                   <tr className="border-b border-white/10">
                     <th className="text-left text-slate-500 font-normal pb-1.5 pr-3">Requirement</th>
                     <th className="text-left text-slate-500 font-normal pb-1.5">Solution</th>
                   </tr>
                 </thead>
-                <tbody>
+                <tbody className="block sm:table-row-group">
                   {(shown.statements ?? q.statements).map((stmt, si) => {
                     const val      = mdRowAnswers[si] ?? ''
                     const enOpts   = q.statements![si].options ?? q.dropdownOptions ?? []
                     const shownOpts = shown.statements?.[si]?.options ?? shown.dropdownOptions ?? []
                     // opciones traducidas solo si calzan 1:1 con las originales; la calificación va por posición
                     const opts     = shownOpts.length === enOpts.length ? shownOpts : enOpts
-                    const ansIdx   = enOpts.findIndex(o => o.trim().toLowerCase() === q.statements![si].answer.trim().toLowerCase())
-                    const answerText = (ansIdx >= 0 ? opts[ansIdx] : undefined) ?? stmt.answer
+                    const answerText = stmtAnswerText(si)
                     const isRight  = val.trim().toLowerCase() === answerText.trim().toLowerCase()
                     const revealed = verified || showAns
                     return (
-                      <tr key={si} className="border-b border-white/5 last:border-0">
-                        <td className="py-2 pr-3 text-slate-400 align-top w-1/2">{stmt.text}</td>
-                        <td className="py-2 align-top">
+                      <tr key={si} className="block sm:table-row border-b border-white/5 last:border-0 py-2 sm:py-0">
+                        <td className="block sm:table-cell sm:py-2 pb-1.5 sm:pr-3 text-slate-400 align-top sm:w-1/2">{stmt.text}</td>
+                        <td className="block sm:table-cell sm:py-2 align-top">
                           {revealed ? (
                             <div className={`px-2 py-1 rounded text-[11px] ${isRight ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30' : 'bg-red-500/10 text-red-300 border border-red-500/30'}`}>
                               {isRight
@@ -1027,7 +1051,7 @@ function QuestionCard({
               </table>
               {!verified && !showAns && q.dropdownOptions && Object.keys(mdRowAnswers).length === q.statements.length && (
                 <button
-                  onClick={() => { setVerified(true); setShowExpl(true); }}
+                  onClick={() => { setVerified(true); openExpl(); }}
                   className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary/20 border border-primary/50 text-primary text-xs font-semibold hover:bg-primary/30 transition-colors"
                 >
                   <CheckCircle size={13} /> Verificar respuesta
@@ -1039,7 +1063,7 @@ function QuestionCard({
           <div className="flex items-center gap-2 flex-wrap">
             {hasOptions && selected !== null && !verified && (
               <button
-                onClick={() => { setVerified(true); setShowExpl(true); }}
+                onClick={() => { setVerified(true); openExpl(); }}
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary/20 border border-primary/50 text-primary text-xs font-semibold hover:bg-primary/30 transition-colors"
               >
                 <CheckCircle size={13} /> Verificar respuesta
@@ -1057,7 +1081,7 @@ function QuestionCard({
 
             {(hasAnswer || !!q.explanation) && (
               <button
-                onClick={() => { setShowAns(v => { const next = !v; if (next) setShowExpl(true); else setShowExpl(false); return next; }) }}
+                onClick={() => { setShowAns(v => { const next = !v; if (next) openExpl(); else setShowExpl(false); return next; }) }}
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-600 text-slate-300 text-xs font-semibold hover:bg-white/5 transition-colors ml-auto"
               >
                 {showAns ? <><EyeOff size={12} /> Hide Answer</> : <><Eye size={12} /> Answer</>}
@@ -1073,7 +1097,7 @@ function QuestionCard({
                   <button
                     type="button"
                     title={showExpl ? 'Ocultar explicación' : 'Ver explicación'}
-                    onClick={() => setShowExpl(v => !v)}
+                    onClick={() => { if (showExpl) setShowExpl(false); else openExpl() }}
                     className={`w-5 h-5 rounded-full border text-[11px] font-bold flex items-center justify-center transition-colors ${
                       showExpl
                         ? 'bg-blue-500/30 border-blue-400/60 text-blue-200'
@@ -1085,12 +1109,12 @@ function QuestionCard({
                 )}
               </div>
               {q.questionType === 'multi-dropdown' && q.statements?.length ? (
-                <table className="w-full text-xs mt-0.5">
-                  <tbody>
+                <table className="block sm:table w-full text-xs mt-0.5">
+                  <tbody className="block sm:table-row-group">
                     {q.statements.map((stmt, si) => (
-                      <tr key={si} className="border-b border-emerald-800/30 last:border-0">
-                        <td className="py-1.5 pr-3 text-slate-400 align-top w-1/2">{stmt.text}</td>
-                        <td className="py-1.5 text-emerald-300 font-medium align-top">→ {stmt.answer}</td>
+                      <tr key={si} className="block sm:table-row border-b border-emerald-800/30 last:border-0 py-1.5 sm:py-0">
+                        <td className="block sm:table-cell sm:py-1.5 sm:pr-3 text-slate-400 align-top sm:w-1/2">{shown.statements?.[si]?.text ?? stmt.text}</td>
+                        <td className="block sm:table-cell sm:py-1.5 text-emerald-300 font-medium align-top">→ {stmtAnswerText(si)}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -1114,7 +1138,7 @@ function QuestionCard({
                 <div className="mt-2 pt-2 border-t border-emerald-800/40">
                   <div className="flex items-center justify-between mb-1.5">
                     <p className="text-[11px] text-blue-500 font-semibold uppercase tracking-wide">Explicación</p>
-                    <button
+                    {!esExplAvail && <button
                       type="button"
                       onClick={toggleExplEs}
                       disabled={explEsLoading}
@@ -1126,10 +1150,10 @@ function QuestionCard({
                       }`}
                     >
                       {explEsLoading ? '…' : explEs ? '🇪🇸' : '🇺🇸'}
-                    </button>
+                    </button>}
                   </div>
                   <p className="text-xs text-blue-300 leading-relaxed">
-                    {explEs && explEsText ? explEsText : q.explanation}
+                    {esExplAvail ? shown.explanation : explEs && explEsText ? explEsText : q.explanation}
                   </p>
                   {q.learnMore && q.learnMore.length > 0 && (
                     <div className="mt-2 pt-1.5 border-t border-emerald-800/30">
@@ -1554,23 +1578,23 @@ function ExamScreen({
               </table>
             ) : q.questionType === 'multi-dropdown' ? (
               // ── Formato Multi-dropdown ──────────────────────────────────────
-              <table className="w-full text-sm border-collapse">
-                <thead>
+              <table className="block sm:table w-full text-sm border-collapse">
+                <thead className="hidden sm:table-header-group">
                   <tr className="border-b border-white/10">
                     <th className="text-left text-slate-400 font-normal pb-2 pr-4">Requirement</th>
                     <th className="text-left text-slate-400 font-normal pb-2">Solution</th>
                   </tr>
                 </thead>
-                <tbody>
+                <tbody className="block sm:table-row-group">
                   {(q.statements ?? []).map((stmt, si) => {
                     const confirmed = ans.confirmed
                     const userVal   = mdAnswers[current]?.[si] ?? ''
                     const isRight   = userVal.trim().toLowerCase() === stmt.answer.toLowerCase()
                     const opts      = stmt.options ?? q.dropdownOptions ?? []
                     return (
-                      <tr key={si} className="border-b border-white/5">
-                        <td className="py-2.5 pr-4 text-slate-300 text-[13px] leading-snug align-top w-1/2">{stmt.text}</td>
-                        <td className="py-2.5 align-top">
+                      <tr key={si} className="block sm:table-row border-b border-white/5 py-2.5 sm:py-0">
+                        <td className="block sm:table-cell sm:py-2.5 pb-1.5 sm:pr-4 text-slate-300 text-[13px] leading-snug align-top sm:w-1/2">{stmt.text}</td>
+                        <td className="block sm:table-cell sm:py-2.5 align-top">
                           {confirmed ? (
                             <div className={`px-3 py-1.5 rounded-lg text-[13px] ${isRight ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30' : 'bg-red-500/10 text-red-300 border border-red-500/30'}`}>
                               {isRight
@@ -2342,7 +2366,7 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
         />
       )}
 
-      <div className="flex items-stretch gap-3">
+      <div className="flex flex-col md:flex-row md:items-stretch gap-3">
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 flex-1">
           {STAT_CARDS.map(({ label, value, color, active, filterKey }) => {
             const isActive = filter === filterKey
@@ -2364,16 +2388,17 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
           })}
         </div>
 
+        <div className="flex gap-3 md:contents">
         <button
           onClick={() => setShowExamCfg(true)}
-          className="flex flex-col items-center justify-center gap-1.5 px-4 py-3 rounded-xl border border-teal-500/30 bg-teal-500/5 hover:bg-teal-500/10 hover:border-teal-500/50 transition-all text-teal-400 min-w-[90px]"
+          className="flex flex-1 md:flex-none flex-col items-center justify-center gap-1.5 px-3 md:px-4 py-3 rounded-xl border border-teal-500/30 bg-teal-500/5 hover:bg-teal-500/10 hover:border-teal-500/50 transition-all text-teal-400 md:min-w-[90px]"
         >
           <Play size={18} />
           <span className="text-[11px] font-semibold leading-tight text-center">Modo<br/>Examen</span>
         </button>
 
         {esData && (
-          <div className="flex flex-col items-center justify-center gap-1 px-4 py-3 rounded-xl border border-indigo-500/30 bg-indigo-500/5 min-w-[90px]">
+          <div className="flex flex-1 md:flex-none flex-col items-center justify-center gap-1 px-3 md:px-4 py-3 rounded-xl border border-indigo-500/30 bg-indigo-500/5 md:min-w-[90px]">
             <span className="text-[10px] text-slate-500 font-semibold">Idioma</span>
             <div className="flex rounded-lg overflow-hidden border border-indigo-500/30 text-[11px] font-bold">
               <button
@@ -2390,7 +2415,7 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
 
         <button
           onClick={() => setShowSemanticSearch(v => !v)}
-          className={`flex flex-col items-center justify-center gap-1.5 px-4 py-3 rounded-xl border transition-all min-w-[90px] ${
+          className={`flex flex-1 md:flex-none flex-col items-center justify-center gap-1.5 px-3 md:px-4 py-3 rounded-xl border transition-all md:min-w-[90px] ${
             showSemanticSearch
               ? 'border-amber-500/50 bg-amber-500/10 text-amber-300'
               : 'border-amber-500/20 bg-amber-500/5 hover:bg-amber-500/10 hover:border-amber-500/40 text-amber-500'
@@ -2399,6 +2424,7 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
           <Search size={18} />
           <span className="text-[11px] font-semibold leading-tight text-center">Buscar<br/>duplicado</span>
         </button>
+        </div>
       </div>
 
       {showSemanticSearch && (
@@ -2521,6 +2547,7 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
                 key={`${q.number}-${i}`}
                 q={q}
                 qEs={lang === 'es' ? esData?.questions[enIdx] : undefined}
+                globalEs={lang === 'es'}
                 index={(page - 1) * PER_PAGE + i}
                 activeTag={activeTag}
                 onTagClick={handleTagClick}

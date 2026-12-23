@@ -111,7 +111,7 @@ function ReunionesView() {
   return (
     <div className="flex flex-col h-full overflow-auto">
       <Topbar title="Reuniones" subtitle="Gestión de reuniones, pendientes y seguimientos" />
-      <main className="flex-1 p-6 space-y-4">
+      <main className="flex-1 p-3 sm:p-6 space-y-4">
         <div className="flex justify-end">
           <button className="flex items-center gap-2 px-3 py-2 rounded-lg bg-blue-600 text-white text-sm hover:bg-blue-500 transition-colors">
             <Plus size={14} /> Nueva reunión
@@ -120,17 +120,17 @@ function ReunionesView() {
         <div className="space-y-3">
           {mockMeetings.map((m) => (
             <div key={m.id} className="bg-white/[0.04] backdrop-blur-xl rounded-xl border border-white/[0.08] p-5">
-              <div className="flex items-start justify-between gap-4">
-                <div className="flex items-start gap-4">
+              <div className="flex items-start justify-between gap-3 sm:gap-4">
+                <div className="flex items-start gap-3 sm:gap-4 min-w-0">
                   <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-blue-500/10 text-blue-400 shrink-0 mt-0.5">
                     <CalendarDays size={20} />
                   </div>
                   <div>
                     <h3 className="font-semibold text-slate-200">{m.title}</h3>
                     <p className="text-sm text-slate-500 mt-0.5">{m.description}</p>
-                    <div className="flex items-center gap-4 mt-2 text-xs text-slate-500">
+                    <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 mt-2 text-xs text-slate-500">
                       <span className="flex items-center gap-1"><Clock size={12} />{formatDate(m.start_at)}</span>
-                      <span className="flex items-center gap-1"><Users size={12} />{m.attendees.join(", ")}</span>
+                      <span className="flex items-start gap-1 min-w-0 break-words"><Users size={12} className="mt-0.5 shrink-0" />{m.attendees.join(", ")}</span>
                     </div>
                     {m.lead && <p className="text-xs text-blue-400 mt-1.5">Lead: {m.lead}</p>}
                   </div>
@@ -166,7 +166,7 @@ function IntegracionesView() {
   return (
     <div className="flex flex-col h-full overflow-auto">
       <Topbar title="Integraciones" subtitle="Fuentes de datos conectadas a Grow Data Hub" />
-      <main className="flex-1 p-6 space-y-4">
+      <main className="flex-1 p-3 sm:p-6 space-y-4">
         <div className="flex justify-end">
           <button className="flex items-center gap-2 px-3 py-2 rounded-lg bg-blue-600 text-white text-sm hover:bg-blue-500 transition-colors">
             <Plus size={14} /> Nueva integración
@@ -252,7 +252,7 @@ function RepositoriosView() {
   return (
     <div className="flex flex-col h-full overflow-auto">
       <Topbar title="Repositorios" subtitle="Catálogo de assets de datos y documentos de GrowData" />
-      <main className="flex-1 p-6 space-y-4">
+      <main className="flex-1 p-3 sm:p-6 space-y-4">
         <div className="flex items-center justify-between">
           <div className="relative">
             <Search size={15} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500" />
