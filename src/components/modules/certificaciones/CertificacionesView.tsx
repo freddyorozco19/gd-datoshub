@@ -390,7 +390,7 @@ function isCorrectOpt(opt: string, correctAnswer?: string): boolean {
   const ans = correctAnswer.trim()
   const optLetter = opt.trim().charAt(0).toUpperCase()
   // Respuesta como una o varias letras (A, AD, ABC...): verificar si la letra de la opción está incluida
-  if (/^[A-E]+$/i.test(ans)) return ans.toUpperCase().includes(optLetter)
+  if (/^[A-F]+$/i.test(ans)) return ans.toUpperCase().includes(optLetter)
   // Respuesta como texto completo
   return ans.toLowerCase().includes(opt.substring(0, 12).toLowerCase().trim())
 }
@@ -518,7 +518,7 @@ function QuestionCard({
 }) {
   const [open,        setOpen]        = useState(false)
   const [showEn,      setShowEn]      = useState(false)
-  const [selected,    setSelected]    = useState<number | null>(null)
+  const [selected,    setSelected]    = useState<number[]>([])
   const [verified,    setVerified]    = useState(false)
   const [showAns,     setShowAns]     = useState(false)
   const [mdRowAnswers,      setMdRowAnswers]      = useState<Record<number, string>>({})
@@ -559,18 +559,20 @@ function QuestionCard({
   const mdAllRight = q.questionType === 'multi-dropdown' && !!q.statements?.length
     && q.statements.every((_, si) => (mdRowAnswers[si] ?? '').trim().toLowerCase() === stmtAnswerText(si).trim().toLowerCase())
 
+  // respuestas esperadas: letras (AD, ABC…) => varias; si no, una
+  const expectedCount = /^[A-F]{2,}$/i.test(shown.correctAnswer?.trim() ?? '') ? shown.correctAnswer!.trim().length : 1
   const selectedIsCorrect = verified && (
     q.questionType === 'multi-dropdown'
       ? mdAllRight
-      : selected !== null && isCorrectOpt(shown.options![selected], shown.correctAnswer)
+      : selected.length === expectedCount && selected.every(i => isCorrectOpt(shown.options![i], shown.correctAnswer))
   )
 
   const handleSelect = (i: number) => {
     if (verified) return
-    setSelected(prev => prev === i ? null : i)
+    setSelected(prev => prev.includes(i) ? prev.filter(x => x !== i) : expectedCount === 1 ? [i] : [...prev, i])
   }
 
-  const reset = () => { setSelected(null); setVerified(false); setShowAns(false); setShowExpl(false); setExplEs(false); setMdRowAnswers({}); setYnRowAnswers({}); setOrderingAnswers({}); setOrderingOpenIdx(null) }
+  const reset = () => { setSelected([]); setVerified(false); setShowAns(false); setShowExpl(false); setExplEs(false); setMdRowAnswers({}); setYnRowAnswers({}); setOrderingAnswers({}); setOrderingOpenIdx(null) }
 
   // explicación ya traducida en el _es.json (si no, con ES global se traduce sola al abrirla)
   const esExplAvail = spanish && !!shown.explanation && shown.explanation !== q.explanation
@@ -779,7 +781,7 @@ function QuestionCard({
                 </p>
               )}
               {shown.options!.map((opt, i) => {
-                const isSelected  = selected === i
+                const isSelected  = selected.includes(i)
                 const isCorrect   = isCorrectOpt(opt, shown.correctAnswer)
 
                 const revealMode = verified || showAns
@@ -802,15 +804,15 @@ function QuestionCard({
                     {revealMode && isCorrect && <CheckCircle size={14} className="text-emerald-400 shrink-0 mt-0.5" />}
                     {verified && isSelected && !isCorrect && <XCircle size={14} className="text-red-400 shrink-0 mt-0.5" />}
                     {!revealMode && isSelected && (
-                      <span className="w-3.5 h-3.5 rounded-full border-2 border-primary bg-primary/40 shrink-0 mt-0.5" />
+                      <span className={`w-3.5 h-3.5 ${expectedCount > 1 ? 'rounded-sm' : 'rounded-full'} border-2 border-primary bg-primary/40 shrink-0 mt-0.5`} />
                     )}
                     {!revealMode && !isSelected && (
-                      <span className="w-3.5 h-3.5 rounded-full border border-slate-600 shrink-0 mt-0.5" />
+                      <span className={`w-3.5 h-3.5 ${expectedCount > 1 ? 'rounded-sm' : 'rounded-full'} border border-slate-600 shrink-0 mt-0.5`} />
                     )}
                     <span className="flex flex-col gap-1.5 min-w-0">
                       <span>{opt}</span>
                       {(() => {
-                        const letter = opt.match(/^([A-E])\./)?.[1]
+                        const letter = opt.match(/^([A-F])\./)?.[1]
                         if (!letter) return null
                         const optImgs = (q.images ?? []).filter(img =>
                           typeof img !== 'string' && img.inOption && img.optionLetter === letter
@@ -1061,7 +1063,7 @@ function QuestionCard({
           )}
 
           <div className="flex items-center gap-2 flex-wrap">
-            {hasOptions && selected !== null && !verified && (
+            {hasOptions && selected.length > 0 && !verified && (
               <button
                 onClick={() => { setVerified(true); openExpl(); }}
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary/20 border border-primary/50 text-primary text-xs font-semibold hover:bg-primary/30 transition-colors"
@@ -1121,7 +1123,7 @@ function QuestionCard({
                 </table>
               ) : (
                 <p className="text-sm text-emerald-300 leading-relaxed">
-                  {shown.correctAnswer && /^[A-E]{2,}$/i.test(shown.correctAnswer.trim())
+                  {shown.correctAnswer && /^[A-F]{2,}$/i.test(shown.correctAnswer.trim())
                     ? shown.correctAnswer.trim().toUpperCase().split('').join(', ')
                     : shown.correctAnswer}
                 </p>
@@ -1663,7 +1665,7 @@ function ExamScreen({
                   else if (sel)     cls = 'bg-red-500/10 border-red-500/50 text-red-300 cursor-default'
                   else              cls = 'bg-white/[0.02] border-white/[0.04] text-slate-600 cursor-default'
                 } else if (sel)     cls = 'bg-teal-500/10 border-teal-500/60 text-teal-200 cursor-pointer'
-                const letter = opt.match(/^([A-E])\./)?.[1]
+                const letter = opt.match(/^([A-F])\./)?.[1]
                 const optImgs = letter
                   ? (q.images ?? []).filter(img =>
                       typeof img !== 'string' && img.inOption && img.optionLetter === letter
@@ -1845,7 +1847,7 @@ function ExamResults({
     if (q.questionType === 'multi-dropdown' || q.questionType === 'hotspot') {
       return a.selected[0] === 1
     }
-    const expectedCount = /^[A-E]+$/i.test(q.correctAnswer?.trim() ?? '') ? (q.correctAnswer?.trim().length ?? 1) : 1
+    const expectedCount = /^[A-F]+$/i.test(q.correctAnswer?.trim() ?? '') ? (q.correctAnswer?.trim().length ?? 1) : 1
     return a.selected.length === expectedCount && a.selected.every(si => isCorrectOpt(q.options?.[si] ?? '', q.correctAnswer))
   }).length
   const skipped  = answers.filter(a => !a.confirmed).length
@@ -1937,7 +1939,7 @@ function ExamResults({
                   : (q.questionType === 'multi-dropdown' || q.questionType === 'hotspot')
                     ? a.selected[0] === 1
                     : a.selected.every(si => isCorrectOpt(q.options?.[si] ?? '', q.correctAnswer))
-                      && a.selected.length === ((/^[A-E]+$/i.test(q.correctAnswer?.trim() ?? '')) ? (q.correctAnswer?.trim().length ?? 1) : 1)
+                      && a.selected.length === ((/^[A-F]+$/i.test(q.correctAnswer?.trim() ?? '')) ? (q.correctAnswer?.trim().length ?? 1) : 1)
               )
               return (
                 <div key={i} className="px-4 py-3">
@@ -1952,7 +1954,7 @@ function ExamResults({
                   </div>
                   {!ok && q.correctAnswer && (
                     <p className="text-[11px] text-emerald-400/80 ml-6">
-                      ✓ {/^[A-E]{2,}$/i.test(q.correctAnswer.trim())
+                      ✓ {/^[A-F]{2,}$/i.test(q.correctAnswer.trim())
                         ? q.correctAnswer.trim().toUpperCase().split('').join(', ')
                         : q.correctAnswer}
                     </p>
@@ -2234,7 +2236,7 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
       if (q.questionType === 'multi-dropdown' || q.questionType === 'hotspot') {
         return a.selected[0] === 1
       }
-      const expectedCount = /^[A-E]+$/i.test(q.correctAnswer?.trim() ?? '') ? (q.correctAnswer?.trim().length ?? 1) : 1
+      const expectedCount = /^[A-F]+$/i.test(q.correctAnswer?.trim() ?? '') ? (q.correctAnswer?.trim().length ?? 1) : 1
       return a.selected.length === expectedCount && a.selected.every(si => isCorrectOpt(q.options?.[si] ?? '', q.correctAnswer))
     }).length
     const pct = Math.round((correct / (total - skipped || 1)) * 100)
