@@ -22,7 +22,20 @@ const BATCH_SEP  = '\n⬥⬥⬥\n'; // separador que Google no traduce
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 // ── Google Translate: traduce un bloque de texto ──────────────────────────────
+// ── Glosario: términos que no se traducen (translation-glossary.json) ─────────
+const GLOSSARY = require('./translation-glossary.json').noTraducir
+  .slice().sort((x, y) => y.length - x.length);
+const GLOSSARY_RE = new RegExp('\\b(' + GLOSSARY.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(s?)\\b', 'gi');
+
 async function translateText(page, text) {
+  if (!text || !text.trim()) return text;
+  const kept = [];
+  const masked = text.replace(GLOSSARY_RE, m => { kept.push(m); return 'XGLS' + (kept.length - 1) + 'X'; });
+  const out = await translateRaw(page, masked);
+  return out.replace(/X\s?GLS\s?(\d+)\s?X/gi, (_, i) => kept[+i] ?? '');
+}
+
+async function translateRaw(page, text) {
   if (!text || !text.trim()) return text;
 
   const url = `https://translate.google.com/?sl=en&tl=es&op=translate&text=${encodeURIComponent(text)}`;

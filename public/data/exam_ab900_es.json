@@ -288,13 +288,13 @@
       "questionText": "Estás revisando las políticas de seguridad de tu empresa como parte de una estrategia de Confianza Cero. ¿Qué afirmación describe con precisión los principios de Confianza Cero?",
       "translation": "",
       "options": [
-        "R. Zero Trust mejora la experiencia del usuario al minimizar las solicitudes de autenticación.",
+        "R. Zero Trust mejora la experiencia del usuario minimizando la autenticación prompts.",
         "B. Zero Trust asume el incumplimiento y verifica cada solicitud.",
         "C. Zero Trust trata todas las solicitudes de su red corporativa como confiables.",
         "D. Zero Trust elimina la necesidad de revisar y ajustar periódicamente los permisos de acceso."
       ],
       "correctAnswer": "B",
-      "explanation": "Zero Trust se basa en tres principios: verificar explícitamente, utilizar acceso con privilegios mínimos y asumir una infracción, de modo que cada solicitud se autentique y autorice en lugar de ser confiable de forma predeterminada. Tratar el tráfico de la red corporativa como inherentemente confiable o reducir las solicitudes de autenticación y las revisiones de acceso va en contra de este modelo.",
+      "explanation": "Zero Trust se basa en tres principios: verificar explícitamente, utilizar acceso con privilegios mínimos y asumir una infracción, de modo que cada solicitud se autentique y autorice en lugar de ser confiable de forma predeterminada. Tratar el tráfico de la red corporativa como inherentemente confiable o reducir la autenticación prompts y las revisiones de acceso va en contra de este modelo.",
       "learnMore": [],
       "images": [],
       "topic": "Comprender las tareas de gobernanza y protección de datos para Microsof"
@@ -402,7 +402,7 @@
           "answer": "Yes"
         },
         {
-          "text": "Una política de cumplimiento de comunicaciones puede detectar lenguaje ofensivo en las indicaciones de Microsoft 365 Copilot.",
+          "text": "Una política de cumplimiento de comunicaciones puede detectar lenguaje ofensivo en Microsoft 365 Copilot prompts.",
           "answer": "Yes"
         },
         {
@@ -410,7 +410,7 @@
           "answer": "No"
         }
       ],
-      "explanation": "El Cumplimiento de la comunicación detecta texto inapropiado, abusivo y ofensivo en las comunicaciones de Teams y puede analizar las indicaciones y respuestas de Microsoft 365 Copilot en busca de interacciones inapropiadas o riesgosas. Conservar el correo electrónico durante un período fijo de 10 años requiere políticas de retención o etiquetas de retención de Microsoft Purview, en lugar de una política de Cumplimiento de comunicaciones.",
+      "explanation": "El Cumplimiento de la comunicación detecta texto inapropiado, abusivo y ofensivo en las comunicaciones de Teams y puede analizar Microsoft 365 Copilot prompts y las respuestas en busca de interacciones inapropiadas o riesgosas. Conservar el correo electrónico durante un período fijo de 10 años requiere políticas de retención o etiquetas de retención de Microsoft Purview, en lugar de una política de Cumplimiento de comunicaciones.",
       "learnMore": [
         {
           "text": "Learn about Communication Compliance",
@@ -548,16 +548,16 @@
     },
     {
       "number": "22",
-      "questionText": "Utiliza el copiloto de Microsoft 365. Debe programar un aviso para que se ejecute a medianoche. ¿Qué tarea debería incluir en su solución?",
+      "questionText": "Utiliza el copiloto de Microsoft 365. Debe programar un prompt para que se ejecute a medianoche. ¿Qué tarea debería incluir en su solución?",
       "translation": "",
       "options": [
         "A. Crear un agente.",
         "B. Crea un cuaderno.",
-        "C. Ejecute el mensaje.",
-        "D. Guarde el mensaje."
+        "C. Ejecute la prompt.",
+        "D. Guarde la prompt."
       ],
       "correctAnswer": "C",
-      "explanation": "Programar un mensaje en Microsoft 365 Copilot requiere primero enviar el mensaje y recibir una respuesta; sólo entonces aparece la opción \"Programar este mensaje\", que le permite establecer su periodicidad, incluido un tiempo de ejecución a medianoche. Guardar un mensaje, crear un agente o crear un cuaderno no muestra por sí solo la opción de programación.",
+      "explanation": "Para programar un prompt en Microsoft 365 Copilot es necesario enviar primero el prompt y recibir una respuesta; sólo entonces aparece la opción \"Programar este prompt\", que le permite establecer su periodicidad, incluido un tiempo de ejecución a medianoche. Guardar un prompt, crear un agente o crear un cuaderno no muestra por sí solo la opción de programación.",
       "learnMore": [
         {
           "text": "Schedule your most used Copilot prompts",
@@ -649,7 +649,7 @@
         "D. un pase de acceso temporal"
       ],
       "correctAnswer": "B",
-      "explanation": "La coincidencia de números requiere que el usuario ingrese el número que se muestra durante el inicio de sesión en la solicitud de aprobación de Microsoft Authenticator. Es un método MFA de notificación push del Autenticador.",
+      "explanation": "La coincidencia de números requiere que el usuario ingrese el número que se muestra durante el inicio de sesión en el prompt de aprobación de Microsoft Authenticator. Es un método MFA de notificación push del Autenticador.",
       "learnMore": [
         {
           "text": "How number matching works in MFA push notifications for Authenticator",
@@ -857,7 +857,7 @@
           "answer": "Yes"
         },
         {
-          "text": "Desde el centro de administración de Microsoft 365, los administradores pueden configurar las indicaciones de un agente Copilot.",
+          "text": "Desde el centro de administración de Microsoft 365, los administradores pueden configurar el prompts de un agente Copilot.",
           "answer": "No"
         },
         {
@@ -865,7 +865,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Los administradores pueden eliminar o bloquear un agente individual en toda la organización y pueden implementar agentes para usuarios o grupos seleccionados. El centro de administración de Microsoft 365 controla el acceso, la visibilidad y el ciclo de vida de los agentes; La configuración de las indicaciones de un agente se realiza en la experiencia de creación de agentes, como Microsoft Copilot Studio.",
+      "explanation": "Los administradores pueden eliminar o bloquear un agente individual en toda la organización y pueden implementar agentes para usuarios o grupos seleccionados. El centro de administración de Microsoft 365 controla el acceso, la visibilidad y el ciclo de vida de los agentes; La configuración del prompts de un agente se realiza en la experiencia de creación del agente, como Microsoft Copilot Studio.",
       "learnMore": [
         {
           "text": "Agent Registry in the Microsoft 365 admin center",
@@ -904,19 +904,19 @@
       "correctAnswer": "Yes, Yes, No",
       "statements": [
         {
-          "text": "Desde la Galería de mensajes de Copilot, puede modificar un mensaje guardado.",
+          "text": "Desde la Galería Copilot Prompt, puede modificar un prompt guardado.",
           "answer": "Yes"
         },
         {
-          "text": "Desde la Galería de mensajes de Copilot, puede compartir un mensaje guardado con un equipo de Microsoft Teams.",
+          "text": "Desde la Galería Copilot Prompt, puede compartir un prompt guardado con un equipo de Microsoft Teams.",
           "answer": "Yes"
         },
         {
-          "text": "Puede crear un enlace compartido para un mensaje que NO se guardó en la Galería de mensajes de Copilot.",
+          "text": "Puede crear un enlace compartido para un prompt que NO se guardó en la Galería Copilot Prompt.",
           "answer": "No"
         }
       ],
-      "explanation": "La propia documentación de soporte de Microsoft para Prompt Gallery establece que desde Your Prompts puede hacer clic en cualquier mensaje guardado para verlo, editarlo o ejecutarlo, de modo que un mensaje guardado pueda modificarse en su lugar. Prompt Gallery también permite a un usuario compartir un mensaje guardado directamente con un equipo de Microsoft Teams. Sin embargo, el flujo de trabajo para compartir solo está expuesto para mensajes que ya existen en Sus mensajes (a los que se accede colocando el cursor sobre un mensaje guardado y seleccionando la opción de compartir), por lo que un mensaje que nunca se guardó no se puede convertir en un enlace compartido.",
+      "explanation": "La propia documentación de soporte de Microsoft para la Galería Prompt establece que desde Su Prompts puede hacer clic en cualquier prompt guardado para verlo, editarlo o ejecutarlo, de modo que un prompt guardado pueda modificarse en su lugar. Prompt Gallery también permite a un usuario compartir un prompt guardado directamente con un equipo de Microsoft Teams. Sin embargo, el flujo de trabajo compartido solo está expuesto para prompts que ya existen en su Prompts (a los que se accede colocando el cursor sobre un prompt guardado y seleccionando la opción de compartir), por lo que un prompt que nunca se guardó no se puede convertir en un enlace compartido.",
       "learnMore": [
         {
           "text": "Save your favorite prompts to use again",
@@ -1345,7 +1345,7 @@
           "answer": "Yes"
         },
         {
-          "text": "Los usuarios pueden utilizar un mensaje en lenguaje natural para crear un agente Copilot de Microsoft 365.",
+          "text": "Los usuarios pueden utilizar un prompt en lenguaje natural para crear un agente Copilot de Microsoft 365.",
           "answer": "Yes"
         }
       ],
@@ -1372,7 +1372,7 @@
       "correctAnswer": "No, Yes, Yes",
       "statements": [
         {
-          "text": "El informe de uso de Microsoft 365 Copilot se puede usar para ver las indicaciones de Copilot enviadas por los usuarios.",
+          "text": "El informe de uso de Microsoft 365 Copilot se puede usar para ver Copilot prompts enviado por los usuarios.",
           "answer": "No"
         },
         {
@@ -1384,7 +1384,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "El informe expone métricas de envío de mensajes, no el contenido real del mensaje. Usuarios habilitados es el recuento de usuarios únicos a los que se les asignaron licencias de Microsoft 365 Copilot durante el período seleccionado. La sección Adopción por aplicación informa los usuarios de Copilot habilitados y activos para aplicaciones de Microsoft 365.",
+      "explanation": "El informe expone las métricas de envío de prompt, no el contenido real de prompt. Usuarios habilitados es el recuento de usuarios únicos a los que se les asignaron licencias de Microsoft 365 Copilot durante el período seleccionado. La sección Adopción por aplicación informa los usuarios de Copilot habilitados y activos para aplicaciones de Microsoft 365.",
       "learnMore": [
         {
           "text": "Microsoft 365 Copilot Usage Report - Microsoft 365 admin",
@@ -1428,7 +1428,7 @@
           "answer": "No"
         },
         {
-          "text": "Los administradores pueden impedir que Microsoft 365 Copilot utilice la búsqueda web al responder a las solicitudes de los usuarios.",
+          "text": "Los administradores pueden impedir que Microsoft 365 Copilot utilice la búsqueda web al responder al usuario prompts.",
           "answer": "Yes"
         },
         {
@@ -1758,7 +1758,7 @@
       "correctAnswer": "No, No, Yes",
       "statements": [
         {
-          "text": "Microsoft usa las indicaciones y respuestas emitidas por los usuarios en Microsoft 365 Copilot para entrenar modelos.",
+          "text": "Microsoft usa Prompts y las respuestas emitidas por los usuarios en Microsoft 365 Copilot para entrenar modelos.",
           "answer": "No"
         },
         {
@@ -1770,7 +1770,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Microsoft 365 Copilot no utiliza indicaciones, respuestas ni datos a los que se accede a través de Microsoft Graph para entrenar LLM básicos. Su base Graph está limitada a los permisos existentes de Microsoft 365 del usuario que ha iniciado sesión, por lo que no accede a contenido al que el usuario no está autorizado a acceder.",
+      "explanation": "Microsoft 365 Copilot no usa prompts, respuestas ni datos a los que se accede a través de Microsoft Graph para entrenar LLM básicos. Su base Graph está limitada a los permisos existentes de Microsoft 365 del usuario que ha iniciado sesión, por lo que no accede a contenido al que el usuario no está autorizado a acceder.",
       "learnMore": [
         {
           "text": "Data, Privacy, and Security for Microsoft 365 Copilot",
@@ -1947,7 +1947,7 @@
         "D. una computadora portátil Copilot de Microsoft 365"
       ],
       "correctAnswer": "B",
-      "explanation": "Se puede definir el alcance de un agente Copilot de Microsoft 365 personalizado para que su conocimiento provenga solo del Sitio1 y se puede configurar con un conjunto seleccionado de indicaciones iniciales que cubren las preguntas comunes sobre políticas de recursos humanos que hacen los usuarios. El agente investigador y el asistente personal de Copilot en Word no están restringidos a un único sitio de SharePoint, y un cuaderno es un espacio de trabajo personal en lugar de una herramienta compartida y reconocible para otros usuarios.",
+      "explanation": "Se puede definir el alcance de un agente Copilot de Microsoft 365 personalizado para que su conocimiento provenga solo del Sitio1 y se puede configurar con un conjunto seleccionado de prompts iniciales que cubren las preguntas comunes sobre políticas de recursos humanos que hacen los usuarios. El agente investigador y el asistente personal de Copilot en Word no están restringidos a un único sitio de SharePoint, y un cuaderno es un espacio de trabajo personal en lugar de una herramienta compartida y reconocible para otros usuarios.",
       "learnMore": [],
       "images": [],
       "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
@@ -2062,10 +2062,10 @@
         "A. ver todos los usuarios en el inquilino de Microsoft Entra",
         "B. ver todo el contenido de los sitios de Microsoft SharePoint",
         "C. leer todo el contenido de los buzones de correo de Microsoft Exchange",
-        "D. realizar eDiscovery de las indicaciones de Microsoft 365 Copilot"
+        "D. realizar eDiscovery de Microsoft 365 Copilot prompts"
       ],
       "correctAnswer": "A",
-      "explanation": "La función Microsoft Entra Global Reader brinda acceso de solo lectura a los datos de administración de Microsoft Entra y Microsoft 365, para que pueda ver los usuarios en el inquilino. No autoriza la lectura del contenido del sitio de SharePoint ni del contenido del buzón de Exchange, ni otorga los permisos de eDiscovery necesarios para buscar indicaciones de Microsoft 365 Copilot.",
+      "explanation": "La función Microsoft Entra Global Reader brinda acceso de solo lectura a los datos de administración de Microsoft Entra y Microsoft 365, para que pueda ver los usuarios en el inquilino. No autoriza la lectura del contenido del sitio de SharePoint ni del contenido del buzón de Exchange, ni otorga los permisos de eDiscovery necesarios para buscar Microsoft 365 Copilot prompts.",
       "learnMore": [
         {
           "text": "Microsoft Entra built-in roles: Global Reader",
@@ -2087,7 +2087,7 @@
     },
     {
       "number": "84",
-      "questionText": "Puede usar la solución [___] Microsoft Purview para detectar indicaciones de Microsoft 365 Copilot que contienen información confidencial.",
+      "questionText": "Puede usar la solución [___] Microsoft Purview para detectar Microsoft 365 Copilot prompts que contiene información confidencial.",
       "translation": "",
       "options": [
         "A. Gestión del ciclo de vida de los datos",
@@ -2096,7 +2096,7 @@
         "D. Protección de la información"
       ],
       "correctAnswer": "B",
-      "explanation": "Microsoft Purview DSPM para IA monitorea el uso de la IA y detecta indicaciones y respuestas riesgosas, incluidas las interacciones que involucran información confidencial en Microsoft 365 Copilot.",
+      "explanation": "Microsoft Purview DSPM para AI monitorea el uso de AI y detecta prompts y respuestas riesgosas, incluidas interacciones que involucran información confidencial en Microsoft 365 Copilot.",
       "learnMore": [
         {
           "text": "Microsoft Purview DSPM for AI",

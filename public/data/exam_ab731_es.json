@@ -184,7 +184,7 @@
         "D. Red Adversaria Generativa (GAN)"
       ],
       "correctAnswer": "C",
-      "explanation": "La generación aumentada de recuperación (RAG) es el patrón diseñado exactamente para este escenario: recupera pasajes relevantes del contenido propio de una organización (como los informes comerciales internos) y los introduce en el mensaje de un modelo generativo para que las respuestas del agente se basen en ese contenido específico y sean rastreables hasta él, en lugar de depender únicamente del conocimiento previamente entrenado del modelo. Este es el enfoque estándar para crear agentes que respondan preguntas sobre un conjunto de documentos privados, como se describe en la guía de Microsoft sobre RAG en Azure AI Search y Copilot Studio.",
+      "explanation": "Recuperación de generación aumentada (RAG) es el patrón diseñado exactamente para este escenario: recupera pasajes relevantes del propio contenido de una organización (como los informes comerciales internos) y los introduce en el prompt de un modelo generativo para que las respuestas del agente se basen en ese contenido específico y sean rastreables hasta él, en lugar de depender únicamente del conocimiento previamente entrenado del modelo. Este es el enfoque estándar para crear agentes que respondan preguntas sobre un conjunto de documentos privados, como se describe en la guía de Microsoft sobre RAG en Azure AI Search y Copilot Studio.",
       "learnMore": [
         {
           "text": "Retrieval Augmented Generation (RAG) in Azure AI Search",
@@ -228,11 +228,11 @@
     {
       "number": "10",
       "questionType": "multi-dropdown",
-      "questionText": "La ingeniería rápida y eficaz aumenta el [___]",
+      "questionText": "La ingeniería prompt efectiva aumenta el [___]",
       "translation": "",
       "options": [],
       "correctAnswer": "accuracy and relevance of AI-generated responses.",
-      "explanation": "La ingeniería rápida proporciona instrucciones y contexto más claros a un modelo de IA generativa, mejorando la precisión y relevancia de sus respuestas. No cambia la capacidad de almacenamiento necesaria para los datos de IA ni el tiempo necesario para entrenar el modelo subyacente.",
+      "explanation": "La ingeniería Prompt proporciona instrucciones y contexto más claros a un modelo de IA generativa, mejorando la precisión y relevancia de sus respuestas. No cambia la capacidad de almacenamiento necesaria para los datos de IA ni el tiempo necesario para entrenar el modelo subyacente.",
       "learnMore": [],
       "images": [],
       "dropdownOptions": [
@@ -242,7 +242,7 @@
       ],
       "statements": [
         {
-          "text": "La ingeniería rápida y eficaz aumenta el [___]",
+          "text": "La ingeniería prompt efectiva aumenta el [___]",
           "answer": "accuracy and relevance of AI-generated responses."
         }
       ],
@@ -257,7 +257,7 @@
       "correctAnswer": "Yes, No, Yes",
       "statements": [
         {
-          "text": "Los usuarios que quieran razonar sobre los datos de trabajo mediante un mensaje en lenguaje natural en Microsoft 365 Copilot deben tener una licencia complementaria de Copilot.",
+          "text": "Los usuarios que quieran razonar sobre datos de trabajo utilizando un lenguaje natural prompt en Microsoft 365 Copilot deben tener una licencia complementaria de Copilot.",
           "answer": "Yes"
         },
         {
@@ -269,7 +269,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "La experiencia de chat basada en el trabajo de Microsoft 365 Copilot, que basa las indicaciones en lenguaje natural en los datos de una organización (correos electrónicos, archivos, chats, reuniones) a través de Microsoft Graph, requiere la licencia complementaria dedicada de Microsoft 365 Copilot; solo el Copilot Chat gratuito basado en la web está disponible sin él. Microsoft 365 Copilot se vende como un complemento independiente para las suscripciones básicas elegibles, como Microsoft 365 E3 y E5; no está incluido en esas licencias y se debe comprar/asignar por separado. Además, Microsoft ofrece facturación de pago por uso basada en el consumo para ciertos servicios de Copilot, como el uso de Microsoft 365 Copilot Chat y SharePoint/agentes declarativos, lo que permite a las organizaciones pagar en función del uso en lugar de una licencia fija por usuario.",
+      "explanation": "La experiencia de chat basada en el trabajo de Microsoft 365 Copilot, que basa el lenguaje natural prompts en los datos de una organización (correos electrónicos, archivos, chats, reuniones) a través de Microsoft Graph, requiere la licencia complementaria dedicada de Microsoft 365 Copilot; solo el Copilot Chat gratuito basado en la web está disponible sin él. Microsoft 365 Copilot se vende como un complemento independiente para las suscripciones básicas elegibles, como Microsoft 365 E3 y E5; no está incluido en esas licencias y se debe comprar/asignar por separado. Además, Microsoft ofrece facturación de pago por uso basada en el consumo para ciertos servicios de Copilot, como el uso de Microsoft 365 Copilot Chat y SharePoint/agentes declarativos, lo que permite a las organizaciones pagar en función del uso en lugar de una licencia fija por usuario.",
       "learnMore": [
         {
           "text": "License Options for Microsoft 365 Copilot",
@@ -304,7 +304,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "RAG funciona recuperando documentos o datos relevantes de una base de conocimiento externa (como un almacén de vectores) en el momento de la inferencia e inyectando ese contexto en el mensaje enviado al LLM. Esto significa que no es necesario volver a entrenar o ajustar el modelo base en sí con los datos propietarios: el conocimiento se proporciona dinámicamente a través de la recuperación, lo que hace que la primera afirmación sea falsa. Debido a que el contenido recuperado proporciona un contexto fáctico, específico de dominio y actualizado, RAG fundamenta las respuestas del modelo, reduce las alucinaciones y mejora la relevancia y precisión, haciendo que la segunda afirmación sea cierta. Finalmente, la característica definitoria de RAG es que aumenta la generación extrayendo información de fuentes externas en tiempo de ejecución en lugar de depender únicamente del conocimiento paramétrico integrado en el modelo durante el entrenamiento previo, lo que hace que la tercera afirmación sea cierta.",
+      "explanation": "RAG funciona recuperando documentos o datos relevantes de una base de conocimiento externa (como un almacén de vectores) en el momento de la inferencia e inyectando ese contexto en el prompt enviado al LLM. Esto significa que no es necesario volver a entrenar o ajustar el modelo base en sí con los datos propietarios: el conocimiento se proporciona dinámicamente a través de la recuperación, lo que hace que la primera afirmación sea falsa. Debido a que el contenido recuperado proporciona un contexto fáctico, específico de dominio y actualizado, RAG fundamenta las respuestas del modelo, reduce las alucinaciones y mejora la relevancia y precisión, haciendo que la segunda afirmación sea cierta. Finalmente, la característica definitoria de RAG es que aumenta la generación extrayendo información de fuentes externas en tiempo de ejecución en lugar de depender únicamente del conocimiento paramétrico integrado en el modelo durante el entrenamiento previo, lo que hace que la tercera afirmación sea cierta.",
       "learnMore": [
         {
           "text": "Retrieval Augmented Generation (RAG) in Azure AI Search",
@@ -803,19 +803,19 @@
       "correctAnswer": "Yes, No, Yes",
       "statements": [
         {
-          "text": "La ingeniería rápida implica especificar pautas que ayuden a un modelo de IA generativo a generar respuestas útiles y precisas.",
+          "text": "La ingeniería de Prompt implica especificar pautas que ayudan a un modelo de IA generativo a generar respuestas útiles y precisas.",
           "answer": "Yes"
         },
         {
-          "text": "La instrucción es la parte del mensaje que incluye ejemplos para mostrarle a la IA cómo debería ser su respuesta.",
+          "text": "La instrucción es la parte del prompt que incluye ejemplos para mostrarle a la IA cómo debería ser su respuesta.",
           "answer": "No"
         },
         {
-          "text": "El contexto es la parte del mensaje que ayuda a un modelo de IA generativa a comprender qué información utilizar al generar una respuesta.",
+          "text": "El contexto es la parte del prompt que ayuda a un modelo de IA generativa a comprender qué información utilizar al generar una respuesta.",
           "answer": "Yes"
         }
       ],
-      "explanation": "La ingeniería de indicaciones es precisamente la práctica de diseñar indicaciones (especificando pautas, redacción y estructura) de modo que un modelo de IA generativo produzca resultados útiles y precisos, haciendo que la afirmación 1 sea verdadera. Una indicación generalmente se divide en componentes: la instrucción (una declaración clara de la tarea que el modelo debe realizar), el contexto (información de fondo o de dominio que le dice al modelo qué información es relevante), datos de entrada (el contenido real a procesar) y ejemplos (algunas muestras que demuestran el formato/estilo de respuesta deseado). Debido a que 'ejemplos' es un componente distinto de 'instrucción', la afirmación de que la instrucción incluye ejemplos es falsa, lo que hace que la afirmación 2 sea falsa (No). El contexto, por definición, proporciona la información básica que el modelo necesita para comprender a qué información recurrir al generar una respuesta, lo que hace que la afirmación 3 sea verdadera (Sí).",
+      "explanation": "La ingeniería Prompt es precisamente la práctica de diseñar prompts (especificando pautas, redacción y estructura) de modo que un modelo de IA generativo produzca resultados útiles y precisos, haciendo que la afirmación 1 sea cierta. Un prompt generalmente se divide en componentes: la instrucción (una declaración clara de la tarea que el modelo debe realizar), el contexto (información de fondo o de dominio que le dice al modelo qué información es relevante), datos de entrada (el contenido real que se procesará) y ejemplos (algunas muestras que demuestran el formato/estilo de respuesta deseado). Debido a que 'ejemplos' es un componente distinto de 'instrucción', la afirmación de que la instrucción incluye ejemplos es falsa, lo que hace que la afirmación 2 sea falsa (No). El contexto, por definición, proporciona la información básica que el modelo necesita para comprender a qué información recurrir al generar una respuesta, lo que hace que la afirmación 3 sea verdadera (Sí).",
       "learnMore": [
         {
           "text": "Prompt engineering techniques - Microsoft Foundry",
@@ -1083,7 +1083,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Azure Vision en Foundry Tools (anteriormente Azure AI/Computer Vision) ofrece análisis facial, análisis de imágenes y OCR (Read API), que extrae texto sin formato de imágenes y documentos, pero no realiza extracción semántica de frases clave; esa capacidad pertenece a la función de extracción de frases clave de Azure AI Language. Azure Vision también es puramente un servicio de análisis; no genera nuevas imágenes a partir de mensajes de texto; esa funcionalidad la proporcionan los modelos de generación de imágenes de Azure OpenAI (DALL-E/GPT-image) dentro de Microsoft Foundry. Por el contrario, Azure Document Intelligence proporciona un modelo de factura prediseñado que extrae campos estructurados (proveedor, totales, partidas, fechas, etc.) de facturas de ventas y documentos similares; Debido a que las notas de crédito comparten el mismo diseño y campos, este modelo (a menudo combinado con un clasificador personalizado) se utiliza habitualmente para automatizar el procesamiento de facturas y notas de crédito.",
+      "explanation": "Azure Vision en Foundry Tools (anteriormente Azure AI/Computer Vision) ofrece análisis facial, análisis de imágenes y OCR (Read API), que extrae texto sin formato de imágenes y documentos, pero no realiza extracción semántica de frases clave; esa capacidad pertenece a la función de extracción de frases clave de Azure AI Language. Azure Vision también es puramente un servicio de análisis; no genera nuevas imágenes a partir del texto prompts; esa funcionalidad la proporcionan los modelos de generación de imágenes de Azure OpenAI (DALL-E/GPT-image) dentro de Microsoft Foundry. Por el contrario, Azure Document Intelligence proporciona un modelo de factura prediseñado que extrae campos estructurados (proveedor, totales, partidas, fechas, etc.) de facturas de ventas y documentos similares; Debido a que las notas de crédito comparten el mismo diseño y campos, este modelo (a menudo combinado con un clasificador personalizado) se utiliza habitualmente para automatizar el procesamiento de facturas y notas de crédito.",
       "learnMore": [
         {
           "text": "What is Azure Vision in Foundry Tools?",
@@ -1314,7 +1314,7 @@
         "D. Estudio Microsoft Copilot"
       ],
       "correctAnswer": "Microsoft 365 Copilot se integra directamente en aplicaciones de Office como Excel, donde puede analizar el trabajo.",
-      "explanation": "Microsoft 365 Copilot se integra directamente en aplicaciones de Office como Excel, donde puede analizar datos de libros y generar resúmenes financieros, gráficos, tablas dinámicas e informes visuales mediante indicaciones en lenguaje natural. Microsoft Copilot Studio es la plataforma de código bajo dedicada de Microsoft para diseñar, construir, probar e implementar agentes personalizados y autónomos que pueden planificar, tomar acciones y completar procesos de negocios con codificación mínima, lo que lo distingue de GitHub Copilot (un asistente de codificación para el desarrollo de software) y Copilot en Power Automate (que ayuda a crear flujos automatizados en lugar de agentes completamente autónomos).",
+      "explanation": "Microsoft 365 Copilot se integra directamente en aplicaciones de Office como Excel, donde puede analizar datos de libros y generar resúmenes financieros, gráficos, tablas dinámicas e informes visuales utilizando el lenguaje natural prompts. Microsoft Copilot Studio es la plataforma de código bajo dedicada de Microsoft para diseñar, construir, probar e implementar agentes personalizados y autónomos que pueden planificar, tomar acciones y completar procesos de negocios con codificación mínima, lo que lo distingue de GitHub Copilot (un asistente de codificación para el desarrollo de software) y Copilot en Power Automate (que ayuda a crear flujos automatizados en lugar de agentes totalmente autónomos).",
       "learnMore": [
         {
           "text": "Overview - Microsoft Copilot Studio",
@@ -1364,7 +1364,7 @@
         "fuga de datos.",
         "inexactitud del modelo.",
         "dependencia excesiva.",
-        "inyección inmediata."
+        "prompt injection."
       ],
       "statements": [
         {
@@ -1412,7 +1412,7 @@
         "D. resumir las transcripciones del servicio al cliente"
       ],
       "correctAnswer": "A",
-      "explanation": "Predecir la retención de clientes (abandono) es una tarea de análisis predictivo: utiliza datos históricos de los clientes para entrenar un modelo de clasificación o regresión que pronostica un resultado futuro (si un cliente se quedará o se irá). Este es el tipo de tarea de predicción de resultados y datos estructurados para la que está diseñado Azure Machine Learning, a diferencia de la IA generativa, que crea contenido nuevo, como descripciones, campañas o resúmenes a partir de indicaciones y datos no estructurados existentes.",
+      "explanation": "Predecir la retención de clientes (abandono) es una tarea de análisis predictivo: utiliza datos históricos de los clientes para entrenar un modelo de clasificación o regresión que pronostica un resultado futuro (si un cliente se quedará o se irá). Este es el tipo de tarea de predicción de resultados y datos estructurados para la que está diseñado Azure Machine Learning, a diferencia de la IA generativa, que crea contenido nuevo como descripciones, campañas o resúmenes de prompts y datos no estructurados existentes.",
       "learnMore": [
         {
           "text": "AI vs. Machine Learning | Microsoft Azure",
@@ -1495,11 +1495,11 @@
           "answer": "Yes"
         },
         {
-          "text": "Para evitar la exposición de datos, solo las indicaciones utilizadas por los usuarios deben protegerse mediante políticas.",
+          "text": "Para evitar la exposición de datos, solo el prompts utilizado por los usuarios debe protegerse mediante políticas.",
           "answer": "No"
         }
       ],
-      "explanation": "Los mecanismos de filtrado de contenido, como Azure AI Content Safety, están diseñados para detectar y bloquear categorías de contenido dañino (odio, violencia, contenido sexual, autolesiones) en indicaciones y finalizaciones; no sustituyen la prevención de pérdida de datos y no están diseñados para evitar que datos comerciales confidenciales o sensibles queden expuestos en las respuestas de IA, lo que requiere controles basados ​​en DLP/etiquetas de sensibilidad, como las políticas de Microsoft Purview para Copilot y otras aplicaciones de IA generativa. Cuando un modelo de IA generativa tiene acceso a fuentes de datos no seguras o no gobernadas (por ejemplo, archivos o repositorios sin permisos/etiquetas de sensibilidad adecuados), puede recuperar y revelar involuntariamente información confidencial en su salida generada, razón por la cual se requiere una gestión de la postura de seguridad de los datos y controles de acceso a las fuentes de datos. Finalmente, proteger solo las indicaciones de los usuarios es insuficiente: las políticas efectivas de prevención de exposición de datos (como las implementadas a través de Microsoft Purview DLP para Microsoft 365 Copilot y otras aplicaciones de IA generativa) deben regir tanto las indicaciones enviadas al modelo como las respuestas/interacciones generadas por la IA devueltas a los usuarios.",
+      "explanation": "Los mecanismos de filtrado de contenido, como Azure AI Content Safety, están diseñados para detectar y bloquear categorías de contenido dañino (odio, violencia, contenido sexual, autolesiones) en prompts y finalizaciones; no sustituyen la prevención de pérdida de datos y no están diseñados para evitar que datos comerciales confidenciales o sensibles queden expuestos en las respuestas de IA, lo que requiere controles basados ​​en DLP/etiquetas de sensibilidad, como las políticas de Microsoft Purview para Copilot y otras aplicaciones de IA generativa. Cuando un modelo de IA generativa tiene acceso a fuentes de datos no seguras o no gobernadas (por ejemplo, archivos o repositorios sin permisos/etiquetas de sensibilidad adecuados), puede recuperar y revelar involuntariamente información confidencial en su salida generada, razón por la cual se requiere una gestión de la postura de seguridad de los datos y controles de acceso a las fuentes de datos. Finalmente, proteger solo al usuario prompts es insuficiente: las políticas efectivas de prevención de exposición de datos (como las implementadas a través de Microsoft Purview DLP para Microsoft 365 Copilot y otras aplicaciones de IA generativa) deben regir tanto el prompts enviado al modelo como las respuestas/interacciones generadas por IA devueltas a los usuarios.",
       "learnMore": [
         {
           "text": "Microsoft Purview data security and compliance protections for Microsoft 365 Copilot and other generative AI apps",
@@ -1904,12 +1904,12 @@
       "options": [
         "A. Cambie a un modelo alternativo.",
         "B. Aplicar moderación de contenido.",
-        "C. Optimice las indicaciones.",
+        "C. Optimizar la prompts.",
         "D. Disminuir la cantidad de horas de hosting para el modelo.",
         "E. Ajustar el modelo existente."
       ],
       "correctAnswer": "AC",
-      "explanation": "Los costos de uso de Azure OpenAI dependen principalmente del nivel de modelo seleccionado y la cantidad de tokens procesados. Elegir un modelo menos costoso pero aún capaz reduce el costo por llamada, y refinar/acortar las indicaciones reduce el recuento de tokens cobrado por cada ciclo de solicitud-respuesta; ambos enfoques reducen el gasto sin degradar materialmente la calidad del contenido generado. La moderación de contenido es una característica de seguridad incorporada y no afecta la facturación; la reducción de las horas de alojamiento se aplica a implementaciones de rendimiento dedicadas/aprovisionadas en lugar del uso típico basado en el consumo y puede reducir la disponibilidad en lugar de apuntar de manera rentable; el ajuste añade costos de capacitación y alojamiento y tiene como objetivo mejorar la relevancia de los resultados, no reducir los gastos.",
+      "explanation": "Los costos de uso de Azure OpenAI dependen principalmente del nivel de modelo seleccionado y la cantidad de tokens procesados. Elegir un modelo menos costoso pero aún capaz reduce el costo por llamada, y refinar/acortar prompts reduce el recuento de tokens cobrado por cada ciclo de solicitud-respuesta; ambos enfoques reducen el gasto sin degradar materialmente la calidad del contenido generado. La moderación de contenido es una característica de seguridad incorporada y no afecta la facturación; la reducción de las horas de alojamiento se aplica a implementaciones de rendimiento dedicadas/aprovisionadas en lugar del uso típico basado en el consumo y puede reducir la disponibilidad en lugar de apuntar de manera rentable; el ajuste añade costos de capacitación y hospedaje y tiene como objetivo mejorar la relevancia de los resultados, no reducir los gastos.",
       "learnMore": [
         {
           "text": "Azure OpenAI Service pricing",
@@ -2082,7 +2082,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "La generación aumentada de recuperación (RAG) es un patrón arquitectónico que combina un modelo generativo con un mecanismo de recuperación externo, lo que permite que el modelo haga referencia a documentos o datos relevantes y actualizados en el momento de la inferencia. No requiere ajustes ni reentrenamiento del modelo base; en lugar de eso, recupera contenido relevante de un almacén de conocimiento (como los propios documentos de una organización) y lo inserta en el mensaje/contexto para que el modelo pueda generar respuestas fundamentadas, relevantes y actuales. Esto hace que RAG sea ideal para escenarios que requieren acceso a información actual y verificable y para producir respuestas adaptadas a los datos propietarios de una organización sin el costo y la complejidad de volver a capacitarse.",
+      "explanation": "La generación aumentada de recuperación (RAG) es un patrón arquitectónico que combina un modelo generativo con un mecanismo de recuperación externo, lo que permite que el modelo haga referencia a documentos o datos relevantes y actualizados en el momento de la inferencia. No requiere ajustes ni reentrenamiento del modelo base; en su lugar, recupera contenido relevante de un almacén de conocimientos (como los documentos propios de una organización) y lo inserta en prompt/context para que el modelo pueda generar respuestas fundamentadas, relevantes y actuales. Esto hace que RAG sea ideal para escenarios que requieren acceso a información actual y verificable y para producir respuestas adaptadas a los datos propietarios de una organización sin el costo y la complejidad de volver a capacitarse.",
       "learnMore": [
         {
           "text": "Retrieval Augmented Generation (RAG) in Azure AI Search",
@@ -2165,7 +2165,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Los generadores de texto a imagen convierten mensajes de texto en imágenes; traducir texto entre idiomas es una tarea separada de PNL/generación de texto y no es lo que realiza un modelo de texto a imagen. Los modelos de análisis predictivo pronostican resultados a partir de datos históricos (por ejemplo, probabilidad de conversión), pero no crean contenido original nuevo, como el texto de un anuncio; la creación de contenido es una función generativa de IA, no una función de análisis predictivo. Los chatbots de IA generativa, construidos sobre grandes modelos de lenguaje, están diseñados específicamente para mantener conversaciones personalizadas y conscientes del contexto y pueden configurarse para hacer recomendaciones de productos, lo cual es un caso de uso central documentado para la IA generativa conversacional en escenarios de ventas y servicio al cliente.",
+      "explanation": "Los generadores de texto a imagen convierten prompts textual en imágenes; traducir texto entre idiomas es una tarea separada de PNL/generación de texto y no es lo que realiza un modelo de texto a imagen. Los modelos de análisis predictivo pronostican resultados a partir de datos históricos (por ejemplo, probabilidad de conversión), pero no crean contenido original nuevo, como el texto de un anuncio; la creación de contenido es una función generativa de IA, no una función de análisis predictivo. Los chatbots de IA generativa, construidos sobre grandes modelos de lenguaje, están diseñados específicamente para mantener conversaciones personalizadas y conscientes del contexto y pueden configurarse para hacer recomendaciones de productos, lo cual es un caso de uso central documentado para la IA generativa conversacional en escenarios de ventas y servicio al cliente.",
       "learnMore": [
         {
           "text": "What is Generative AI? | IBM",
@@ -2191,7 +2191,7 @@
         "D. una solución de resumen de documentos"
       ],
       "correctAnswer": "A",
-      "explanation": "Una solución de IA generativa multimodal puede procesar conjuntamente contenido visual (imágenes de planos) y contenido textual, lo que le permite interpretar diagramas, diseños y símbolos junto con el texto que los acompaña. Esta capacidad le permite resumir diseños de edificios, responder preguntas en lenguaje natural sobre el diseño y extraer información específica (como las ubicaciones de los sistemas eléctricos, de calefacción y de plomería) directamente de los datos del plano visual; nada de lo cual es posible solo con OCR (que solo extrae texto), un modelo de finalización de texto (que solo continúa con indicaciones de texto) o una herramienta de resumen de documentos (que solo condensa el contenido de texto existente).",
+      "explanation": "Una solución de IA generativa multimodal puede procesar conjuntamente contenido visual (imágenes de planos) y contenido textual, lo que le permite interpretar diagramas, diseños y símbolos junto con el texto que los acompaña. Esta capacidad le permite resumir diseños de edificios, responder preguntas en lenguaje natural sobre el diseño y extraer información específica (como las ubicaciones de los sistemas eléctricos, de calefacción y de plomería) directamente de los datos del plano visual; nada de lo cual es posible solo con OCR (que solo extrae texto), un modelo de finalización de texto (que solo continúa el texto prompts) o una herramienta de resumen de documentos (que solo condensa el contenido de texto existente).",
       "learnMore": [],
       "images": [],
       "topic": "Identifique el valor comercial de las soluciones de IA generativa"
@@ -2266,7 +2266,7 @@
           "answer": "Yes"
         },
         {
-          "text": "Microsoft 365 Copilot proporciona protección de datos y ayuda a garantizar que las indicaciones del usuario y los datos del chat estén seguros.",
+          "text": "Microsoft 365 Copilot proporciona protección de datos y ayuda a garantizar que el usuario prompts y los datos del chat estén seguros.",
           "answer": "Yes"
         },
         {
@@ -2274,7 +2274,7 @@
           "answer": "No"
         }
       ],
-      "explanation": "Microsoft 365 Copilot Search utiliza lenguaje natural para buscar en correos electrónicos, archivos, chats, reuniones y aplicaciones de terceros conectadas a través de conectores Microsoft Graph y Copilot, y devuelve solo contenido para el que el usuario ya tiene permiso para ver. Microsoft 365 Copilot también cumple con los compromisos de seguridad, cumplimiento y privacidad existentes de Microsoft 365, manteniendo los datos de los inquilinos dentro de sus límites de cumplimiento y no utilizando indicaciones o datos del cliente para entrenar los modelos básicos subyacentes, lo que protege las indicaciones del usuario y los datos del chat. Sin embargo, Microsoft 365 Copilot es un complemento con licencia independiente (la licencia de Microsoft 365 Copilot) que se debe comprar y asignar además de una suscripción base elegible de Microsoft 365/Office 365; no se incluye automáticamente en todas las suscripciones de Microsoft 365.",
+      "explanation": "Microsoft 365 Copilot Search utiliza lenguaje natural para buscar en correos electrónicos, archivos, chats, reuniones y aplicaciones de terceros conectadas a través de conectores Microsoft Graph y Copilot, y devuelve solo contenido para el que el usuario ya tiene permiso para ver. Microsoft 365 Copilot también cumple con los compromisos de seguridad, cumplimiento y privacidad existentes de Microsoft 365, manteniendo los datos del inquilino dentro de sus límites de cumplimiento y no utilizando el prompts del cliente ni los datos para entrenar los modelos básicos subyacentes, lo que protege el prompts del usuario y los datos del chat. Sin embargo, Microsoft 365 Copilot es un complemento con licencia independiente (la licencia de Microsoft 365 Copilot) que se debe comprar y asignar además de una suscripción base elegible de Microsoft 365/Office 365; no se incluye automáticamente en todas las suscripciones de Microsoft 365.",
       "learnMore": [
         {
           "text": "Microsoft 365 Copilot Search",
@@ -2297,19 +2297,19 @@
       "correctAnswer": "No, Yes, No",
       "statements": [
         {
-          "text": "La ingeniería inmediata cambia la forma en que se entrenó un modelo de IA generativa.",
+          "text": "La ingeniería Prompt cambia la forma en que se entrenó un modelo de IA generativa.",
           "answer": "No"
         },
         {
-          "text": "La ingeniería rápida se centra en diseñar instrucciones claras, concisas y ricas en contexto.",
+          "text": "La ingeniería de Prompt se centra en diseñar instrucciones claras, concisas y ricas en contexto.",
           "answer": "Yes"
         },
         {
-          "text": "La ingeniería rápida eficaz implica maximizar la cantidad de tokens utilizados en cada solicitud.",
+          "text": "La ingeniería prompt eficaz implica maximizar la cantidad de tokens utilizados en cada solicitud.",
           "answer": "No"
         }
       ],
-      "explanation": "La ingeniería rápida es una técnica para interactuar con un modelo de IA generativa ya entrenado mediante la elaboración de indicaciones de entrada efectivas; no modifica el entrenamiento ni los pesos del modelo. Las mejores prácticas para la ingeniería rápida enfatizan instrucciones claras, concisas y ricas en contexto para obtener respuestas precisas y relevantes del modelo. Las indicaciones efectivas no se definen maximizando el uso de tokens: las indicaciones innecesariamente largas o con muchos tokens pueden introducir ruido, aumentar el costo y la latencia y reducir la calidad de la respuesta, por lo que se prefiere la concisión y la relevancia al volumen de tokens.",
+      "explanation": "La ingeniería Prompt es una técnica para interactuar con un modelo de IA generativa ya entrenado mediante la elaboración de entradas efectivas prompts; no modifica el entrenamiento ni los pesos del modelo. Las mejores prácticas para la ingeniería prompt enfatizan instrucciones claras, concisas y ricas en contexto para obtener respuestas precisas y relevantes del modelo. Los prompts efectivos no se definen por maximizar el uso de tokens: prompts innecesariamente largo o con muchos tokens puede introducir ruido, aumentar el costo y la latencia y reducir la calidad de la respuesta, por lo que se prefiere la concisión y la relevancia al volumen de tokens.",
       "learnMore": [
         {
           "text": "Prompt engineering techniques - Azure OpenAI",
@@ -2579,12 +2579,12 @@
       "translation": "",
       "options": [
         "A. Generación Aumentada de Recuperación (RAG)",
-        "B. prompt engineering",
+        "B. Ingeniería prompt",
         "C. content filtering",
         "D. model fine-tuning"
       ],
       "correctAnswer": "A",
-      "explanation": "La recuperación de generación aumentada (RAG) permite a un LLM basar sus respuestas en fuentes de datos externas que cambian con frecuencia, como documentos internos y bases de conocimiento, recuperando contenido relevante en el momento de la consulta y agregándolo al contexto/indicador del modelo. Esto proporciona acceso a la información patentada más actualizada sin necesidad de ajustar o volver a entrenar el modelo subyacente, satisfaciendo el requisito establecido. La ingeniería rápida sólo da forma a las instrucciones y no puede proporcionar nuevos contenidos fácticos; el filtrado de contenido aborda preocupaciones de moderación/IA responsable, no la frescura del conocimiento; y el ajuste requiere una nueva formación, que está explícitamente excluida.",
+      "explanation": "La recuperación de generación aumentada (RAG) permite a un LLM basar sus respuestas en fuentes de datos externas que cambian con frecuencia, como documentos internos y bases de conocimiento, recuperando contenido relevante en el momento de la consulta y agregándolo al contexto/prompt del modelo. Esto proporciona acceso a la información patentada más actualizada sin necesidad de ajustar o volver a entrenar el modelo subyacente, satisfaciendo el requisito establecido. La ingeniería de Prompt sólo da forma a instrucciones y no puede proporcionar nuevos contenidos fácticos; el filtrado de contenido aborda preocupaciones de moderación/IA responsable, no la frescura del conocimiento; y el ajuste requiere una nueva formación, que está explícitamente excluida.",
       "learnMore": [
         {
           "text": "Retrieval Augmented Generation (RAG) in Azure AI Search",
@@ -2712,11 +2712,11 @@
     {
       "number": "98",
       "questionType": "multi-dropdown",
-      "questionText": "La ingeniería rápida es el proceso de [___]",
+      "questionText": "La ingeniería Prompt es el proceso de [___]",
       "translation": "",
       "options": [],
       "correctAnswer": "crafting clear instructions to guide generative AI solutions in generating context-appropriate content.",
-      "explanation": "La ingeniería rápida implica elaborar instrucciones claras y efectivas que guíen un modelo de IA generativo para producir respuestas contextualmente apropiadas.",
+      "explanation": "La ingeniería Prompt implica la elaboración de instrucciones claras y efectivas que guían un modelo de IA generativo para producir respuestas contextualmente apropiadas.",
       "learnMore": [],
       "images": [],
       "dropdownOptions": [
@@ -2727,7 +2727,7 @@
       ],
       "statements": [
         {
-          "text": "La ingeniería rápida es el proceso de [___]",
+          "text": "La ingeniería Prompt es el proceso de [___]",
           "answer": "crafting clear instructions to guide generative AI solutions in generating context-appropriate content."
         }
       ],
@@ -2739,13 +2739,13 @@
       "questionText": "Se está preparando para reunirse con un grupo de partes interesadas para discutir cómo la IA generativa podría beneficiar a su empresa. Durante esta reunión, es necesario brindar a las partes interesadas una descripción precisa de la IA generativa. ¿Qué descripción debería proporcionar?",
       "translation": "",
       "options": [
-        "R. La IA generativa está diseñada para generar respuestas basadas en las indicaciones del lenguaje natural del usuario.",
+        "R. La IA generativa está diseñada para generar respuestas basadas en el lenguaje natural del usuario prompts.",
         "B. La IA generativa está diseñada para traducir documentos a otros idiomas.",
         "C. La IA generativa está diseñada para predecir tendencias futuras basándose en datos históricos.",
         "D. La IA generativa está diseñada para recomendar productos según el comportamiento del usuario."
       ],
       "correctAnswer": "A",
-      "explanation": "La IA generativa se refiere a una categoría de modelos de inteligencia artificial que crean contenido nuevo, como texto, imágenes o código, generando respuestas a indicaciones en lenguaje natural proporcionadas por los usuarios. Esto lo distingue de otros tipos de IA, como el análisis predictivo (que pronostica tendencias a partir de datos históricos) o los motores de recomendación (que sugieren productos basados ​​en el comportamiento del usuario). Los materiales de aprendizaje oficiales de Microsoft describen la IA generativa como una IA que puede generar contenido original en respuesta a la entrada del lenguaje natural, lo que hace que la opción A sea la descripción general precisa.",
+      "explanation": "La IA generativa se refiere a una categoría de modelos de inteligencia artificial que crean contenido nuevo, como texto, imágenes o código, generando respuestas al lenguaje natural prompts proporcionado por los usuarios. Esto lo distingue de otros tipos de IA, como el análisis predictivo (que pronostica tendencias a partir de datos históricos) o los motores de recomendación (que sugieren productos basados ​​en el comportamiento del usuario). Los materiales de aprendizaje oficiales de Microsoft describen la IA generativa como una IA que puede generar contenido original en respuesta a la entrada del lenguaje natural, lo que hace que la opción A sea la descripción general precisa.",
       "learnMore": [
         {
           "text": "Fundamentals of Generative AI - Microsoft Learn",
@@ -2758,16 +2758,16 @@
     {
       "number": "100",
       "questionType": "mc",
-      "questionText": "Su organización se basa en un modelo de IA generativa no racional para producir contenido de texto. Ha notado que los resultados del modelo son inconsistentes y no cumplen con las expectativas, y necesita mejorar las indicaciones utilizadas. ¿Qué deberías hacer? Más de una opción de respuesta puede lograr el objetivo. Seleccione la MEJOR respuesta.",
+      "questionText": "Su organización se basa en un modelo de IA generativa no racional para producir contenido de texto. Ha notado que los resultados del modelo son inconsistentes y no cumplen con las expectativas, y necesita mejorar el prompts utilizado. ¿Qué deberías hacer? Más de una opción de respuesta puede lograr el objetivo. Seleccione la MEJOR respuesta.",
       "translation": "",
       "options": [
-        "A. Proporcione las indicaciones con ejemplos extensos del resultado esperado.",
-        "B. Agregue el contexto, las fuentes y las expectativas a las indicaciones.",
-        "C. Utilice términos técnicos en las indicaciones para mejorar la comprensión de la IA.",
-        "D. Agregue solo un requisito conciso a las indicaciones."
+        "A. Proporcione al prompts ejemplos extensos del resultado esperado.",
+        "B. Agregue el contexto, las fuentes y las expectativas al prompts.",
+        "C. Utilice términos técnicos en el prompts para mejorar la comprensión de la IA.",
+        "D. Agregue solo un requisito conciso al prompts."
       ],
       "correctAnswer": "B",
-      "explanation": "Los resultados inconsistentes de un modelo de IA generativa generalmente se deben a indicaciones demasiado ambiguas o poco especificadas. La mejor práctica en ingeniería rápida es proporcionar al modelo el contexto adecuado, fuentes relevantes o información de referencia y expectativas claramente definidas (como el formato requerido, alcance, tono y nivel de detalle). Hacerlo reduce el espacio de respuestas plausibles y guía el modelo hacia resultados que coincidan de manera confiable con lo deseado, abordando directamente la inconsistencia y las expectativas no satisfechas. Simplemente agregar muchos ejemplos, usar jerga técnica o reducir el mensaje a un solo requisito vago no resuelve de manera confiable la ambigüedad subyacente que causa resultados inconsistentes.",
+      "explanation": "Los resultados inconsistentes de un modelo de IA generativo generalmente son causados ​​por prompts que son demasiado ambiguos o poco especificados. La mejor práctica en ingeniería prompt es proporcionar al modelo el contexto adecuado, fuentes relevantes o información de referencia y expectativas claramente definidas (como el formato requerido, el alcance, el tono y el nivel de detalle). Hacerlo reduce el espacio de respuestas plausibles y guía el modelo hacia resultados que coincidan de manera confiable con lo deseado, abordando directamente la inconsistencia y las expectativas no satisfechas. Simplemente agregar muchos ejemplos, usar jerga técnica o reducir el prompt a un único requisito vago no resuelve de manera confiable la ambigüedad subyacente que causa resultados inconsistentes.",
       "learnMore": [
         {
           "text": "What is Prompt Engineering? - AWS",

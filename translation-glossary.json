@@ -1,0 +1,4 @@
+{
+  "_nota": "Términos que NO se traducen al español. Los más largos primero. Agregar aquí cuando se pida.",
+  "noTraducir": ["prompt grounding", "prompt injection", "prompt"]
+}

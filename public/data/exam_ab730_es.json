@@ -24,7 +24,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Microsoft 365 Copilot envía consultas de búsqueda web generadas al servicio de búsqueda de Bing. La consulta es una consulta breve derivada de términos relevantes, en lugar de todo el historial de conversaciones. Los identificadores de usuario e inquilino se eliminan antes de que la consulta generada se envíe a Bing.",
+      "explanation": "Microsoft 365 Copilot envía consultas de búsqueda web generadas al servicio de búsqueda de Bing. La consulta es una consulta breve derivada de términos prompt relevantes, en lugar de todo el historial de conversaciones. Los identificadores de usuario e inquilino se eliminan antes de que la consulta generada se envíe a Bing.",
       "learnMore": [
         {
           "text": "Data, privacy, and security for web search in Microsoft 365 Copilot and Microsoft 365 Copilot Chat",
@@ -42,11 +42,11 @@
       "options": [
         "A. intérprete de código",
         "B. generador de imágenes",
-        "C. un mensaje sugerido",
+        "C. una prompt sugerida",
         "D. una plantilla"
       ],
       "correctAnswer": "B",
-      "explanation": "La capacidad del generador de imágenes permite que un agente declarativo Copilot de Microsoft 365 cree y revise gráficos a partir de indicaciones del usuario. Esa capacidad respalda directamente la producción de material de marketing visual, como logotipos e ilustraciones, además del texto del agente.",
+      "explanation": "The image generator capability enables a Microsoft 365 Copilot declarative agent to create and revise graphics from user prompts. That capability directly supports producing visual marketing collateral such as logos and artwork in addition to the agent's text output.",
       "learnMore": [
         {
           "text": "Add the image generator capability to your agent",
@@ -83,7 +83,7 @@
           "answer": "a page"
         }
       ],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "4",
@@ -106,7 +106,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Microsoft no usa indicaciones, respuestas ni datos de Microsoft Graph de Microsoft 365 Copilot para entrenar modelos básicos. Copilot no eleva ni asigna automáticamente permisos de recursos; aplica el modelo de identidad existente de Microsoft 365 y los controles de acceso para que las respuestas utilicen solo contenido al que el usuario que ha iniciado sesión tiene permitido acceder.",
+      "explanation": "Microsoft no usa prompts, respuestas ni datos de Microsoft Graph de Microsoft 365 Copilot para entrenar modelos básicos. Copilot no eleva ni asigna automáticamente permisos de recursos; aplica el modelo de identidad existente de Microsoft 365 y los controles de acceso para que las respuestas utilicen solo contenido al que el usuario que ha iniciado sesión tiene permiso de acceso.",
       "learnMore": [
         {
           "text": "Enterprise data protection in Microsoft 365 Copilot and Microsoft 365 Copilot Chat",
@@ -140,7 +140,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "6",
@@ -167,7 +167,7 @@
     {
       "number": "7",
       "questionType": "mc",
-      "questionText": "Tiene abierto un libro de Microsoft Excel que incluye una tabla. La tabla contiene datos de ventas en estas columnas: Fecha de pedido Número de pedido Importe Tiene previsto utilizar Microsoft Copilot en Excel para crear un resumen mensual de los datos de ventas de la tabla. ¿Qué debe incluir el mensaje para producir un resumen eficaz? Más de una opción de respuesta puede lograr el objetivo. Seleccione la MEJOR respuesta.",
+      "questionText": "Tiene abierto un libro de Microsoft Excel que incluye una tabla. La tabla contiene datos de ventas en estas columnas: Fecha de pedido Número de pedido Importe Tiene previsto utilizar Microsoft Copilot en Excel para crear un resumen mensual de los datos de ventas de la tabla. ¿Qué debe incluir el prompt para producir un resumen eficaz? Más de una opción de respuesta puede lograr el objetivo. Seleccione la MEJOR respuesta.",
       "translation": "",
       "options": [
         "A. el formato deseado de la respuesta",
@@ -177,7 +177,7 @@
         "E. una fórmula para calcular los totales mensuales"
       ],
       "correctAnswer": "D",
-      "explanation": "Un objetivo claro es la parte esencial de una indicación de Copilot porque especifica la tarea que debe realizar Copilot. Otros detalles pueden refinar la respuesta, pero la guía de Microsoft identifica un objetivo claro como el elemento requerido.",
+      "explanation": "Un objetivo claro es la parte esencial de un Copilot prompt porque especifica la tarea que debe realizar Copilot. Otros detalles pueden refinar la respuesta, pero la guía de Microsoft identifica un objetivo claro como el elemento requerido.",
       "learnMore": [
         {
           "text": "Get started writing prompts in Microsoft 365 Copilot",
@@ -185,7 +185,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "8",
@@ -207,7 +207,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "9",
@@ -229,12 +229,12 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "10",
       "questionType": "mc",
-      "questionText": "Planea resumir una propuesta para una asociación entre su empresa y otra empresa. Debe usar Microsoft 365 Copilot para resumir la propuesta como una lista con viñetas que contiene de tres a cinco puntos clave para una reunión inicial del proyecto. Cada viñeta debe utilizar una redacción concisa y sencilla. ¿Qué dos detalles debería incluir en el mensaje? Cada respuesta correcta proporciona parte de la solución. NOTA: Cada selección correcta vale un punto. Elige dos",
+      "questionText": "Planea resumir una propuesta para una asociación entre su empresa y otra empresa. Debe usar Microsoft 365 Copilot para resumir la propuesta como una lista con viñetas que contiene de tres a cinco puntos clave para una reunión inicial del proyecto. Cada viñeta debe utilizar una redacción concisa y sencilla. ¿Qué dos detalles deberías poner en el prompt? Cada respuesta correcta proporciona parte de la solución. NOTA: Cada selección correcta vale un punto. Elige dos",
       "translation": "",
       "options": [
         "A. una lista de datos de contacto de las partes interesadas clave de la asociación",
@@ -243,7 +243,7 @@
         "D. instrucciones concisas sobre qué hacer con la propuesta"
       ],
       "correctAnswer": "CD",
-      "explanation": "Un mensaje de resumen eficaz necesita un objetivo claro y expectativas que describan el resultado requerido, junto con la propuesta como fuente de conexión específica. Las instrucciones concisas definen el formato con viñetas de tres a cinco elementos y una redacción simple, mientras que la fuente mantiene el resumen anclado a la propuesta.",
+      "explanation": "Un resumen eficaz de prompt necesita un objetivo claro y expectativas que describan el resultado requerido, junto con la propuesta como fuente de conexión a tierra específica. Las instrucciones concisas definen el formato con viñetas de tres a cinco elementos y una redacción simple, mientras que la fuente mantiene el resumen anclado a la propuesta.",
       "learnMore": [
         {
           "text": "Get started writing prompts in Microsoft 365 Copilot",
@@ -273,26 +273,26 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "12",
       "questionType": "multi-dropdown",
-      "questionText": "Tienes una licencia de Microsoft 365 Copilot. Tiene la intención de ejecutar varias indicaciones. ¿Qué debería utilizar para que Copilot produzca la mejor respuesta para cada mensaje? Más de una opción puede cumplir el objetivo.",
+      "questionText": "Tienes una licencia de Microsoft 365 Copilot. Tiene la intención de ejecutar varios prompts. ¿Qué debería utilizar para que Copilot produzca la mejor respuesta para cada prompt? Más de una opción puede cumplir el objetivo.",
       "translation": "",
       "options": [],
       "correctAnswer": "The Analyst agent, The Researcher agent, Chat",
       "statements": [
         {
-          "text": "Pregunta 1: Desde /Feedback_Q1–Q3.xlsx, consolide todas las hojas, clasifique los comentarios por tema, calcule el sentimiento positivo/negativo por línea de productos y visualice los cinco principales impulsores.",
+          "text": "Prompt 1: Desde /Feedback_Q1–Q3.xlsx, consolide todas las hojas, clasifique los comentarios por tema, calcule el sentimiento positivo/negativo por línea de productos y visualice los cinco principales impulsores.",
           "answer": "The Analyst agent"
         },
         {
-          "text": "Pregunta 2: utilizando nuestra carpeta de SharePoint '/Go-To-Market/2025' y fuentes web acreditadas, produzca un resumen de una página sobre las tendencias de la IA que incluya cinco ideas clave, citas y notas sobre brechas/riesgos.",
+          "text": "Prompt 2: utilizando nuestra carpeta de SharePoint '/Go-To-Market/2025' y fuentes web acreditadas, produzca un resumen de una página sobre las tendencias de la IA que incluya cinco ideas clave, citas y notas sobre brechas/riesgos.",
           "answer": "The Researcher agent"
         },
         {
-          "text": "Pregunta 3: Para un vicepresidente, prepare un correo electrónico ejecutivo pulido que resuma las prioridades estratégicas, las decisiones críticas y los próximos pasos inmediatos del documento Strategic_Plan_2025.docx adjunto, asegurándose de que el tono se alinee con los estándares de comunicación de la alta dirección.",
+          "text": "Prompt 3: Para un vicepresidente, prepare un correo electrónico ejecutivo pulido que resuma las prioridades estratégicas, las decisiones críticas y los próximos pasos inmediatos del Strategic_Plan_2025.docx adjunto, asegurando que el tono se alinee con los estándares de comunicación de los altos directivos.",
           "answer": "Chat"
         }
       ],
@@ -301,7 +301,7 @@
         "Charla",
         "El agente investigador."
       ],
-      "explanation": "Analyst está optimizado para consolidar datos de hojas de cálculo, calcular estadísticas y tendencias, y producir gráficos o tablas, por lo que se adapta mejor al mensaje 1. El investigador combina contenido de trabajo y fuentes web confiables para producir informes detallados, estructurados y con fuentes citadas, por lo que se adapta mejor al mensaje 2. Standard Chat está optimizado para la redacción diaria y puede usar un documento de Word adjunto como contexto, por lo que se adapta mejor al mensaje 3.",
+      "explanation": "Analyst está optimizado para consolidar datos de hojas de cálculo, calcular estadísticas y tendencias, y producir gráficos o tablas, por lo que se adapta mejor a Prompt 1. Researcher combina contenido de trabajo y fuentes web confiables para producir informes detallados, estructurados y con fuentes citadas, por lo que se adapta mejor a Prompt 2. Standard Chat está optimizado para la redacción diaria y puede usar un documento de Word adjunto como contexto, por lo que se adapta mejor a Prompt 3.",
       "learnMore": [
         {
           "text": "Get started with Analyst in Microsoft 365 Copilot",
@@ -313,7 +313,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "13",
@@ -334,7 +334,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "14",
@@ -428,7 +428,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "18",
@@ -439,7 +439,7 @@
         "A. falso",
         "B. fabricación",
         "C. dependencia excesiva",
-        "D. inyección inmediata",
+        "D. prompt injection",
         "E. sesgo"
       ],
       "correctAnswer": "B",
@@ -470,11 +470,11 @@
           "answer": "No"
         },
         {
-          "text": "Los usuarios pueden eliminar todo su historial de actividad de Microsoft 365 Copilot, incluidas sus indicaciones y las respuestas que devuelve Copilot.",
+          "text": "Los usuarios pueden eliminar todo su historial de actividad de Microsoft 365 Copilot, incluido su prompts y las respuestas que devuelve Copilot.",
           "answer": "Yes"
         }
       ],
-      "explanation": "Para cuentas profesionales o educativas, el portal Mi cuenta proporciona el control para solicitar la eliminación del historial de actividad de Microsoft 365 Copilot; los usuarios revisan el historial de conversaciones en la aplicación Microsoft 365 Copilot. La eliminación puede llevar tiempo y no elimina el contenido guardado en archivos, libretas o páginas. El historial de actividad eliminable incluye las indicaciones del usuario y las respuestas de Copilot.",
+      "explanation": "Para cuentas profesionales o educativas, el portal Mi cuenta proporciona el control para solicitar la eliminación del historial de actividad de Microsoft 365 Copilot; los usuarios revisan el historial de conversaciones en la aplicación Microsoft 365 Copilot. La eliminación puede llevar tiempo y no elimina el contenido guardado en archivos, libretas o páginas. El historial de actividad eliminable incluye el prompts del usuario y las respuestas de Copilot.",
       "learnMore": [
         {
           "text": "Delete your Microsoft 365 Copilot activity history",
@@ -507,7 +507,7 @@
         "capacidades.",
         "descripción.",
         "instrucciones.",
-        "indicaciones sugeridas."
+        "sugirió prompts."
       ],
       "statements": [
         {
@@ -515,7 +515,7 @@
           "answer": "instructions."
         }
       ],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "21",
@@ -526,11 +526,11 @@
         "R. La conversación contiene sólo datos anónimos.",
         "B. La conversación contiene una respuesta verificada.",
         "C. La conversación se agregó a un cuaderno.",
-        "D. La conversación contiene un mensaje programado.",
+        "D. La conversación contiene un prompt programado.",
         "E. La conversación fue compartida."
       ],
       "correctAnswer": "D",
-      "explanation": "Las conversaciones programadas se muestran en la sección Conversaciones en negrita con un ícono de estado. Esos indicadores en Posiciones la identifican como una conversación que contiene un mensaje programado.",
+      "explanation": "Las conversaciones programadas-prompt se muestran en la sección Conversaciones en negrita con un ícono de estado. Esos indicadores en Posiciones lo identifican como una conversación que contiene un prompt programado.",
       "learnMore": [
         {
           "text": "Schedule your most used Copilot prompts",
@@ -544,7 +544,7 @@
           "inOption": false
         }
       ],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "22",
@@ -552,9 +552,9 @@
       "questionText": "Trabaja como investigador médico. Debe asegurarse de que Microsoft 365 Copilot responda de manera profesional y adecuada a su campo. ¿Cuál es la mejor manera de cumplir el objetivo? Más de una opción de respuesta puede cumplir el objetivo. Seleccione la MEJOR respuesta.",
       "translation": "",
       "options": [
-        "R. En la conversación, adjunte un ejemplo a sus indicaciones.",
+        "R. En la conversación, adjunte un ejemplo a su prompts.",
         "B. Desde Configuración, configure instrucciones personalizadas.",
-        "C. En la conversación, cree un mensaje de muestra y guárdelo en la Galería de mensajes de Copilot.",
+        "C. En la conversación, cree un prompt de muestra y guárdelo en la Galería Copilot Prompt.",
         "D. Desde Configuración, configure la Memoria del Copilot."
       ],
       "correctAnswer": "B",
@@ -566,7 +566,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "23",
@@ -575,7 +575,7 @@
       "translation": "",
       "options": [
         "R. Copilot no podrá generar la presentación.",
-        "B. Copilot generará la presentación y le pedirá una etiqueta.",
+        "B. Copilot generará la presentación y le solicitará prompt una etiqueta.",
         "C. Copilot generará la presentación y aplicará la etiqueta Altamente Confidencial.",
         "D. Copilot generará la presentación y NO aplicará una etiqueta."
       ],
@@ -597,7 +597,7 @@
       "translation": "",
       "options": [],
       "correctAnswer": "Enterprise data protection (EDP)",
-      "explanation": "La protección de datos empresariales aplica los compromisos contractuales, de privacidad, de seguridad, de control de acceso y de aislamiento de inquilinos de Microsoft 365 a Copilot. En EDP, las indicaciones, respuestas y datos a los que se accede a través de Microsoft Graph no se utilizan para entrenar modelos básicos.",
+      "explanation": "La protección de datos empresariales aplica los compromisos contractuales, de privacidad, de seguridad, de control de acceso y de aislamiento de inquilinos de Microsoft 365 a Copilot. En EDP, prompts, las respuestas y los datos a los que se accede a través de Microsoft Graph no se utilizan para entrenar modelos básicos.",
       "learnMore": [
         {
           "text": "Enterprise data protection in Microsoft 365 Copilot and Microsoft 365 Copilot Chat",
@@ -639,7 +639,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "26",
@@ -665,7 +665,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "27",
@@ -700,7 +700,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "28",
@@ -735,7 +735,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "29",
@@ -749,7 +749,7 @@
         "D. la aplicación Configuración en Windows 11"
       ],
       "correctAnswer": "B",
-      "explanation": "El portal Mi cuenta proporciona una única acción de eliminación del historial para la actividad de Microsoft 365 Copilot, lo que permite a un usuario profesional o educativo solicitar la eliminación de todas las indicaciones y respuestas de Copilot en las aplicaciones de Microsoft 365 compatibles a la vez.",
+      "explanation": "El portal Mi cuenta proporciona una única acción de eliminación del historial para la actividad de Microsoft 365 Copilot, lo que permite a un usuario profesional o educativo solicitar la eliminación de todos los Copilot prompts y las respuestas de todas las aplicaciones de Microsoft 365 compatibles a la vez.",
       "learnMore": [
         {
           "text": "Delete your Microsoft 365 Copilot activity history",
@@ -757,7 +757,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "30",
@@ -788,18 +788,18 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "31",
       "questionType": "multi-dropdown",
-      "questionText": "¿Qué dos restricciones se aplican a la programación de solicitudes en Microsoft 365 Copilot?",
+      "questionText": "¿Qué dos restricciones se aplican a la programación de prompt en Microsoft 365 Copilot?",
       "translation": "",
       "options": [],
       "correctAnswer": "Once per day, 15 times",
       "statements": [
         {
-          "text": "Puede programar el mensaje para que se ejecute con la frecuencia siguiente:",
+          "text": "Puede programar el prompt para que se ejecute con la frecuencia siguiente:",
           "answer": "Once per day",
           "options": [
             "Una vez por hora",
@@ -808,7 +808,7 @@
           ]
         },
         {
-          "text": "El número máximo de veces que se puede ejecutar un mensaje programado es:",
+          "text": "El número máximo de veces que se puede ejecutar un prompt programado es:",
           "answer": "15 times",
           "options": [
             "15 veces",
@@ -822,7 +822,7 @@
         "Una vez por dia",
         "Una vez por semana"
       ],
-      "explanation": "La recurrencia admitida más frecuente es una vez al día, por lo que la programación por horas no está disponible. Un mensaje programado no puede ejecutarse más de 15 veces antes de que finalice la programación.",
+      "explanation": "La recurrencia admitida más frecuente es una vez al día, por lo que la programación por horas no está disponible. Un prompt programado no puede ejecutarse más de 15 veces antes de que finalice el programa.",
       "learnMore": [
         {
           "text": "Schedule your most used Copilot prompts",
@@ -834,7 +834,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "32",
@@ -843,7 +843,7 @@
       "translation": "",
       "options": [],
       "correctAnswer": "cannot modify the settings of",
-      "explanation": "Researcher es un agente propio creado por Microsoft cuya lógica y contenido predefinidos no se pueden personalizar desde Microsoft 365. Por lo tanto, el usuario no puede modificar su configuración, instrucciones y mensajes sugeridos.",
+      "explanation": "Researcher es un agente propio creado por Microsoft cuya lógica y contenido predefinidos no se pueden personalizar desde Microsoft 365. Por lo tanto, el usuario no puede modificar su configuración, instrucciones y prompts sugerido.",
       "learnMore": [
         {
           "text": "Microsoft 365 Copilot Researcher agent frequently asked questions",
@@ -854,8 +854,8 @@
       "dropdownOptions": [
         "no se pueden modificar los ajustes de",
         "puede modificar las instrucciones del agente de",
-        "puede agregar un mensaje sugerido adicional a",
-        "puede eliminar uno de los mensajes sugeridos de"
+        "Puede agregar un prompt adicional sugerido a",
+        "puede eliminar uno de los prompts sugeridos de"
       ],
       "statements": [
         {
@@ -874,19 +874,19 @@
       "correctAnswer": "No, Yes, Yes",
       "statements": [
         {
-          "text": "Las indicaciones programadas pueden estar basadas en la web.",
+          "text": "El prompts programado puede tener conexión a tierra en la web.",
           "answer": "No"
         },
         {
-          "text": "Las indicaciones programadas pueden ejecutarse un máximo de una vez al día.",
+          "text": "El prompts programado puede ejecutarse un máximo de una vez al día.",
           "answer": "Yes"
         },
         {
-          "text": "Las indicaciones programadas pueden ejecutarse hasta un máximo de 15 veces.",
+          "text": "El prompts programado puede ejecutarse hasta un máximo de 15 veces.",
           "answer": "Yes"
         }
       ],
-      "explanation": "La capacitación actual de Microsoft establece que las indicaciones programadas operan con datos basados en el trabajo y pueden ejecutarse una vez al día para un total de 15 ejecuciones. Por lo tanto, la afirmación basada en la web es falsa, mientras que las afirmaciones sobre la frecuencia diaria y el límite de 15 ejecuciones son verdaderas.",
+      "explanation": "La capacitación actual de Microsoft establece que prompts programado opera con datos basados ​​en el trabajo y puede ejecutarse una vez al día para un total de 15 ejecuciones. Por lo tanto, la afirmación basada en la web es falsa, mientras que las afirmaciones sobre la frecuencia diaria y el límite de 15 ejecuciones son verdaderas.",
       "learnMore": [
         {
           "text": "Manage prompts and conversations in Copilot Chat",
@@ -933,26 +933,26 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "35",
       "questionType": "multi-dropdown",
-      "questionText": "Tiene una licencia de Microsoft 365 Copilot y planea ejecutar varias indicaciones. ¿Qué debería utilizar para que Copilot produzca la mejor respuesta para cada mensaje? Más de una opción puede lograr el objetivo.",
+      "questionText": "Tiene una licencia de Microsoft 365 Copilot y planea ejecutar varios prompts. ¿Qué debería utilizar para que Copilot produzca la mejor respuesta para cada prompt? Más de una opción puede lograr el objetivo.",
       "translation": "",
       "options": [],
       "correctAnswer": "The Researcher agent, The Analyst agent, Chat",
       "statements": [
         {
-          "text": "Pregunta 1: Explique las diferencias entre Contoso, Ltd. y Litware, Inc. Incluya fuentes y una tabla de las diferencias. Proporcione información sobre por qué existen las diferencias.",
+          "text": "Prompt 1: Explique las diferencias entre Contoso, Ltd. y Litware, Inc. Incluya fuentes y una tabla de las diferencias. Proporcione información sobre por qué existen las diferencias.",
           "answer": "The Researcher agent"
         },
         {
-          "text": "Pregunta 2: Desde /Sales_2022.xlsx /Sales_2023.xlsx /Sales_2024.xlsx, cree una tabla dinámica de ingresos por región y producto, resalte los cambios mensuales > 10% y recomiende 3 análisis de seguimiento.",
+          "text": "Prompt 2: desde /Sales_2022.xlsx /Sales_2023.xlsx /Sales_2024.xlsx, cree una tabla dinámica de ingresos por región y producto, resalte los cambios mensuales > 10% y recomiende 3 análisis de seguimiento.",
           "answer": "The Analyst agent"
         },
         {
-          "text": "Pregunta 3: Genere un plan de acción estructurado a partir de una reunión de chat en curso, agrupando tareas por área funcional, identificando a los propietarios cuando se mencionen e incluyendo cualquier fecha límite o dependencia implícita.",
+          "text": "Prompt 3: Genere un plan de acción estructurado a partir de un chat de reunión en curso, agrupando tareas por área funcional, identificando a los propietarios cuando se mencionen e incluyendo cualquier fecha límite o dependencia implícita.",
           "answer": "Chat"
         }
       ],
@@ -973,7 +973,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "36",
@@ -994,7 +994,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "37",
@@ -1020,7 +1020,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "38",
@@ -1042,7 +1042,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "39",
@@ -1113,18 +1113,18 @@
     {
       "number": "41",
       "questionType": "mc",
-      "questionText": "Tienes una suscripción a Microsoft 365. NO tienes una licencia de Microsoft 365 Copilot. Cuando envía una solicitud en Microsoft 365 Copilot Chat, ¿qué tres fuentes utiliza Copilot Chat en su respuesta? Cada respuesta correcta presenta parte de la solución. NOTA: Cada selección correcta vale un punto. Elige tres",
+      "questionText": "Tienes una suscripción a Microsoft 365. NO tienes una licencia de Microsoft 365 Copilot. Cuando envía un prompt en Microsoft 365 Copilot Chat, ¿qué tres fuentes utiliza Copilot Chat en su respuesta? Cada respuesta correcta presenta parte de la solución. NOTA: Cada selección correcta vale un punto. Elige tres",
       "translation": "",
       "options": [
         "A. datos de chat en Microsoft Teams",
         "B. las bases de datos de su organización",
-        "C. el contexto inmediato",
+        "C. el contexto prompt",
         "D. datos organizacionales en Microsoft 365",
         "E. datos de búsqueda en Internet",
         "F. el historial de conversaciones"
       ],
       "correctAnswer": "MCE",
-      "explanation": "Sin la licencia complementaria de Microsoft 365 Copilot, Copilot Chat puede usar el contexto y las instrucciones en el mensaje, los datos de búsqueda web públicos y el contexto retenido del historial de conversaciones. No genera automáticamente respuestas en datos organizacionales de Microsoft 365, como chats de Teams o bases de datos de la organización.",
+      "explanation": "Sin la licencia complementaria de Microsoft 365 Copilot, Copilot Chat puede usar el contexto y las instrucciones en prompt, los datos de búsqueda web pública y el contexto retenido del historial de conversaciones. No genera automáticamente respuestas en datos organizacionales de Microsoft 365, como chats de Teams o bases de datos de la organización.",
       "learnMore": [
         {
           "text": "How Copilot Chat works with and without a Microsoft 365 Copilot license",
@@ -1171,7 +1171,7 @@
       "translation": "",
       "options": [
         "A. Crear un agente que tenga una fuente de conocimiento.",
-        "B. Envíe un mensaje que incluya los archivos y luego guarde el mensaje.",
+        "B. Envíe un prompt que incluya los archivos y luego guarde el prompt.",
         "C. Cree un cuaderno que haga referencia a los archivos.",
         "D. Pida a los ingenieros de datos que creen un modelo ajustado.",
         "E. Comprime los documentos y sube el archivo ZIP a los chats."
@@ -1189,7 +1189,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "44",
@@ -1211,7 +1211,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "45",
@@ -1254,7 +1254,7 @@
       "questionText": "Está creando un agente de análisis personalizado en la aplicación Microsoft 365 Copilot. El agente utilizará archivos de Microsoft Excel que contienen datos de ventas como conocimiento. Debe asegurarse de que el agente pueda crear visualizaciones, realizar operaciones matemáticas, crear agregaciones y analizar los datos de los archivos. ¿Qué deberías agregar al agente?",
       "translation": "",
       "options": [
-        "A. un mensaje sugerido",
+        "A. un prompt sugerido",
         "B. intérprete de código",
         "C. generador de imágenes",
         "D. una plantilla"
@@ -1303,22 +1303,22 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "48",
       "questionType": "mc",
-      "questionText": "Un colega de otra empresa comparte con usted un enlace a una indicación (prompt). Cuando selecciona el enlace, recibe esta respuesta: \"Prompt no encontrado. Lo sentimos, parece que el prompt ya no está disponible\". ¿Cuál es una posible causa de esta respuesta?",
+      "questionText": "Un colega de otra empresa comparte un enlace prompt con usted. Cuando selecciona el enlace, recibe esta respuesta: \"Prompt no encontrado. Lo sentimos, parece que el prompt ya no está disponible\". ¿Cuál es una posible causa de esta respuesta?",
       "translation": "",
       "options": [
-        "R. El mensaje está desactualizado.",
-        "B. El mensaje está fuera de su organización.",
-        "C. El mensaje contiene una referencia a un archivo al que NO tiene acceso.",
-        "D. El aviso es un aviso programado.",
-        "E. El mensaje contiene un archivo que tiene aplicada una etiqueta de confidencialidad."
+        "R. El prompt está desactualizado.",
+        "B. La prompt está fuera de su organización.",
+        "C. El prompt contiene una referencia a un archivo al que NO tiene acceso.",
+        "D. La prompt es una prompt programada.",
+        "E. El prompt contiene un archivo que tiene aplicada una etiqueta de confidencialidad."
       ],
       "correctAnswer": "B",
-      "explanation": "Las indicaciones de Copilot guardadas y compartidas se almacenan dentro de los límites del inquilino de Microsoft 365 y se comparten con usuarios o equipos de la misma organización. Por lo tanto, un enlace rápido de una organización diferente puede considerarse no disponible para el destinatario.",
+      "explanation": "El Copilot prompts guardado y compartido se almacena dentro de los límites del inquilino de Microsoft 365 y se comparte con usuarios o equipos de la misma organización. Por lo tanto, un enlace prompt de una organización diferente puede considerarse no disponible para el destinatario.",
       "learnMore": [
         {
           "text": "Understand Prompt Gallery in Copilot",
@@ -1330,7 +1330,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "49",
@@ -1341,7 +1341,7 @@
         "A. verificación",
         "B. dependencia excesiva",
         "C. fabricación",
-        "D. inyección inmediata"
+        "D. prompt injection"
       ],
       "correctAnswer": "B",
       "explanation": "La dependencia excesiva ocurre cuando una persona acepta y actúa en base a los resultados de la IA sin una revisión adecuada o validación independiente. Tomar una decisión de compra importante basándose únicamente en las recomendaciones de Copilot, sin comprobar su exactitud o el contexto actual, es una dependencia excesiva.",
@@ -1361,17 +1361,17 @@
     {
       "number": "50",
       "questionType": "mc",
-      "questionText": "Guarda un mensaje en Microsoft 365 Copilot. ¿Qué dos acciones puedes realizar en el mensaje guardado? Cada respuesta correcta proporciona una solución completa. NOTA: Cada selección correcta vale un punto. Elige dos",
+      "questionText": "Guarda un prompt en Microsoft 365 Copilot. ¿Qué dos acciones puedes realizar en el prompt guardado? Cada respuesta correcta proporciona una solución completa. NOTA: Cada selección correcta vale un punto. Elige dos",
       "translation": "",
       "options": [
-        "A. Modifique el texto del mensaje guardado.",
-        "B. Elimine el mensaje guardado de la Galería de mensajes de Copilot.",
-        "C. Actualice el título del mensaje guardado.",
-        "D. Programe el mensaje guardado para que se ejecute diariamente.",
-        "E. Compartir el mensaje guardado con un equipo de Microsoft Teams."
+        "A. Modifique el texto prompt guardado.",
+        "B. Elimine el prompt guardado de la Galería Copilot Prompt.",
+        "C. Actualice el título del prompt guardado.",
+        "D. Programe el prompt guardado para que se ejecute diariamente.",
+        "E. Comparta el prompt guardado con un equipo de Microsoft Teams."
       ],
       "correctAnswer": "BE",
-      "explanation": "Copilot Prompt Gallery admite eliminar un mensaje guardado de la colección del usuario y compartir un mensaje guardado personalizado con un equipo de Microsoft Teams. La actualización del texto o título del mensaje no es una acción de administración local para un mensaje ya guardado, y la programación se realiza desde un mensaje en Copilot Chat en lugar de desde la entrada del mensaje guardado.",
+      "explanation": "Copilot Prompt Gallery admite eliminar un prompt guardado de la colección del usuario y compartir un prompt guardado personalizado con un equipo de Microsoft Teams. La actualización del texto o título de prompt no es una acción de administración local para un prompt ya guardado, y la programación se realiza desde un prompt en Copilot Chat en lugar de desde la entrada prompt guardada.",
       "learnMore": [
         {
           "text": "Save your favorite prompts to use again",
@@ -1383,7 +1383,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "51",
@@ -1394,7 +1394,7 @@
       "correctAnswer": "Yes, No, Yes",
       "statements": [
         {
-          "text": "Microsoft 365 Copilot usa información contextual de su organización para sugerir indicaciones.",
+          "text": "Microsoft 365 Copilot usa información contextual de su organización para sugerir prompts.",
           "answer": "Yes"
         },
         {
@@ -1402,11 +1402,11 @@
           "answer": "No"
         },
         {
-          "text": "Microsoft 365 Copilot usa información contextual de su organización para aumentar un mensaje, antes de enviarlo al modelo de lenguaje grande (LLM).",
+          "text": "Microsoft 365 Copilot usa información contextual de su organización para aumentar un prompt, antes de enviar el prompt al modelo de lenguaje grande (LLM).",
           "answer": "Yes"
         }
       ],
-      "explanation": "Microsoft 365 Copilot usa el contexto organizacional para proporcionar sugerencias de mensajes relevantes y fundamenta el mensaje de un usuario con contenido permitido de Microsoft Graph antes de enviar el mensaje fundamentado al modelo de lenguaje grande. Las indicaciones, las respuestas y los datos de Microsoft Graph no se utilizan para entrenar modelos básicos. Las respuestas son Sí, No y Sí.",
+      "explanation": "Microsoft 365 Copilot usa el contexto organizacional para proporcionar sugerencias prompt relevantes y conecta el prompt de un usuario con contenido permitido de Microsoft Graph antes de enviar el prompt conectado al modelo de lenguaje grande. Prompts, las respuestas y los datos de Microsoft Graph no se utilizan para entrenar modelos básicos. Las respuestas son Sí, No y Sí.",
       "learnMore": [
         {
           "text": "How does Microsoft 365 Copilot work?",
@@ -1435,17 +1435,17 @@
       "explanation": "Copilot en Excel analiza conjuntos de datos para extraer patrones, tendencias y correlaciones clave, generando resúmenes en lenguaje natural de conocimientos importantes. Copilot también genera tablas dinámicas a partir de datos sin procesar, estructurándolas en un diseño dinámico sin configuración manual. La personalización del formato condicional y el formato de gráficos personalizado requieren un estilo manual preciso que Copilot no puede realizar de manera confiable.",
       "learnMore": [],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "53",
       "questionType": "mc",
-      "questionText": "Está escribiendo un mensaje en Microsoft 365 Copilot para obtener información sobre una propuesta. Debe asegurarse de que la respuesta se base en la información de la propuesta. ¿Cuál es la mejor manera de cumplir el objetivo? Más de una opción de respuesta puede lograr el objetivo. Seleccione la MEJOR respuesta.",
+      "questionText": "Está escribiendo un prompt en Microsoft 365 Copilot para obtener información sobre una propuesta. Debe asegurarse de que la respuesta se base en la información de la propuesta. ¿Cuál es la mejor manera de cumplir el objetivo? Más de una opción de respuesta puede lograr el objetivo. Seleccione la MEJOR respuesta.",
       "translation": "",
       "options": [
         "A. Agregue contexto sobre la audiencia prevista.",
         "B. Indique a Copilot que se base en sus datos de entrenamiento para inferir los detalles de la propuesta.",
-        "C. Haga referencia al contenido de la propuesta en el mensaje.",
+        "C. Haga referencia al contenido de la propuesta en el prompt.",
         "D. Agregue un objetivo específico que desee que Copilot logre."
       ],
       "correctAnswer": "C",
@@ -1461,7 +1461,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "54",
@@ -1492,7 +1492,7 @@
           "answer": "No"
         },
         {
-          "text": "Puede utilizar indicaciones en lenguaje natural para crear el agente.",
+          "text": "Puede utilizar el lenguaje natural prompts para crear el agente.",
           "answer": "Yes"
         },
         {
@@ -1512,7 +1512,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "56",
@@ -1523,15 +1523,15 @@
       "correctAnswer": "Yes, Yes, Yes",
       "statements": [
         {
-          "text": "Microsoft 365 Copilot puede usar su propio conocimiento del modelo para hacer que la respuesta a un mensaje sea más específica.",
+          "text": "Microsoft 365 Copilot puede usar su propio conocimiento del modelo para hacer que la respuesta de un prompt sea más específica.",
           "answer": "Yes"
         },
         {
-          "text": "Microsoft 365 Copilot puede usar datos comerciales que proporcionarán contexto adicional para hacer que la respuesta a un mensaje sea más específica.",
+          "text": "Microsoft 365 Copilot puede usar datos comerciales que proporcionarán contexto adicional para hacer que la respuesta de un prompt sea más específica.",
           "answer": "Yes"
         },
         {
-          "text": "Microsoft 365 Copilot puede usar la información más reciente de la web que proporcionará contexto adicional para hacer que un mensaje sea más específico.",
+          "text": "Microsoft 365 Copilot puede usar la información más reciente de la web que proporcionará contexto adicional para hacer que un prompt sea más específico.",
           "answer": "Yes"
         }
       ],
@@ -1565,7 +1565,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "58",
@@ -1622,7 +1622,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "60",
@@ -1633,19 +1633,19 @@
       "correctAnswer": "No, No, No",
       "statements": [
         {
-          "text": "Cuando envía el mismo mensaje a Microsoft 365 Copilot varias veces y está conectado a la web, la respuesta siempre será idéntica.",
+          "text": "Cuando envía el mismo prompt a Microsoft 365 Copilot varias veces y está conectado a la web, la respuesta siempre será idéntica.",
           "answer": "No"
         },
         {
-          "text": "Cuando envía el mismo mensaje a Microsoft 365 Copilot varias veces y se basa en sus propios datos, la respuesta siempre será idéntica.",
+          "text": "Cuando envía el mismo prompt a Microsoft 365 Copilot varias veces y se basa en sus propios datos, la respuesta siempre será idéntica.",
           "answer": "No"
         },
         {
-          "text": "Cuando envía el mismo mensaje a Microsoft 365 Copilot varias veces y se basa únicamente en el conocimiento del modelo, la respuesta siempre será idéntica.",
+          "text": "Cuando envía el mismo prompt a Microsoft 365 Copilot varias veces y se basa únicamente en el conocimiento del modelo, la respuesta siempre será idéntica.",
           "answer": "No"
         }
       ],
-      "explanation": "La generación de modelos de lenguaje grandes es probabilística, por lo que enviar un mensaje idéntico varias veces puede producir textos o contenidos diferentes. La conexión a Internet, la conexión a datos de trabajo y la dependencia del conocimiento del modelo cambian el contexto disponible para Copilot, pero ninguno garantiza una respuesta idéntica. Por lo tanto, las tres afirmaciones son No.",
+      "explanation": "La generación de modelos de lenguaje grandes es probabilística, por lo que enviar un prompt idéntico varias veces puede producir textos o contenidos diferentes. La conexión a Internet, la conexión a datos de trabajo y la dependencia del conocimiento del modelo cambian el contexto disponible para Copilot, pero ninguno garantiza una respuesta idéntica. Por lo tanto, las tres afirmaciones son No.",
       "learnMore": [
         {
           "text": "Get started writing prompts in Microsoft 365 Copilot",
@@ -1711,7 +1711,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Las indicaciones, las respuestas y los datos de Microsoft Graph no se utilizan para entrenar modelos básicos. Con los permisos de buzón requeridos, Copilot puede resumir el correo electrónico en buzones compartidos y delegados, y respeta el modelo de identidad, los permisos, las etiquetas de confidencialidad, las políticas de retención y la configuración administrativa existentes de Microsoft 365 al acceder a datos empresariales.",
+      "explanation": "Prompts, las respuestas y los datos de Microsoft Graph no se utilizan para entrenar modelos básicos. Con los permisos de buzón requeridos, Copilot puede resumir el correo electrónico en buzones compartidos y delegados, y respeta el modelo de identidad, los permisos, las etiquetas de confidencialidad, las políticas de retención y la configuración administrativa existentes de Microsoft 365 al acceder a datos empresariales.",
       "learnMore": [
         {
           "text": "Enterprise data protection in Microsoft 365 Copilot and Microsoft 365 Copilot Chat",
@@ -1728,16 +1728,16 @@
     {
       "number": "63",
       "questionType": "mc",
-      "questionText": "Recibe esta respuesta a un mensaje: \"Lo siento, parece que no puedo responder a esto. Probemos con un tema diferente\". ¿Cuál es una posible causa de esta respuesta?",
+      "questionText": "Recibe esta respuesta a un prompt: \"Lo siento, parece que no puedo responder a esto. Probemos con un tema diferente\". ¿Cuál es una posible causa de esta respuesta?",
       "translation": "",
       "options": [
-        "R. La indicación es demasiado vaga para provocar una respuesta.",
-        "B. El aviso contiene lenguaje que viola las pautas de seguridad.",
-        "C. El mensaje contiene más de cinco solicitudes.",
-        "D. El mensaje es más grande que la ventana de contexto permitida."
+        "R. La prompt es demasiado vaga para provocar una respuesta.",
+        "B. El prompt contiene lenguaje que viola las pautas de seguridad.",
+        "C. El prompt contiene más de cinco solicitudes.",
+        "D. El prompt es más grande que la ventana de contexto permitida."
       ],
       "correctAnswer": "B",
-      "explanation": "Los sistemas de seguridad de IA generativa evalúan la entrada rápida y pueden negarse a responder cuando el lenguaje se clasifica como una violación de las pautas de seguridad o solicita contenido dañino no permitido.",
+      "explanation": "Los sistemas de seguridad de IA generativa evalúan la entrada de prompt y pueden negarse a responder cuando el lenguaje se clasifica como una violación de las pautas de seguridad o una solicitud de contenido dañino no permitido.",
       "learnMore": [
         {
           "text": "Content filtering in Azure AI Foundry portal",
@@ -1745,7 +1745,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "64",
@@ -1791,19 +1791,19 @@
       "correctAnswer": "Yes, Yes, Yes",
       "statements": [
         {
-          "text": "La inyección rápida puede provocar la exposición de datos y un comportamiento no deseado del sistema.",
+          "text": "Prompt injection puede provocar la exposición de datos y un comportamiento no deseado del sistema.",
           "answer": "Yes"
         },
         {
-          "text": "La inyección rápida se puede utilizar para insertar instrucciones maliciosas o dañinas.",
+          "text": "Prompt injection se puede utilizar para insertar instrucciones maliciosas o dañinas.",
           "answer": "Yes"
         },
         {
-          "text": "La inyección rápida es una vulnerabilidad de seguridad exclusiva de los sistemas de IA generativa que interpretan y responden a las entradas del lenguaje natural.",
+          "text": "Prompt injection es una vulnerabilidad de seguridad exclusiva de los sistemas de IA generativa que interpretan y responden a entradas de lenguaje natural.",
           "answer": "Yes"
         }
       ],
-      "explanation": "La inyección rápida tiene como objetivo la IA generativa y el procesamiento de instrucciones de modelos de lenguaje. Los atacantes pueden colocar instrucciones maliciosas en indicaciones directas o en contenido no confiable que procesa un modelo, lo que podría hacer que el modelo ignore las instrucciones previstas, exponga datos confidenciales, genere contenido dañino o realice acciones no deseadas.",
+      "explanation": "Prompt injection apunta al procesamiento de instrucciones de modelos de lenguaje e inteligencia artificial generativa. Los atacantes pueden colocar instrucciones maliciosas en prompts directo o en contenido no confiable que procesa un modelo, lo que podría hacer que el modelo ignore las instrucciones previstas, exponga datos confidenciales, genere contenido dañino o realice acciones no deseadas.",
       "learnMore": [
         {
           "text": "Protect enterprise generative AI applications with prompt injection protection",
@@ -1820,16 +1820,16 @@
     {
       "number": "66",
       "questionType": "mc",
-      "questionText": "Crea un mensaje en Microsoft 365 Copilot para ayudar a redactar un informe de proyecto. Necesita que el mensaje esté disponible en la Galería de mensajes de Copilot. ¿Qué deberías hacer primero?",
+      "questionText": "Crea un prompt en Microsoft 365 Copilot para ayudar a redactar un informe de proyecto. Necesita que el prompt esté disponible en la Galería Copilot Prompt. ¿Qué deberías hacer primero?",
       "translation": "",
       "options": [
         "A. Crea un cuaderno.",
         "B. Agregar un agente.",
         "C. Crear una página.",
-        "D. Ejecute el mensaje."
+        "D. Ejecute la prompt."
       ],
       "correctAnswer": "D",
-      "explanation": "Primero se debe ejecutar correctamente un mensaje creado por el usuario. El mensaje resultante se puede guardar con la acción de marcador, que lo agrega a la pestaña Sus mensajes en la Galería de mensajes de Copilot.",
+      "explanation": "Primero, un prompt creado por el usuario debe ejecutarse correctamente. El prompt resultante se puede guardar con la acción de marcador, que lo agrega a la pestaña Su prompts en la Galería Copilot Prompt.",
       "learnMore": [
         {
           "text": "Save your favorite prompts to use again",
@@ -1837,7 +1837,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "67",
@@ -1885,7 +1885,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "69",
@@ -1908,7 +1908,7 @@
           "inOption": false
         }
       ],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "70",
@@ -1939,16 +1939,16 @@
     {
       "number": "71",
       "questionType": "mc",
-      "questionText": "Ejecuta un mensaje guardado y recibe esta respuesta: \"Solicitó un resumen de File.docx. Sin embargo, el archivo parece estar vacío, dañado o en un formato que no puedo procesar\". ¿Cuál es una posible causa de esta respuesta?",
+      "questionText": "Ejecuta un prompt guardado y recibe esta respuesta: \"Solicitó un resumen de File.docx. Sin embargo, el archivo parece estar vacío, dañado o en un formato que no puedo procesar\". ¿Cuál es una posible causa de esta respuesta?",
       "translation": "",
       "options": [
-        "R. NO programó la ejecución del mensaje.",
-        "B. Ejecutó el mensaje desde una aplicación web en lugar de una aplicación de escritorio.",
-        "C. Usó el agente equivocado para ejecutar el mensaje.",
+        "R. NO programó la ejecución del prompt.",
+        "B. Ejecutó el prompt desde una aplicación web en lugar de una aplicación de escritorio.",
+        "C. Usó el agente incorrecto para ejecutar prompt.",
         "D. NO tiene acceso al archivo."
       ],
       "correctAnswer": "D",
-      "explanation": "Un mensaje guardado puede conservar una referencia a un archivo, pero Copilot aún aplica los permisos de Microsoft 365 del usuario actual cuando se ejecuta el mensaje. Si el usuario no puede acceder al archivo al que se hace referencia, Copilot no puede recuperar su contenido para resumirlo.",
+      "explanation": "Un prompt guardado puede conservar una referencia a un archivo, pero Copilot aún aplica los permisos de Microsoft 365 del usuario actual cuando se ejecuta prompt. Si el usuario no puede acceder al archivo al que se hace referencia, Copilot no puede recuperar su contenido para resumirlo.",
       "learnMore": [
         {
           "text": "What information does Copilot use to answer my prompt?",
@@ -1960,7 +1960,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "72",
@@ -1993,7 +1993,7 @@
           "answer": "generate a recap of what was discussed during the meeting"
         }
       ],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "73",
@@ -2015,7 +2015,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "74",
@@ -2107,7 +2107,7 @@
           "inOption": false
         }
       ],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "77",
@@ -2165,16 +2165,16 @@
     {
       "number": "79",
       "questionType": "mc",
-      "questionText": "Crea un mensaje y adjunta varios archivos de Microsoft OneDrive. Comparte el mensaje con un usuario por correo electrónico. ¿Qué sucede cuando el usuario ejecuta el mensaje?",
+      "questionText": "Creas un prompt y adjuntas varios archivos de Microsoft OneDrive. Compartes el prompt con un usuario por correo electrónico. ¿Qué sucede cuando el usuario ejecuta el prompt?",
       "translation": "",
       "options": [
-        "R. El usuario obtiene acceso a los archivos automáticamente y puede ejecutar el mensaje.",
-        "B. Los archivos se eliminan del mensaje compartido y el usuario debe agregarlos manualmente antes de poder ejecutar el mensaje.",
-        "C. Se solicita al usuario que solicite acceso a los archivos cuando intenta ejecutar el mensaje.",
-        "D. El usuario puede ejecutar el mensaje correctamente solo si tiene acceso a los archivos en su OneDrive."
+        "R. El usuario obtiene acceso a los archivos automáticamente y puede ejecutar prompt.",
+        "B. Los archivos se eliminan del prompt compartido y el usuario debe agregarlos manualmente antes de poder ejecutar el prompt.",
+        "C. Se solicita al usuario que solicite acceso a los archivos cuando intenta ejecutar prompt.",
+        "D. El usuario puede ejecutar prompt con éxito solo si tiene acceso a los archivos en su OneDrive."
       ],
       "correctAnswer": "D",
-      "explanation": "Microsoft 365 Copilot respeta los permisos existentes de Microsoft 365 de cada usuario y puede basar una respuesta solo en el contenido al que el usuario está autorizado a acceder. Compartir un mensaje no otorga acceso de forma independiente a los archivos de OneDrive a los que se hace referencia, por lo que el destinatario puede ejecutarlo correctamente con esos archivos solo cuando ya tiene acceso a ellos.",
+      "explanation": "Microsoft 365 Copilot respeta los permisos existentes de Microsoft 365 de cada usuario y puede basar una respuesta solo en el contenido al que el usuario está autorizado a acceder. Compartir un prompt no otorga acceso de forma independiente a los archivos de OneDrive a los que se hace referencia, por lo que el destinatario puede ejecutarlo correctamente con esos archivos solo cuando ya tiene acceso a ellos.",
       "learnMore": [
         {
           "text": "What information does Copilot use to answer my prompt?",
@@ -2182,7 +2182,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "80",
@@ -2244,7 +2244,7 @@
       "translation": "",
       "options": [],
       "correctAnswer": "suggested prompts",
-      "explanation": "Las indicaciones sugeridas brindan a los usuarios ejemplos de solicitudes que pueden iniciar una conversación y demostrar formas efectivas de utilizar un agente. La configuración, las capacidades y las instrucciones del agente configuran al agente en lugar de servir como iniciadores de conversación para los usuarios.",
+      "explanation": "El prompts sugerido brinda a los usuarios solicitudes de ejemplo que pueden iniciar una conversación y demostrar formas efectivas de utilizar un agente. La configuración, las capacidades y las instrucciones del agente configuran al agente en lugar de servir como iniciadores de conversación para los usuarios.",
       "learnMore": [
         {
           "text": "Build agents by using Agent Builder in Microsoft 365 Copilot",
@@ -2256,7 +2256,7 @@
         "configuración del agente",
         "capacidades",
         "instrucciones",
-        "indicaciones sugeridas"
+        "sugerido prompts"
       ],
       "statements": [
         {
@@ -2269,10 +2269,10 @@
     {
       "number": "83",
       "questionType": "mc",
-      "questionText": "Debe fortalecer la conexión a tierra durante una conversación de Microsoft 365 Copilot. ¿Cuál es la mejor manera de lograr el objetivo? Más de una opción de respuesta puede lograr el objetivo. Seleccione la MEJOR respuesta.",
+      "questionText": "Debe fortalecer prompt grounding durante una conversación de Microsoft 365 Copilot. ¿Cuál es la mejor manera de lograr el objetivo? Más de una opción de respuesta puede lograr el objetivo. Seleccione la MEJOR respuesta.",
       "translation": "",
       "options": [
-        "A. Utilice indicaciones más breves.",
+        "A. Utilice prompts más corto.",
         "B. Proporcione el formato de salida deseado.",
         "C. Evite la jerga técnica.",
         "D. Hacer referencia a archivos específicos."
@@ -2286,7 +2286,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "84",
@@ -2300,7 +2300,7 @@
         "D. En la pestaña Describir, seleccione una plantilla."
       ],
       "correctAnswer": "D",
-      "explanation": "Las plantillas de Microsoft 365 Copilot Agent Builder están preconfiguradas con una descripción, instrucciones e indicaciones para casos de uso específicos, lo que reduce el esfuerzo de creación. Seleccionar una plantilla en la pestaña Describir también permite que el agente se pruebe inmediatamente en la experiencia de creación, satisfaciendo tanto los requisitos de creación rápida como los de prueba básica.",
+      "explanation": "Las plantillas de Microsoft 365 Copilot Agent Builder están preconfiguradas con una descripción, instrucciones y prompts para casos de uso específicos, lo que reduce el esfuerzo de creación. Seleccionar una plantilla en la pestaña Describir también permite que el agente se pruebe inmediatamente en la experiencia de creación, satisfaciendo tanto los requisitos de creación rápida como los de prueba básica.",
       "learnMore": [
         {
           "text": "Agent templates overview — Microsoft Learn",
@@ -2312,7 +2312,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre Prompts y conversaciones mediante Ai"
     },
     {
       "number": "85",
@@ -2347,7 +2347,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "86",
@@ -2470,17 +2470,17 @@
     {
       "number": "90",
       "questionType": "mc",
-      "questionText": "Utiliza el copiloto de Microsoft 365. ¿Qué dos factores se deben considerar al crear un mensaje eficaz? Cada respuesta correcta presenta una solución completa. NOTA: Cada selección correcta vale un punto. Elige dos",
+      "questionText": "Utiliza el copiloto de Microsoft 365. ¿Qué dos factores se deben considerar al crear un prompt eficaz? Cada respuesta correcta presenta una solución completa. NOTA: Cada selección correcta vale un punto. Elige dos",
       "translation": "",
       "options": [
-        "A. usar una amplia gama de instrucciones en el mensaje",
-        "B. usar acrónimos en el mensaje",
-        "C. mantener el mensaje genérico",
-        "D. proporcionar un objetivo claro en la indicación",
-        "E. agregar contexto al mensaje"
+        "A. usar una amplia gama de instrucciones en el prompt",
+        "B. usar siglas en el prompt",
+        "C. mantener el prompt genérico",
+        "D. proporcionar un objetivo claro en el prompt",
+        "E. Agregar contexto a la prompt"
       ],
       "correctAnswer": "DE",
-      "explanation": "Las indicaciones efectivas de Microsoft 365 Copilot especifican un objetivo claro (qué resultado se necesita) y brindan un contexto relevante para que Copilot pueda adaptar una respuesta útil. Microsoft identifica el objetivo y el contexto como elementos clave de una indicación eficaz.",
+      "explanation": "Un Microsoft 365 Copilot prompts eficaz especifica un objetivo claro (qué resultado se necesita) y proporciona un contexto relevante para que Copilot pueda adaptar una respuesta útil. Microsoft identifica el objetivo y el contexto como elementos clave de un prompt eficaz.",
       "learnMore": [
         {
           "text": "Write effective prompts to achieve optimal results",
@@ -2488,7 +2488,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "91",
@@ -2497,7 +2497,7 @@
       "translation": "",
       "options": [],
       "correctAnswer": "Microsoft Purview",
-      "explanation": "Microsoft Purview proporciona seguridad de datos, cumplimiento, retención, cumplimiento de comunicaciones y controles de gobernanza relacionados para las indicaciones y respuestas de Microsoft 365 Copilot. Los otros servicios enumerados se centran en la protección de cargas de trabajo en la nube, la identidad o la gestión de terminales en lugar de la gestión de las conversaciones de Copilot.",
+      "explanation": "Microsoft Purview proporciona seguridad de datos, cumplimiento, retención, cumplimiento de comunicaciones y controles de gobernanza relacionados para Microsoft 365 Copilot prompts y sus respuestas. Los otros servicios enumerados se centran en la protección de cargas de trabajo en la nube, la identidad o la gestión de puntos finales en lugar de la gestión de las conversaciones de Copilot.",
       "learnMore": [
         {
           "text": "Microsoft Purview data security and compliance protections for generative AI apps",
@@ -2517,12 +2517,12 @@
           "answer": "Microsoft Purview"
         }
       ],
-      "topic": "Administre indicaciones y conversaciones mediante el uso de IA"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "92",
       "questionType": "multi-dropdown",
-      "questionText": "Si inicia un chat temporal en Microsoft 365 Copilot y luego inicia un chat nuevo, todas las indicaciones y respuestas del chat temporal serán [___]",
+      "questionText": "Si inicia un chat temporal en Microsoft 365 Copilot y luego inicia un chat nuevo, todos los prompts y las respuestas del chat temporal serán [___]",
       "translation": "",
       "options": [],
       "correctAnswer": "deleted immediately.",
@@ -2542,7 +2542,7 @@
       ],
       "statements": [
         {
-          "text": "Si inicia un chat temporal en Microsoft 365 Copilot y luego inicia un chat nuevo, todas las indicaciones y respuestas del chat temporal serán [___]",
+          "text": "Si inicia un chat temporal en Microsoft 365 Copilot y luego inicia un chat nuevo, todos los prompts y las respuestas del chat temporal serán [___]",
           "answer": "deleted immediately."
         }
       ],

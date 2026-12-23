@@ -818,7 +818,7 @@
     },
     {
       "number": "Pregunta 95",
-      "questionText": "Nota: Esta pregunta forma parte de una serie con el mismo escenario. Cada pregunta contiene una solución única que podría cumplir los objetivos. Algunos conjuntos tienen más de una solución correcta; otros pueden no tenerla.\nDespués de responder, NO podrá volver a esta pregunta, por lo que no aparecerá en la pantalla de revisión.\nYou have an Azure subscription named Subscription1. You sign in to the Azure portal and create un Resource Group named RG1.\nFrom Azure documentation, you have the following command that creates a virtual machine named VM1. az vm create --resource-group RG1 --name VM1 --image UbuntuLTS\n--generate-ssh-keys\nYou need to create VM1 in Subscription1 by using the command.\nSolution: From a computer that runs Windows 10, install Azure CLI. From a command prompt, sign in to Azure and then run the command.\n¿Esto cumple el objetivo?",
+      "questionText": "Nota: Esta pregunta es parte de una serie de preguntas que presentan el mismo escenario. Cada pregunta de la serie contiene una solución única que podría cumplir los objetivos establecidos. Algunos conjuntos de preguntas pueden tener más de una solución correcta, mientras que otros pueden no tener una solución correcta.\nDespués de responder una pregunta en esta sección, NO podrá volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\nTiene una suscripción de Azure denominada Suscripción1. Inicia sesión en Azure Portal y crea un grupo de recursos denominado RG1.\nDe la documentación de Azure, tiene el siguiente comando que crea una máquina virtual llamada VM1. az vm create --resource-group RG1 --name VM1 --image UbuntuLTS\n--generar-claves-ssh\nDebe crear VM1 en Subscription1 usando el comando.\nSolución: desde una computadora que ejecuta Windows 10, instale la CLI de Azure. Desde un comando prompt, inicie sesión en Azure y luego ejecute el comando.\n¿Esto cumple con el objetivo?",
       "options": [
         "A. Sí",
         "B. No"
@@ -1003,7 +1003,7 @@
       "number": "Pregunta 116",
       "questionText": "A support engineer plans to perform several Azure management tasks by using the Azure CLI.\nYou install the CLI on a computer.\nYou need to tell the support engineer which tools to use to run the CLI.\nWhich two tools should you instruct the support engineer to use? Each correct answer presents a complete solution.\nNOTA: Cada selección correcta vale un punto.",
       "options": [
-        "A. Command Prompt",
+        "A. Comando Prompt",
         "B. Azure Resource Explorer",
         "C. Windows PowerShell",
         "D. Windows Defender Firewall",
@@ -3293,7 +3293,7 @@
       "options": [
         "A. Azure Resource Manager (ARM)",
         "B. Microsoft Visual Studio",
-        "C. a Windows command prompt",
+        "C. un comando de Windows prompt",
         "D. a web browser"
       ],
       "correctAnswer": "D. a web browser"

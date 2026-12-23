@@ -7,7 +7,7 @@ import {
   ImageIcon, Filter, RefreshCw, ChevronRight, ChevronLeft, ArrowLeft, Lock,
   Eye, EyeOff, RotateCcw, ExternalLink,
   Play, Clock, Trophy, X, GraduationCap, AlertTriangle,
-  ListChecks, Pencil, Loader2, LayoutGrid, Bookmark,
+  ListChecks, Pencil, Loader2, LayoutGrid, Bookmark, Shuffle,
 } from 'lucide-react'
 import Topbar from '@/components/layout/Topbar'
 import { track } from '@/lib/track'
@@ -505,18 +505,24 @@ function TypeBadge({ type }: { type: ReturnType<typeof getType> }) {
 }
 
 function QuestionCard({
-  q, qEs, globalEs, index, activeTag, onTagClick, examId, examTopicsPath,
+  q, qEs, autoOpen, index, activeTag, onTagClick, examId, examTopicsPath,
 }: {
   q: Question
   qEs?: Question
-  globalEs?: boolean
+  autoOpen?: number   // cambia cada vez que se pide abrir esta tarjeta (pregunta aleatoria)
   index: number
   activeTag: string | null
   onTagClick: (label: string) => void
   examId: number
   examTopicsPath?: string
 }) {
-  const [open,        setOpen]        = useState(false)
+  const [open,        setOpen]        = useState(!!autoOpen)
+  const rootRef = useRef<HTMLDivElement>(null)
+  const [seenAuto, setSeenAuto] = useState(autoOpen ?? 0)
+  if ((autoOpen ?? 0) !== seenAuto) { setSeenAuto(autoOpen ?? 0); if (autoOpen) setOpen(true) }
+  useEffect(() => {
+    if (autoOpen) rootRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }, [autoOpen])
   const [showEn,      setShowEn]      = useState(false)
   const [selected,    setSelected]    = useState<number[]>([])
   const [verified,    setVerified]    = useState(false)
@@ -526,19 +532,12 @@ function QuestionCard({
   const [orderingAnswers,   setOrderingAnswers]   = useState<Record<number, string>>({})
   const [orderingOpenIdx,   setOrderingOpenIdx]   = useState<number | null>(null)
   const [showExpl,      setShowExpl]      = useState(false)
-  const [explEs,        setExplEs]        = useState(false)
-  const [explEsText,    setExplEsText]    = useState<string | null>(null)
-  const [explEsLoading, setExplEsLoading] = useState(false)
-  const [xlat,          setXlat]          = useState<{ text: string; opts: string[]; ans: string } | null>(null)
-  const [xlatLoading,   setXlatLoading]   = useState(false)
-  const [xlatError,     setXlatError]     = useState(false)
 
   const [hadEs, setHadEs] = useState(!!qEs)
   if (hadEs !== !!qEs) { setHadEs(!!qEs); setShowEn(false) }
 
   const spanish = !!qEs && !showEn
   const shown = spanish ? qEs!   // idioma global ES activo (salvo que se pida ver esta pregunta en inglés)
-              : xlat    ? { ...q, questionText: xlat.text, options: xlat.opts, correctAnswer: xlat.ans }
               :           q
   const type  = getType(q)
   const tags  = useMemo(() => getQuestionTags(q), [q])
@@ -572,60 +571,11 @@ function QuestionCard({
     setSelected(prev => prev.includes(i) ? prev.filter(x => x !== i) : expectedCount === 1 ? [i] : [...prev, i])
   }
 
-  const reset = () => { setSelected([]); setVerified(false); setShowAns(false); setShowExpl(false); setExplEs(false); setMdRowAnswers({}); setYnRowAnswers({}); setOrderingAnswers({}); setOrderingOpenIdx(null) }
+  const reset = () => { setSelected([]); setVerified(false); setShowAns(false); setShowExpl(false); setMdRowAnswers({}); setYnRowAnswers({}); setOrderingAnswers({}); setOrderingOpenIdx(null) }
 
-  // explicación ya traducida en el _es.json (si no, con ES global se traduce sola al abrirla)
-  const esExplAvail = spanish && !!shown.explanation && shown.explanation !== q.explanation
-  const openExpl = () => {
-    setShowExpl(true)
-    if (globalEs && !showEn && !esExplAvail && !explEs && !explEsText && !explEsLoading) void toggleExplEs()
-  }
-
-  const toggleExplEs = async () => {
-    if (explEs) { setExplEs(false); return }
-    if (explEsText) { setExplEs(true); return }
-    if (!q.explanation) return
-    setExplEsLoading(true)
-    try {
-      const r = await fetch(
-        `https://api.mymemory.translated.net/get?q=${encodeURIComponent(q.explanation)}&langpair=en|es`,
-        { signal: AbortSignal.timeout(10000) }
-      )
-      const d = await r.json()
-      setExplEsText((d.responseData?.translatedText as string) || q.explanation)
-      setExplEs(true)
-    } catch {
-      setExplEs(true)
-      setExplEsText(q.explanation)
-    } finally {
-      setExplEsLoading(false)
-    }
-  }
-
-  const translate = async () => {
-    if (xlat || xlatLoading) { setXlat(null); return }
-    setXlatLoading(true); setXlatError(false)
-    try {
-      const tx = async (str: string) => {
-        const r = await fetch(
-          `https://api.mymemory.translated.net/get?q=${encodeURIComponent(str)}&langpair=en|es`,
-          { signal: AbortSignal.timeout(8000) }
-        )
-        const d = await r.json()
-        return (d.responseData?.translatedText as string) || str
-      }
-      const [text, ...opts] = await Promise.all([
-        tx(q.questionText || ""),
-        ...((q.options ?? []).map(o => tx(o))),
-      ])
-      const ans = q.correctAnswer ? await tx(q.correctAnswer) : ""
-      setXlat({ text, opts, ans })
-    } catch {
-      setXlatError(true)
-    } finally {
-      setXlatLoading(false)
-    }
-  }
+  // la explicación se muestra en el idioma global (traducción ya almacenada en el _es.json)
+  const esExplAvail = spanish && !!shown.explanation
+  const openExpl = () => setShowExpl(true)
 
   const handleToggleOpen = () => {
     setOpen(o => !o)
@@ -633,7 +583,7 @@ function QuestionCard({
   }
 
   return (
-    <div className={`bg-white/[0.04] backdrop-blur-xl border rounded-xl overflow-hidden transition-all duration-200 ${
+    <div ref={rootRef} className={`scroll-mt-20 bg-white/[0.04] backdrop-blur-xl border rounded-xl overflow-hidden transition-all duration-200 ${
       open ? 'border-primary/40' : 'border-border hover:border-slate-600'
     }`}>
 
@@ -700,23 +650,6 @@ function QuestionCard({
                 </a>
               )
             })()}
-            {!qEs && (
-              <button
-                type="button"
-                title={xlat ? "Volver al inglés" : "Traducir al español"}
-                onClick={e => { e.stopPropagation(); translate() }}
-                disabled={xlatLoading}
-                className={`flex items-center gap-0.5 text-[11px] font-bold px-1.5 py-0.5 rounded border transition-colors ${
-                  xlat
-                    ? "bg-amber-900/50 border-amber-600/60 text-amber-300"
-                    : xlatError
-                    ? "bg-red-900/40 border-red-600/50 text-red-400"
-                    : "bg-slate-800 border-slate-600 text-slate-400 hover:border-slate-400 hover:text-slate-200"
-                } disabled:opacity-40`}
-              >
-                {xlatLoading ? "..." : xlat ? "🇪🇸" : "🇺🇸"}
-              </button>
-            )}
             {qEs && (
               <button
                 type="button"
@@ -753,7 +686,7 @@ function QuestionCard({
             <p className="text-sm text-slate-300 leading-relaxed whitespace-pre-wrap">{shown.questionText}</p>
           )}
 
-          {q.translation && !xlat && !spanish && (
+          {q.translation && !spanish && (
             <div className="border-l-2 border-slate-700 pl-3 -mt-1">
               <p className="text-[11px] text-slate-600 font-semibold uppercase tracking-wide mb-0.5">Traducción</p>
               <p className="text-sm text-slate-500 leading-relaxed whitespace-pre-wrap italic">{q.translation}</p>
@@ -1140,22 +1073,9 @@ function QuestionCard({
                 <div className="mt-2 pt-2 border-t border-emerald-800/40">
                   <div className="flex items-center justify-between mb-1.5">
                     <p className="text-[11px] text-blue-500 font-semibold uppercase tracking-wide">Explicación</p>
-                    {!esExplAvail && <button
-                      type="button"
-                      onClick={toggleExplEs}
-                      disabled={explEsLoading}
-                      title={explEs ? 'Ver en inglés' : 'Ver en español'}
-                      className={`text-[11px] font-bold px-1.5 py-0.5 rounded border transition-colors disabled:opacity-50 ${
-                        explEs
-                          ? 'bg-amber-900/50 border-amber-600/60 text-amber-300'
-                          : 'bg-slate-800 border-slate-600 text-slate-400 hover:border-amber-500/60 hover:text-amber-300'
-                      }`}
-                    >
-                      {explEsLoading ? '…' : explEs ? '🇪🇸' : '🇺🇸'}
-                    </button>}
                   </div>
                   <p className="text-xs text-blue-300 leading-relaxed">
-                    {esExplAvail ? shown.explanation : explEs && explEsText ? explEsText : q.explanation}
+                    {esExplAvail ? shown.explanation : q.explanation}
                   </p>
                   {q.learnMore && q.learnMore.length > 0 && (
                     <div className="mt-2 pt-1.5 border-t border-emerald-800/30">
@@ -1210,9 +1130,9 @@ function fmtTime(s: number) {
 // ─── Modo Examen — Modal de configuración ────────────────────────────────────
 
 function ExamConfigModal({
-  total, withAnswer, onStart, onClose,
+  total, withAnswer, hasEs, onStart, onClose,
 }: {
-  total: number; withAnswer: number
+  total: number; withAnswer: number; hasEs: boolean
   onStart: (cfg: ExamModeCfg) => void
   onClose: () => void
 }) {
@@ -1284,7 +1204,7 @@ function ExamConfigModal({
               { key: 'r', label: 'Orden aleatorio',              val: random,       set: setRandom       },
               { key: 'a', label: 'Solo preguntas con respuesta', val: onlyAns,      set: setOnlyAns      },
               { key: 't', label: 'Traducir todo al español',     val: translateEs,  set: setTranslateEs  },
-            ] as { key: string; label: string; val: boolean; set: (v: boolean) => void }[]).map(({ key, label, val, set }) => (
+            ] as { key: string; label: string; val: boolean; set: (v: boolean) => void }[]).filter(o => hasEs || o.key !== 't').map(({ key, label, val, set }) => (
               <button key={key} onClick={() => set(!val)}
                 className="w-full flex items-center justify-between px-4 py-2.5 rounded-xl bg-white/[0.03] border border-white/[0.06] hover:bg-white/[0.06] transition-colors">
                 <span className="text-sm text-slate-300">{label}</span>
@@ -1312,9 +1232,10 @@ function ExamConfigModal({
 // ─── Modo Examen — Pantalla pregunta a pregunta ───────────────────────────────
 
 function ExamScreen({
-  questions, config, onFinish,
+  questions, config, onFinish, esFor,
 }: {
   questions: Question[]; config: ExamModeCfg
+  esFor?: (q: Question) => Question | undefined
   onFinish: (answers: ExamModeAns[]) => void
 }) {
   const total = questions.length
@@ -1327,35 +1248,14 @@ function ExamScreen({
   const [showExit,    setShowExit]    = useState(false)
 
   const [xlat,        setXlat]        = useState<{ text: string; opts: string[]; explanation?: string } | null>(null)
-  const [xlatLoading, setXlatLoading] = useState(false)
   const [xlatError,   setXlatError]   = useState(false)
+  const xlatLoading = false
 
-  const doTranslate = async (idx: number) => {
-    setXlatLoading(true); setXlatError(false)
-    try {
-      const tx = async (str: string) => {
-        if (!str) return str
-        const r = await fetch(
-          `https://api.mymemory.translated.net/get?q=${encodeURIComponent(str)}&langpair=en|es`,
-          { signal: AbortSignal.timeout(8000) }
-        )
-        const d = await r.json()
-        return (d.responseData?.translatedText as string) || str
-      }
-      const q = questions[idx]
-      const tasks: Promise<string>[] = [
-        tx(q.questionText || ''),
-        ...(q.options ?? []).map(o => tx(o)),
-        tx(q.explanation || ''),
-      ]
-      const results = await Promise.all(tasks)
-      const optCount = (q.options ?? []).length
-      const text = results[0]
-      const opts = results.slice(1, 1 + optCount)
-      const explanation = results[1 + optCount] || undefined
-      setXlat({ text, opts, explanation })
-    } catch { setXlatError(true) }
-    finally { setXlatLoading(false) }
+  const doTranslate = (idx: number) => {
+    const es = esFor?.(questions[idx])
+    if (!es) { setXlatError(true); return }
+    setXlatError(false)
+    setXlat({ text: es.questionText || '', opts: es.options ?? [], explanation: es.explanation || undefined })
   }
 
   useEffect(() => {
@@ -2194,6 +2094,7 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
   const [search, setSearch] = useState('')
   const [filter, setFilter] = useState<FilterType>('all')
   const [page, setPage] = useState(1)
+  const [randomPick, setRandomPick] = useState<{ q: Question; nonce: number } | null>(null)
   const [activeTag,    setActiveTag]    = useState<string | null>(null)
   const [showTagPanel, setShowTagPanel] = useState(false)
   const [tagSearch,    setTagSearch]    = useState('')
@@ -2315,6 +2216,15 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
 
   const totalPages = Math.ceil(filtered.length / PER_PAGE)
   const pageItems = filtered.slice((page - 1) * PER_PAGE, page * PER_PAGE)
+  const pickRandom = () => {
+    const withAns = filtered.filter(q => !!q.correctAnswer || !!q.statements?.length)
+    const pool = (withAns.length ? withAns : filtered).filter(q => q !== randomPick?.q)
+    const list = pool.length ? pool : filtered
+    if (!list.length) return
+    const q = list[Math.floor(Math.random() * list.length)]
+    setPage(Math.floor(filtered.indexOf(q) / PER_PAGE) + 1)
+    setRandomPick({ q, nonce: (randomPick?.nonce ?? 0) + 1 })
+  }
   const go = (p: number) => { setPage(p); window.scrollTo({ top: 0, behavior: 'smooth' }) }
 
   if (loading) return (
@@ -2327,7 +2237,8 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
   if (!data) return null
 
   if (examSession) {
-    return <ExamScreen questions={examSession.questions} config={examSession.config} onFinish={finishExam} />
+    return <ExamScreen questions={examSession.questions} config={examSession.config} onFinish={finishExam}
+      esFor={esData ? (q => esData.questions[data!.questions.indexOf(q)]) : undefined} />
   }
 
   if (examResult) {
@@ -2363,6 +2274,7 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
         <ExamConfigModal
           total={data.totalQuestions}
           withAnswer={withAnswer}
+          hasEs={!!esData}
           onStart={startExam}
           onClose={() => setShowExamCfg(false)}
         />
@@ -2397,6 +2309,14 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
         >
           <Play size={18} />
           <span className="text-[11px] font-semibold leading-tight text-center">Modo<br/>Examen</span>
+        </button>
+
+        <button
+          onClick={pickRandom}
+          className="flex flex-1 md:flex-none flex-col items-center justify-center gap-1.5 px-3 md:px-4 py-3 rounded-xl border border-violet-500/30 bg-violet-500/5 hover:bg-violet-500/10 hover:border-violet-500/50 transition-all text-violet-400 md:min-w-[90px]"
+        >
+          <Shuffle size={18} />
+          <span className="text-[11px] font-semibold leading-tight text-center">Pregunta<br/>aleatoria</span>
         </button>
 
         {esData && (
@@ -2549,7 +2469,7 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
                 key={`${q.number}-${i}`}
                 q={q}
                 qEs={lang === 'es' ? esData?.questions[enIdx] : undefined}
-                globalEs={lang === 'es'}
+                autoOpen={randomPick?.q === q ? randomPick.nonce : undefined}
                 index={(page - 1) * PER_PAGE + i}
                 activeTag={activeTag}
                 onTagClick={handleTagClick}
