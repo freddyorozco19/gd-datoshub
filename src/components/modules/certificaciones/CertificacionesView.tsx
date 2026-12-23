@@ -516,7 +516,7 @@ function QuestionCard({
   examTopicsPath?: string
 }) {
   const [open,        setOpen]        = useState(false)
-  const [es,          setEs]          = useState(false)
+  const [showEn,      setShowEn]      = useState(false)
   const [selected,    setSelected]    = useState<number | null>(null)
   const [verified,    setVerified]    = useState(false)
   const [showAns,     setShowAns]     = useState(false)
@@ -532,9 +532,13 @@ function QuestionCard({
   const [xlatLoading,   setXlatLoading]   = useState(false)
   const [xlatError,     setXlatError]     = useState(false)
 
-  const shown = qEs   ? qEs   // idioma global ES activo
-              : xlat  ? { ...q, questionText: xlat.text, options: xlat.opts, correctAnswer: xlat.ans }
-              :          q
+  const [hadEs, setHadEs] = useState(!!qEs)
+  if (hadEs !== !!qEs) { setHadEs(!!qEs); setShowEn(false) }
+
+  const spanish = !!qEs && !showEn
+  const shown = spanish ? qEs!   // idioma global ES activo (salvo que se pida ver esta pregunta en inglés)
+              : xlat    ? { ...q, questionText: xlat.text, options: xlat.opts, correctAnswer: xlat.ans }
+              :           q
   const type  = getType(q)
   const tags  = useMemo(() => getQuestionTags(q), [q])
 
@@ -689,15 +693,15 @@ function QuestionCard({
             {qEs && (
               <button
                 type="button"
-                title={es ? 'Ver en inglés' : 'Ver en español'}
-                onClick={e => { e.stopPropagation(); setEs(v => !v); reset() }}
+                title={spanish ? 'Ver en inglés' : 'Ver en español'}
+                onClick={e => { e.stopPropagation(); setShowEn(v => !v); reset() }}
                 className={`text-[11px] font-bold px-1.5 py-0.5 rounded border transition-colors ${
-                  es
+                  spanish
                     ? 'bg-amber-900/50 border-amber-600/60 text-amber-300'
                     : 'bg-slate-800 border-slate-600 text-slate-400 hover:border-slate-400 hover:text-slate-200'
                 }`}
               >
-                {es ? '🇪🇸' : '🇺🇸'}
+                {spanish ? '🇪🇸' : '🇺🇸'}
               </button>
             )}
             {open ? <ChevronUp size={15} className="text-slate-500" /> : <ChevronDown size={15} className="text-slate-500" />}
@@ -722,7 +726,7 @@ function QuestionCard({
             <p className="text-sm text-slate-300 leading-relaxed whitespace-pre-wrap">{shown.questionText}</p>
           )}
 
-          {q.translation && !xlat && !es && (
+          {q.translation && !xlat && !spanish && (
             <div className="border-l-2 border-slate-700 pl-3 -mt-1">
               <p className="text-[11px] text-slate-600 font-semibold uppercase tracking-wide mb-0.5">Traducción</p>
               <p className="text-sm text-slate-500 leading-relaxed whitespace-pre-wrap italic">{q.translation}</p>
