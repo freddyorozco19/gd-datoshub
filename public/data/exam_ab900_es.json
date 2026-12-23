@@ -281,14 +281,14 @@
           "inOption": false
         }
       ],
-      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "12",
       "questionText": "Estás revisando las políticas de seguridad de tu empresa como parte de una estrategia de Confianza Cero. ¿Qué afirmación describe con precisión los principios de Confianza Cero?",
       "translation": "",
       "options": [
-        "R. Zero Trust mejora la experiencia del usuario minimizando la autenticación prompts.",
+        "A. Zero Trust mejora la experiencia del usuario minimizando la autenticación prompts.",
         "B. Zero Trust asume el incumplimiento y verifica cada solicitud.",
         "C. Zero Trust trata todas las solicitudes de su red corporativa como confiables.",
         "D. Zero Trust elimina la necesidad de revisar y ajustar periódicamente los permisos de acceso."
@@ -645,7 +645,7 @@
       "options": [
         "A. OTP de correo electrónico",
         "B. la aplicación Microsoft Authenticator",
-        "C SMS",
+        "C. SMS",
         "D. un pase de acceso temporal"
       ],
       "correctAnswer": "B",
@@ -1033,7 +1033,7 @@
       "questionText": "Tiene la intención de crear un agente en la aplicación Microsoft 365 Copilot para abordar un problema empresarial. ¿Cuáles son dos razones para crear el agente? Cada respuesta correcta proporciona una solución completa. NOTA: Cada selección correcta vale un punto. Elige dos",
       "translation": "",
       "options": [
-        "R. Debe utilizar un modelo de IA personalizado.",
+        "A. Debe utilizar un modelo de IA personalizado.",
         "B. Debe utilizar un conjunto personalizado de instrucciones que difieren de las de la experiencia de chat.",
         "C. Necesita razonar sobre un sitio web específico.",
         "D. Debe agrupar los chats relacionados en un cuaderno Copilot."
@@ -1051,7 +1051,7 @@
         }
       ],
       "images": [],
-      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "44",
@@ -1086,7 +1086,7 @@
         }
       ],
       "images": [],
-      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "45",
@@ -1399,7 +1399,7 @@
       "questionText": "Utiliza el copiloto de Microsoft 365. ¿Qué utiliza Copilot para crear respuestas a partir de datos corporativos almacenados en Microsoft SharePoint?",
       "translation": "",
       "options": [
-        "R. Microsoft Intune",
+        "A. Microsoft Intune",
         "B. Microsoft Defender",
         "C. Gráfico de Microsoft",
         "D. Competencia de Microsoft"
@@ -1598,7 +1598,7 @@
       "questionText": "Microsoft 365 Copilot recupera datos de [___] mediante Microsoft Graph.",
       "translation": "",
       "options": [
-        "A.Azure OpenAI",
+        "A. Azure OpenAI",
         "B. usuarios externos",
         "C. Archivos de Microsoft SharePoint",
         "D. buscadores web"
@@ -1619,7 +1619,7 @@
       "questionText": "La búsqueda restringida de SharePoint le permite restringir el acceso de [___] a los sitios de Microsoft SharePoint sin impedir que los usuarios accedan a los archivos y contenidos para los que tienen permiso.",
       "translation": "",
       "options": [
-        "un administrador",
+        "A. un administrador",
         "B. usuario invitado",
         "C. Copiloto de Microsoft 365",
         "D. eDiscovery de ámbito de Microsoft"
@@ -1863,7 +1863,7 @@
         }
       ],
       "images": [],
-      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "75",
@@ -1909,14 +1909,14 @@
         }
       ],
       "images": [],
-      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "77",
       "questionText": "El Usuario1 crea un agente Copilot de Microsoft 365 denominado Agente1 y lo comparte con el Usuario2. ¿Qué sucede cuando un administrador bloquea al Agente1?",
       "translation": "",
       "options": [
-        "R. El Usuario1 y el Usuario2 pueden acceder al Agente1 hasta que los usuarios desinstalen manualmente el Agente. Ningún otro usuario puede instalar Agent1.",
+        "A. El Usuario1 y el Usuario2 pueden acceder al Agente1 hasta que los usuarios desinstalen manualmente el Agente. Ningún otro usuario puede instalar Agent1.",
         "B. El Agente1 es accesible para el Usuario1 y el Usuario2, y ningún otro usuario puede instalar el Agente1.",
         "C. El Agente1 se elimina del Usuario2 y el Usuario1 puede continuar usando el Agente1.",
         "D. El Agente1 se elimina del Usuario1 y del Usuario2, y ningún usuario puede instalar el Agente1."
@@ -1934,7 +1934,7 @@
         }
       ],
       "images": [],
-      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "78",
@@ -1950,7 +1950,7 @@
       "explanation": "Se puede definir el alcance de un agente Copilot de Microsoft 365 personalizado para que su conocimiento provenga solo del Sitio1 y se puede configurar con un conjunto seleccionado de prompts iniciales que cubren las preguntas comunes sobre políticas de recursos humanos que hacen los usuarios. El agente investigador y el asistente personal de Copilot en Word no están restringidos a un único sitio de SharePoint, y un cuaderno es un espacio de trabajo personal en lugar de una herramienta compartida y reconocible para otros usuarios.",
       "learnMore": [],
       "images": [],
-      "topic": "Realizar tareas administrativas básicas para copiloto y agentes"
+      "topic": "Realizar tareas administrativas básicas para Copilot y agentes."
     },
     {
       "number": "79",

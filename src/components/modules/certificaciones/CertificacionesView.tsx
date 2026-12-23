@@ -2216,13 +2216,19 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
 
   const totalPages = Math.ceil(filtered.length / PER_PAGE)
   const pageItems = filtered.slice((page - 1) * PER_PAGE, page * PER_PAGE)
+  useEffect(() => {
+    if (!randomPick) return
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setRandomPick(null) }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [randomPick])
+
   const pickRandom = () => {
     const withAns = filtered.filter(q => !!q.correctAnswer || !!q.statements?.length)
     const pool = (withAns.length ? withAns : filtered).filter(q => q !== randomPick?.q)
     const list = pool.length ? pool : filtered
     if (!list.length) return
     const q = list[Math.floor(Math.random() * list.length)]
-    setPage(Math.floor(filtered.indexOf(q) / PER_PAGE) + 1)
     setRandomPick({ q, nonce: (randomPick?.nonce ?? 0) + 1 })
   }
   const go = (p: number) => { setPage(p); window.scrollTo({ top: 0, behavior: 'smooth' }) }
@@ -2269,6 +2275,69 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
 
   return (
     <div className="space-y-5">
+
+      {randomPick && (() => {
+        const enIdx = data.questions.indexOf(randomPick.q)
+        return (
+          <div className="rq-backdrop fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/75 backdrop-blur-sm sm:p-4"
+            onClick={() => setRandomPick(null)}>
+            <div key={randomPick.nonce}
+              className="rq-panel w-full sm:max-w-3xl max-h-[94dvh] sm:max-h-[88vh] flex flex-col rounded-t-2xl sm:rounded-2xl border border-violet-500/30 bg-[#0b1226]/95 backdrop-blur-2xl shadow-[0_20px_60px_-10px_rgba(139,92,246,0.35)]"
+              onClick={e => e.stopPropagation()}>
+              <div className="flex items-center justify-between gap-3 px-4 sm:px-5 py-3 border-b border-white/[0.08] shrink-0">
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <div className="w-8 h-8 rounded-lg bg-violet-500/20 border border-violet-500/30 flex items-center justify-center shrink-0">
+                    <Shuffle size={16} className="text-violet-300" />
+                  </div>
+                  <div className="min-w-0">
+                    <p className="text-sm font-semibold text-slate-100 leading-tight">Pregunta aleatoria</p>
+                    <p className="text-[11px] text-slate-500 leading-tight truncate">Sorteo #{randomPick.nonce} · {exam.name}</p>
+                  </div>
+                </div>
+                <div className="flex items-center gap-2 shrink-0">
+                  {esData && (
+                    <div className="flex rounded-lg overflow-hidden border border-indigo-500/30 text-[11px] font-bold">
+                      <button type="button" onClick={() => setLang('en')}
+                        className={`px-2.5 py-1 transition-all ${lang === 'en' ? 'bg-indigo-500 text-white' : 'text-indigo-400 hover:bg-indigo-500/10'}`}>EN</button>
+                      <button type="button" onClick={() => setLang('es')}
+                        className={`px-2.5 py-1 transition-all ${lang === 'es' ? 'bg-indigo-500 text-white' : 'text-indigo-400 hover:bg-indigo-500/10'}`}>ES</button>
+                    </div>
+                  )}
+                  <button type="button" onClick={() => setRandomPick(null)} aria-label="Cerrar"
+                    className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-white/10 transition-colors">
+                    <X size={18} />
+                  </button>
+                </div>
+              </div>
+
+              <div className="flex-1 overflow-y-auto p-3 sm:p-4">
+                <QuestionCard
+                  key={randomPick.nonce}
+                  q={randomPick.q}
+                  qEs={lang === 'es' ? esData?.questions[enIdx] : undefined}
+                  autoOpen={randomPick.nonce}
+                  index={enIdx}
+                  activeTag={activeTag}
+                  onTagClick={handleTagClick}
+                  examId={data.examId}
+                  examTopicsPath={exam.examTopicsPath}
+                />
+              </div>
+
+              <div className="grid grid-cols-2 gap-2 sm:gap-3 px-3 sm:px-5 py-3 border-t border-white/[0.08] shrink-0 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+                <button type="button" onClick={() => setRandomPick(null)}
+                  className="px-4 py-2.5 rounded-xl border border-white/10 bg-white/[0.04] text-slate-300 text-sm font-semibold hover:bg-white/[0.08] transition-colors">
+                  Cerrar
+                </button>
+                <button type="button" onClick={pickRandom}
+                  className="flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-violet-500/40 bg-violet-500/20 text-violet-200 text-sm font-semibold hover:bg-violet-500/30 transition-colors">
+                  <Shuffle size={15} /> Otra aleatoria
+                </button>
+              </div>
+            </div>
+          </div>
+        )
+      })()}
 
       {showExamCfg && (
         <ExamConfigModal
@@ -2469,7 +2538,6 @@ function ExamViewer({ exam, provider }: { exam: ExamConfig; provider?: ProviderC
                 key={`${q.number}-${i}`}
                 q={q}
                 qEs={lang === 'es' ? esData?.questions[enIdx] : undefined}
-                autoOpen={randomPick?.q === q ? randomPick.nonce : undefined}
                 index={(page - 1) * PER_PAGE + i}
                 activeTag={activeTag}
                 onTagClick={handleTagClick}

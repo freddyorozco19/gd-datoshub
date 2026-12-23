@@ -281,7 +281,7 @@
           "inOption": false
         }
       ],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Perform basic administrative tasks for Copilot and agents"
     },
     {
       "number": "12",
@@ -1051,7 +1051,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Perform basic administrative tasks for Copilot and agents"
     },
     {
       "number": "44",
@@ -1086,7 +1086,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Perform basic administrative tasks for Copilot and agents"
     },
     {
       "number": "45",
@@ -1863,7 +1863,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Perform basic administrative tasks for Copilot and agents"
     },
     {
       "number": "75",
@@ -1909,7 +1909,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Perform basic administrative tasks for Copilot and agents"
     },
     {
       "number": "77",
@@ -1934,7 +1934,7 @@
         }
       ],
       "images": [],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Perform basic administrative tasks for Copilot and agents"
     },
     {
       "number": "78",
@@ -1950,7 +1950,7 @@
       "explanation": "A custom Microsoft 365 Copilot agent can be scoped so its knowledge comes only from Site1, and it can be configured with a curated set of starter prompts covering the common HR policy questions users ask. The Researcher agent and the personal assistant in Copilot in Word are not restricted to a single SharePoint site, and a notebook is a personal workspace rather than a shared, discoverable tool for other users.",
       "learnMore": [],
       "images": [],
-      "topic": "Perform Basic Administrative Tasks For Copilot And Agents"
+      "topic": "Perform basic administrative tasks for Copilot and agents"
     },
     {
       "number": "79",

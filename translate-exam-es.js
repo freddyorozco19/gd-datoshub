@@ -66,7 +66,9 @@ async function translateQuestion(page, q) {
 
   const iTopic       = push(q.topic);
   const iText        = push(q.questionText);
-  const iOpts        = (q.options || []).map(o => push(o));
+  // la letra (A., B., …) nunca se traduce: se quita antes y se repone después
+  const optLetters   = (q.options || []).map(o => (o.match(/^([A-Z][.)]\s*)/) || [''])[0]);
+  const iOpts        = (q.options || []).map((o, k) => push(optLetters[k] ? o.slice(optLetters[k].length) : o));
   const caRaw        = (q.correctAnswer || '').trim();
   const iCa          = /^[A-E]{1,5}$/.test(caRaw) || q.statements?.length ? -1 : push(q.correctAnswer);
   const iExpl        = push(q.explanation);
@@ -86,7 +88,7 @@ async function translateQuestion(page, q) {
 
   if (q.topic)         result.topic        = get(iTopic);
   result.questionText                       = get(iText);
-  if (q.options?.length) result.options    = iOpts.map(i => get(i));
+  if (q.options?.length) result.options    = iOpts.map((i, k) => optLetters[k] + get(i));
   if (iCa >= 0)          result.correctAnswer = get(iCa);
   if (q.explanation)     result.explanation = get(iExpl);
   if (q.statements?.length) {

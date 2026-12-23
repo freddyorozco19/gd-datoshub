@@ -733,3 +733,15 @@ body {
 .light .glow-2 { background-color: rgb(147 197 253 / 0.42); }  /* azul cielo */
 .light .glow-3 { display: none; }
 .light .glow-4 { background-color: rgb(165 243 252 / 0.40); }  /* aqua */
+
+/* Popup de pregunta aleatoria */
+@keyframes rq-fade { from { opacity: 0 } to { opacity: 1 } }
+@keyframes rq-pop {
+  from { opacity: 0; transform: translateY(28px) scale(0.96) }
+  to   { opacity: 1; transform: none }
+}
+.rq-backdrop { animation: rq-fade 0.2s ease-out both; }
+.rq-panel { animation: rq-pop 0.34s cubic-bezier(0.2, 0.9, 0.3, 1.15) both; }
+@media (prefers-reduced-motion: reduce) {
+  .rq-backdrop, .rq-panel { animation: none; }
+}

@@ -1611,7 +1611,7 @@
           "answer": "uses structured data and provides insights by using text, charts, tables, and other visuals."
         }
       ],
-      "topic": "Identify The Business Value Of Generative Ai Solutions"
+      "topic": "Identify the business value of generative AI solutions"
     },
     {
       "number": "60",
@@ -2059,7 +2059,7 @@
           "answer": "Microsoft Graph"
         }
       ],
-      "topic": "Identify The Business Value Of Generative Ai Solutions"
+      "topic": "Identify the business value of generative AI solutions"
     },
     {
       "number": "76",
@@ -2107,7 +2107,7 @@
       "explanation": "Generative AI models are designed to produce new, coherent content from structured or unstructured input, making them particularly well suited to automatically writing product descriptions from a set of product specifications. This directly supports the goal of populating a product showcase website with informative, human-readable text at scale. Designing new products from customer requirements is a product-design/ideation task rather than content generation for an existing catalog. Translating descriptions is a valid but secondary generative AI use case, less central to the core task described. Analyzing sales data to find patterns and trends is a predictive analytics task, which relies on statistical/ML pattern recognition rather than the generative (content-creation) capability of generative AI.",
       "learnMore": [],
       "images": [],
-      "topic": "Identify The Business Value Of Generative Ai Solutions"
+      "topic": "Identify the business value of generative AI solutions"
     },
     {
       "number": "78",
@@ -2194,7 +2194,7 @@
       "explanation": "A multi-modal generative AI solution can jointly process both visual content (images of blueprints) and textual content, enabling it to interpret diagrams, layouts, and symbols alongside any accompanying text. This capability allows it to summarize building designs, answer natural-language questions about the design, and extract specific information (such as the locations of electrical, heating, and plumbing systems) directly from the visual blueprint data — none of which is possible with OCR alone (which only extracts text), a text-completion model (which only continues text prompts), or a document summarization tool (which only condenses existing text content).",
       "learnMore": [],
       "images": [],
-      "topic": "Identify The Business Value Of Generative Ai Solutions"
+      "topic": "Identify the business value of generative AI solutions"
     },
     {
       "number": "81",
@@ -2542,7 +2542,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Business Value Of Generative Ai Solutions"
+      "topic": "Identify the business value of generative AI solutions"
     },
     {
       "number": "93",
@@ -2753,7 +2753,7 @@
         }
       ],
       "images": [],
-      "topic": "Identify The Business Value Of Generative Ai Solutions"
+      "topic": "Identify the business value of generative AI solutions"
     },
     {
       "number": "100",

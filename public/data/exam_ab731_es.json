@@ -63,7 +63,7 @@
       "questionText": "¿Cuál de las siguientes explica correctamente la diferencia entre un modelo de IA generativa previamente entrenado y un modelo de IA generativa ajustado?",
       "translation": "",
       "options": [
-        "R. Un modelo previamente entrenado requiere datos etiquetados, mientras que un modelo ajustado no.",
+        "A. Un modelo previamente entrenado requiere datos etiquetados, mientras que un modelo ajustado no.",
         "B. Un modelo previamente entrenado es más rápido de entrenar que un modelo ajustado porque el modelo previamente entrenado utiliza menos parámetros.",
         "C. Un modelo previamente entrenado se entrena en conjuntos de datos amplios, mientras que un modelo ajustado se adapta para funcionar bien en un conjunto de datos más limitado y específico de un dominio.",
         "D. Un modelo previamente entrenado se optimiza para una tarea específica, mientras que un modelo ajustado se diseña para uso general."
@@ -204,7 +204,7 @@
       "questionText": "Su empresa ha adquirido Microsoft 365 Copilot para su departamento de ventas. El equipo de ventas necesita encontrar y resumir rápidamente la información contenida en los documentos internos. ¿De qué dos fuentes de datos puede el departamento de ventas obtener resultados por defecto? (Cada respuesta correcta presenta parte de la solución). Elija dos",
       "translation": "",
       "options": [
-        "R. Microsoft OneDrive",
+        "A. Microsoft OneDrive",
         "B. un recurso compartido de archivos local",
         "C. Microsoft SharePoint",
         "D. Influencia de Microsoft",
@@ -320,7 +320,7 @@
       "questionText": "Su empresa planea crear una solución de IA generativa basada en datos internos. Se recomienda utilizar Microsoft Foundry como punto de partida para desarrollar y administrar la solución. ¿Cuál es un beneficio clave de utilizar Microsoft Foundry para este proyecto?",
       "translation": "",
       "options": [
-        "R. Proporciona una plataforma escalable para desarrollar e implementar soluciones de IA generativa.",
+        "A. Proporciona una plataforma escalable para desarrollar e implementar soluciones de IA generativa.",
         "B. Elimina la necesidad de seleccionar o configurar el modelo de IA subyacente.",
         "C. Permite a los usuarios empresariales crear soluciones de IA generativa.",
         "D. Ofrece una plataforma de código bajo para desarrollar soluciones de IA generativa."
@@ -1380,7 +1380,7 @@
       "questionText": "¿Qué capacidad de Microsoft 365 Copilot respalda mejor los principios de transparencia, confiabilidad y seguridad de la IA responsable de Microsoft?",
       "translation": "",
       "options": [
-        "R. Aprueba automáticamente el contenido generado por IA para su publicación en toda la empresa.",
+        "A. Aprueba automáticamente el contenido generado por IA para su publicación en toda la empresa.",
         "B. Elimina la necesidad de que un humano revise los resultados generados por la IA.",
         "C. Proporciona respuestas fundamentadas y verificables basadas en datos organizacionales.",
         "D. Permite a los usuarios seleccionar de un catálogo autorizado de modelos de IA."
@@ -1424,7 +1424,7 @@
         }
       ],
       "images": [],
-      "topic": "Identificar el valor empresarial de las soluciones de IA generativa"
+      "topic": "Identifique el valor comercial de las soluciones de IA generativa"
     },
     {
       "number": "53",
@@ -1519,7 +1519,7 @@
       "questionText": "Su empresa ha creado un modelo personalizado de Azure Machine Learning que incorpora un asistente de IA generativa. El modelo funciona bien cuando se implementa por primera vez, pero después de seis meses, sus predicciones se vuelven notablemente menos precisas. ¿Cuál es una posible causa de este problema?",
       "translation": "",
       "options": [
-        "R. El modelo requiere recursos informáticos adicionales.",
+        "A. El modelo requiere recursos informáticos adicionales.",
         "B. Los datos de entrada cambiaron con el tiempo.",
         "C. El modelo fue entrenado incorrectamente."
       ],
@@ -1669,7 +1669,7 @@
       "questionText": "Al crear un equipo de adopción de IA dentro de una empresa, ¿qué práctica se recomienda generalmente?",
       "translation": "",
       "options": [
-        "R. Incluir inicialmente principalmente personal de TI y gestión de proyectos para agilizar la implementación, añadiendo funciones de gobierno y cumplimiento más adelante.",
+        "A. Incluir inicialmente principalmente personal de TI y gestión de proyectos para agilizar la implementación, añadiendo funciones de gobierno y cumplimiento más adelante.",
         "B. Incluir desde el principio a especialistas en adquisiciones y gestión de proveedores para evaluar las herramientas de inteligencia artificial, involucrando a los equipos comerciales una vez que se seleccione una plataforma.",
         "C. Incluir representantes de las unidades legales, de liderazgo y de negocios para alinear las iniciativas de IA con las prioridades organizacionales.",
         "D. Incluir solo científicos e ingenieros de datos al principio para validar la viabilidad técnica y luego agregar otras partes interesadas más adelante."
@@ -2400,7 +2400,7 @@
         }
       ],
       "images": [],
-      "topic": "Identificar el valor empresarial de las soluciones de IA generativa"
+      "topic": "Identifique el valor comercial de las soluciones de IA generativa"
     },
     {
       "number": "88",
@@ -2739,7 +2739,7 @@
       "questionText": "Se está preparando para reunirse con un grupo de partes interesadas para discutir cómo la IA generativa podría beneficiar a su empresa. Durante esta reunión, es necesario brindar a las partes interesadas una descripción precisa de la IA generativa. ¿Qué descripción debería proporcionar?",
       "translation": "",
       "options": [
-        "R. La IA generativa está diseñada para generar respuestas basadas en el lenguaje natural del usuario prompts.",
+        "A. La IA generativa está diseñada para generar respuestas basadas en el lenguaje natural del usuario prompts.",
         "B. La IA generativa está diseñada para traducir documentos a otros idiomas.",
         "C. La IA generativa está diseñada para predecir tendencias futuras basándose en datos históricos.",
         "D. La IA generativa está diseñada para recomendar productos según el comportamiento del usuario."

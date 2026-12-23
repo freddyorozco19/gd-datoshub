@@ -259,7 +259,7 @@
       "questionText": "Debe abrir Microsoft 365 Copilot en un navegador web. ¿Qué URL deberías utilizar?",
       "translation": "",
       "options": [
-        "R. https://m365.cloud.microsoft",
+        "A. https://m365.cloud.microsoft",
         "B. https://copilotstudio.microsoft.com",
         "C. https://myapps.microsoft.com",
         "D. https://myaccount.microsoft.com"
@@ -273,7 +273,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "12",
@@ -313,7 +313,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "13",
@@ -334,7 +334,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "14",
@@ -523,7 +523,7 @@
       "questionText": "Abra Microsoft 365 Copilot, como se ilustra en la siguiente exhibición. ¿Qué se puede inferir sobre la conversación sobre la clasificación?",
       "translation": "",
       "options": [
-        "R. La conversación contiene sólo datos anónimos.",
+        "A. La conversación contiene sólo datos anónimos.",
         "B. La conversación contiene una respuesta verificada.",
         "C. La conversación se agregó a un cuaderno.",
         "D. La conversación contiene un prompt programado.",
@@ -552,7 +552,7 @@
       "questionText": "Trabaja como investigador médico. Debe asegurarse de que Microsoft 365 Copilot responda de manera profesional y adecuada a su campo. ¿Cuál es la mejor manera de cumplir el objetivo? Más de una opción de respuesta puede cumplir el objetivo. Seleccione la MEJOR respuesta.",
       "translation": "",
       "options": [
-        "R. En la conversación, adjunte un ejemplo a su prompts.",
+        "A. En la conversación, adjunte un ejemplo a su prompts.",
         "B. Desde Configuración, configure instrucciones personalizadas.",
         "C. En la conversación, cree un prompt de muestra y guárdelo en la Galería Copilot Prompt.",
         "D. Desde Configuración, configure la Memoria del Copilot."
@@ -574,7 +574,7 @@
       "questionText": "Tiene un documento de Microsoft Word abierto con una etiqueta de confidencialidad denominada Altamente confidencial aplicada. En Microsoft PowerPoint, planea usar Microsoft 365 Copilot para crear una presentación a partir del documento de Word. ¿Qué resultado ocurrirá?",
       "translation": "",
       "options": [
-        "R. Copilot no podrá generar la presentación.",
+        "A. Copilot no podrá generar la presentación.",
         "B. Copilot generará la presentación y le solicitará prompt una etiqueta.",
         "C. Copilot generará la presentación y aplicará la etiqueta Altamente Confidencial.",
         "D. Copilot generará la presentación y NO aplicará una etiqueta."
@@ -639,7 +639,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "26",
@@ -665,7 +665,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "27",
@@ -700,7 +700,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "28",
@@ -735,7 +735,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "29",
@@ -757,7 +757,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "30",
@@ -788,7 +788,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "31",
@@ -981,7 +981,7 @@
       "questionText": "Crea un cuaderno de Microsoft 365 Copilot y carga un archivo denominado Process.docx desde una carpeta local. Ayer modificó Process.docx en la carpeta local. ¿Qué pasará cuando charles en el cuaderno?",
       "translation": "",
       "options": [
-        "R. El chat hará referencia a la versión más reciente de Process.docx.",
+        "A. El chat hará referencia a la versión más reciente de Process.docx.",
         "B. El chat hará referencia a ambas versiones de Process.docx.",
         "C. El chat hará referencia únicamente a la versión original de Process.docx."
       ],
@@ -1002,7 +1002,7 @@
       "questionText": "En una conversación de Microsoft 365 Copilot, genera un informe y luego lo edita en una página. Necesita trabajar con un colega en el informe. ¿Cuáles son dos formas de lograr el objetivo? Cada respuesta correcta proporciona una solución completa. NOTA: Cada selección correcta vale un punto. Elige dos",
       "translation": "",
       "options": [
-        "R. Mencionar al colega en la página.",
+        "A. Mencionar al colega en la página.",
         "B. Abra la página en Microsoft Word.",
         "C. Compartir el enlace de la página.",
         "D. Agregue la página a un cuaderno."
@@ -1028,7 +1028,7 @@
       "questionText": "Entras tarde a una reunión interna de Microsoft Teams y quieres ponerte al día con lo que te perdiste. La reunión se encuentra actualmente siendo grabada. Debe resumir la parte de la reunión que se perdió lo más rápido posible. ¿Qué enfoque es mejor para lograr el objetivo? Más de una opción de respuesta puede lograr el objetivo. Seleccione la MEJOR respuesta.",
       "translation": "",
       "options": [
-        "R. Desde la aplicación Teams, pídale a Copilot en Teams que resuma lo que se perdió hasta ahora.",
+        "A. Desde la aplicación Teams, pídale a Copilot en Teams que resuma lo que se perdió hasta ahora.",
         "B. De la reunión, lea la transcripción.",
         "C. Desde la aplicación Microsoft 365 Copilot, pídale a Copilot que le diga lo que se perdió.",
         "D. Desde la aplicación Teams, vea el resumen inteligente."
@@ -1123,7 +1123,7 @@
         "E. datos de búsqueda en Internet",
         "F. el historial de conversaciones"
       ],
-      "correctAnswer": "MCE",
+      "correctAnswer": "CEF",
       "explanation": "Sin la licencia complementaria de Microsoft 365 Copilot, Copilot Chat puede usar el contexto y las instrucciones en prompt, los datos de búsqueda web pública y el contexto retenido del historial de conversaciones. No genera automáticamente respuestas en datos organizacionales de Microsoft 365, como chats de Teams o bases de datos de la organización.",
       "learnMore": [
         {
@@ -1144,7 +1144,7 @@
       "questionText": "Estás hablando de Microsoft 365 Copilot con un colega. El colega pregunta qué datos utiliza Copilot para responder preguntas en el ámbito del trabajo. ¿Qué debería decirle a su colega?",
       "translation": "",
       "options": [
-        "R. Copilot proporciona respuestas basadas únicamente en datos a los que el usuario puede acceder y el conocimiento general en el que Copilot fue capacitado.",
+        "A. Copilot proporciona respuestas basadas únicamente en datos a los que el usuario puede acceder y el conocimiento general en el que Copilot fue capacitado.",
         "B. Copilot proporciona respuestas basadas en todos los datos del entorno de Microsoft 365 de su organización y el conocimiento general en el que se capacitó a Copilot.",
         "C. Copilot proporciona respuestas basadas únicamente en datos a los que el usuario puede acceder.",
         "D. Copilot proporciona respuestas basadas únicamente en el conocimiento general en el que Copilot fue capacitado."
@@ -1189,7 +1189,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "44",
@@ -1197,7 +1197,7 @@
       "questionText": "Está planificando un viaje con Microsoft 365 Copilot y le ha pedido a Copilot que recuerde varios detalles del viaje. Cancelas los planes de viaje. Debes asegurarte de que Copilot olvide esos detalles. ¿Qué deberías hacer?",
       "translation": "",
       "options": [
-        "R. Desde el portal Mi cuenta, elimine el historial de actividad de Copilot.",
+        "A. Desde el portal Mi cuenta, elimine el historial de actividad de Copilot.",
         "B. Desde Copilot, borrar memorias.",
         "C. Desde Copilot, elimine las instrucciones personalizadas.",
         "D. Desde Copilot, borra toda la conversación sobre el viaje."
@@ -1211,7 +1211,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "45",
@@ -1303,7 +1303,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "48",
@@ -1311,7 +1311,7 @@
       "questionText": "Un colega de otra empresa comparte un enlace prompt con usted. Cuando selecciona el enlace, recibe esta respuesta: \"Prompt no encontrado. Lo sentimos, parece que el prompt ya no está disponible\". ¿Cuál es una posible causa de esta respuesta?",
       "translation": "",
       "options": [
-        "R. El prompt está desactualizado.",
+        "A. El prompt está desactualizado.",
         "B. La prompt está fuera de su organización.",
         "C. El prompt contiene una referencia a un archivo al que NO tiene acceso.",
         "D. La prompt es una prompt programada.",
@@ -1330,7 +1330,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "49",
@@ -1622,7 +1622,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "60",
@@ -1731,7 +1731,7 @@
       "questionText": "Recibe esta respuesta a un prompt: \"Lo siento, parece que no puedo responder a esto. Probemos con un tema diferente\". ¿Cuál es una posible causa de esta respuesta?",
       "translation": "",
       "options": [
-        "R. La prompt es demasiado vaga para provocar una respuesta.",
+        "A. La prompt es demasiado vaga para provocar una respuesta.",
         "B. El prompt contiene lenguaje que viola las pautas de seguridad.",
         "C. El prompt contiene más de cinco solicitudes.",
         "D. El prompt es más grande que la ventana de contexto permitida."
@@ -1745,7 +1745,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "64",
@@ -1837,7 +1837,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "67",
@@ -1845,7 +1845,7 @@
       "questionText": "¿Cómo preserva Microsoft 365 Copilot la privacidad y seguridad de la información de su organización?",
       "translation": "",
       "options": [
-        "R. Copilot aplica políticas de seguridad, cumplimiento y privacidad independientes que anulan las configuradas en Microsoft 365.",
+        "A. Copilot aplica políticas de seguridad, cumplimiento y privacidad independientes que anulan las configuradas en Microsoft 365.",
         "B. Copilot aplica políticas granulares de seguridad, cumplimiento y privacidad que cada usuario puede administrar de forma independiente.",
         "C. Copilot utiliza controles de acceso dinámicos basados en IA para garantizar que los usuarios tengan acceso solo a la información que necesitan.",
         "D. Copilot hereda todas las políticas de seguridad, cumplimiento y privacidad configuradas por su organización en Microsoft 365."
@@ -1942,7 +1942,7 @@
       "questionText": "Ejecuta un prompt guardado y recibe esta respuesta: \"Solicitó un resumen de File.docx. Sin embargo, el archivo parece estar vacío, dañado o en un formato que no puedo procesar\". ¿Cuál es una posible causa de esta respuesta?",
       "translation": "",
       "options": [
-        "R. NO programó la ejecución del prompt.",
+        "A. NO programó la ejecución del prompt.",
         "B. Ejecutó el prompt desde una aplicación web en lugar de una aplicación de escritorio.",
         "C. Usó el agente incorrecto para ejecutar prompt.",
         "D. NO tiene acceso al archivo."
@@ -2107,7 +2107,7 @@
           "inOption": false
         }
       ],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "77",
@@ -2168,7 +2168,7 @@
       "questionText": "Creas un prompt y adjuntas varios archivos de Microsoft OneDrive. Compartes el prompt con un usuario por correo electrónico. ¿Qué sucede cuando el usuario ejecuta el prompt?",
       "translation": "",
       "options": [
-        "R. El usuario obtiene acceso a los archivos automáticamente y puede ejecutar prompt.",
+        "A. El usuario obtiene acceso a los archivos automáticamente y puede ejecutar prompt.",
         "B. Los archivos se eliminan del prompt compartido y el usuario debe agregarlos manualmente antes de poder ejecutar el prompt.",
         "C. Se solicita al usuario que solicite acceso a los archivos cuando intenta ejecutar prompt.",
         "D. El usuario puede ejecutar prompt con éxito solo si tiene acceso a los archivos en su OneDrive."
@@ -2182,7 +2182,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "80",
@@ -2286,7 +2286,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "84",
@@ -2312,7 +2312,7 @@
         }
       ],
       "images": [],
-      "topic": "Administre Prompts y conversaciones mediante Ai"
+      "topic": "Administre prompts y conversaciones mediante IA"
     },
     {
       "number": "85",
@@ -2355,7 +2355,7 @@
       "questionText": "Crea un cuaderno de Microsoft 365 Copilot y agrega un archivo de SharePoint denominado Process.docx como referencia. Un usuario actualizó Process.docx en el sitio de SharePoint ayer. ¿Qué pasa cuando chateas en el cuaderno?",
       "translation": "",
       "options": [
-        "R. El chat hará referencia únicamente a la versión original de Process.docx.",
+        "A. El chat hará referencia únicamente a la versión original de Process.docx.",
         "B. El chat hará referencia a la versión más reciente de Process.docx.",
         "C. El chat hará referencia a ambas versiones de Process.docx."
       ],
