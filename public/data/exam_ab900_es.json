@@ -193,7 +193,7 @@
         "D. Explorador de actividades"
       ],
       "correctAnswer": "D",
-      "explanation": "El explorador de actividades recopila eventos de coincidencia de políticas de DLP de cargas de trabajo, incluidos el chat y los canales de Teams, para que un administrador pueda profundizar en el incidente de intercambio externo específico para ver quién compartió qué, cuándo, dónde y qué tipo de información confidencial desencadenó la coincidencia. En cambio, el explorador de contenido muestra una instantánea actual de los elementos que ya llevan una etiqueta o un tipo de información confidencial en los almacenes de datos, en lugar de un registro de un evento compartido anterior específico.",
+      "explanation": "El explorador de actividades recopila eventos de coincidencia de políticas de DLP de cargas de trabajo que incluyen Teams chat y canales, de modo que un administrador pueda profundizar en el incidente de intercambio externo específico para ver quién compartió qué, cuándo, dónde y qué tipo de información confidencial desencadenó la coincidencia. En cambio, el explorador de contenido muestra una instantánea actual de los elementos que ya llevan una etiqueta o un tipo de información confidencial en los almacenes de datos, en lugar de un registro de un evento compartido anterior específico.",
       "learnMore": [
         {
           "text": "Get started with Activity explorer",
@@ -552,12 +552,12 @@
       "translation": "",
       "options": [
         "A. Crear un agente.",
-        "B. Crea un cuaderno.",
+        "B. Cree un notebook.",
         "C. Ejecute la prompt.",
         "D. Guarde la prompt."
       ],
       "correctAnswer": "C",
-      "explanation": "Para programar un prompt en Microsoft 365 Copilot es necesario enviar primero el prompt y recibir una respuesta; sólo entonces aparece la opción \"Programar este prompt\", que le permite establecer su periodicidad, incluido un tiempo de ejecución a medianoche. Guardar un prompt, crear un agente o crear un cuaderno no muestra por sí solo la opción de programación.",
+      "explanation": "Para programar un prompt en Microsoft 365 Copilot es necesario enviar primero el prompt y recibir una respuesta; sólo entonces aparece la opción \"Programar este prompt\", que le permite establecer su periodicidad, incluido un tiempo de ejecución a medianoche. Guardar un prompt, crear un agente o construir un notebook no muestra por sí solo la opción de programación.",
       "learnMore": [
         {
           "text": "Schedule your most used Copilot prompts",
@@ -705,8 +705,8 @@
       "questionText": "En Microsoft 365 Copilot, debe usar [___] para realizar un razonamiento de varios pasos sobre datos no estructurados.",
       "translation": "",
       "options": [
-        "A. un cuaderno",
-        "B. Charla",
+        "A. Una notebook",
+        "B. Chat",
         "C. el agente analista",
         "D. el agente investigador"
       ],
@@ -886,7 +886,7 @@
       "options": [
         "A. para proporcionar a los usuarios acceso al asistente de IA en Copilot en Word",
         "B. para resumir las acciones en las reuniones de Microsoft Teams",
-        "C. para generar imágenes en chats premium",
+        "C. para generar imágenes en premium chats",
         "D. poner un agente personalizado a disposición de usuarios sin licencia"
       ],
       "correctAnswer": "D",
@@ -1034,12 +1034,12 @@
       "translation": "",
       "options": [
         "A. Debe utilizar un modelo de IA personalizado.",
-        "B. Debe utilizar un conjunto personalizado de instrucciones que difieren de las de la experiencia de chat.",
+        "B. Debe utilizar un conjunto personalizado de instrucciones que difieren de las de la experiencia chat.",
         "C. Necesita razonar sobre un sitio web específico.",
-        "D. Debe agrupar los chats relacionados en un cuaderno Copilot."
+        "D. Debe agrupar chats relacionado en un Copilot notebook."
       ],
       "correctAnswer": "BC",
-      "explanation": "Los agentes de Microsoft 365 Copilot se pueden adaptar a un escenario empresarial definiendo instrucciones de comportamiento personalizadas y agregando fuentes de conocimiento relevantes. Las URL de los sitios web se pueden configurar como fuentes de conocimiento, lo que permite a un agente basar sus respuestas en un sitio web específico. Agent Builder no proporciona una razón para crear un agente simplemente para usar un modelo de IA personalizado u organizar chats relacionados en un cuaderno Copilot.",
+      "explanation": "Los agentes de Microsoft 365 Copilot se pueden adaptar a un escenario empresarial definiendo instrucciones de comportamiento personalizadas y agregando fuentes de conocimiento relevantes. Las URL de los sitios web se pueden configurar como fuentes de conocimiento, lo que permite a un agente basar sus respuestas en un sitio web específico. Agent Builder no proporciona una razón para crear un agente simplemente para usar un modelo de IA personalizado o para organizar chats relacionado en un Copilot notebook.",
       "learnMore": [
         {
           "text": "Write effective instructions for declarative agents",
@@ -1274,7 +1274,7 @@
     },
     {
       "number": "52",
-      "questionText": "En el Centro de administración de Microsoft 365, la métrica Créditos utilizados en el informe de créditos de Copilot muestra el total de créditos utilizados por los usuarios de su organización que [___] y están interactuando con agentes de trabajo en Microsoft 365 Copilot Chat.",
+      "questionText": "En el Centro de administración de Microsoft 365, la métrica Créditos utilizados en el informe de créditos de Copilot muestra el total de créditos utilizados por los usuarios de su organización que [___] y que interactúan con agentes de trabajo en Microsoft 365 Copilot Chat.",
       "translation": "",
       "options": [
         "A. usar equipos de Microsoft",
@@ -1349,7 +1349,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Microsoft 365 Copilot Chat está disponible para usuarios con una suscripción calificada de Microsoft 365, incluido E5, y los agentes declarativos basados en la web están disponibles sin costo adicional. Analyst está designado como una característica Microsoft 365 Copilot Premium, que requiere la licencia complementaria de Microsoft 365 Copilot. Agent Builder admite la creación de agentes describiendo el agente deseado en lenguaje natural.",
+      "explanation": "Microsoft 365 Copilot Chat está disponible para usuarios con una suscripción calificada de Microsoft 365, incluido E5, y los agentes declarativos basados ​​en la web están disponibles sin costo adicional. Analyst está designado como una característica Microsoft 365 Copilot Premium, que requiere la licencia complementaria de Microsoft 365 Copilot. Agent Builder admite la creación de agentes describiendo el agente deseado en lenguaje natural.",
       "learnMore": [
         {
           "text": "Using agents in Microsoft 365 Copilot Chat",
@@ -1680,7 +1680,7 @@
       "questionText": "Su organización tiene una suscripción a Microsoft 365. Su empresa compró recientemente licencias de Microsoft 365 Copilot para algunos usuarios. Debe identificar cuántos usuarios sin licencia han utilizado Copilot en Microsoft Teams. ¿Qué informe de uso debería usar en el centro de administración de Microsoft 365?",
       "translation": "",
       "options": [
-        "A. Chat de copiloto de Microsoft 365",
+        "A. Copiloto de Microsoft 365 Chat",
         "B. Búsqueda de copiloto de Microsoft 365",
         "C. Aplicaciones de Microsoft 365",
         "D. Copiloto de Microsoft 365"
@@ -1944,10 +1944,10 @@
         "A. el asistente personal en Copilot en Word",
         "B. un agente Copilot de Microsoft 365 personalizado",
         "C. el agente investigador en Microsoft 365 Copilot",
-        "D. una computadora portátil Copilot de Microsoft 365"
+        "D. un copiloto de Microsoft 365 notebook"
       ],
       "correctAnswer": "B",
-      "explanation": "Se puede definir el alcance de un agente Copilot de Microsoft 365 personalizado para que su conocimiento provenga solo del Sitio1 y se puede configurar con un conjunto seleccionado de prompts iniciales que cubren las preguntas comunes sobre políticas de recursos humanos que hacen los usuarios. El agente investigador y el asistente personal de Copilot en Word no están restringidos a un único sitio de SharePoint, y un cuaderno es un espacio de trabajo personal en lugar de una herramienta compartida y reconocible para otros usuarios.",
+      "explanation": "Se puede definir el alcance de un agente Copilot de Microsoft 365 personalizado para que su conocimiento provenga solo del Sitio1 y se puede configurar con un conjunto seleccionado de prompts iniciales que cubren las preguntas comunes sobre políticas de recursos humanos que hacen los usuarios. El agente investigador y el asistente personal de Copilot en Word no están restringidos a un único sitio de SharePoint, y un notebook es un espacio de trabajo personal en lugar de una herramienta compartida y reconocible para otros usuarios.",
       "learnMore": [],
       "images": [],
       "topic": "Realizar tareas administrativas básicas para Copilot y agentes."

@@ -63,7 +63,7 @@
       "translation": "",
       "options": [],
       "correctAnswer": "a page",
-      "explanation": "Una página de Copilot convierte una respuesta generada en contenido persistente y editable que se puede refinar, reutilizar y compartir. Un agente, una conversación o un cuaderno no es el contenedor de salida editable que se utiliza para guardar la respuesta.",
+      "explanation": "Una página de Copilot convierte una respuesta generada en contenido persistente y editable que se puede refinar, reutilizar y compartir. Un agente, una conversación o notebook no es el contenedor de salida editable que se utiliza para guardar la respuesta.",
       "learnMore": [
         {
           "text": "Get started with Microsoft 365 Copilot Pages",
@@ -74,7 +74,7 @@
       "dropdownOptions": [
         "un agente",
         "una conversación",
-        "un cuaderno",
+        "Una notebook",
         "una pagina"
       ],
       "statements": [
@@ -123,7 +123,7 @@
     {
       "number": "5",
       "questionType": "mc",
-      "questionText": "Tiene una conversación activa de Microsoft 365 Copilot. Debes chatear con un agente llamado Agente1 durante esa conversación. ¿Qué debes ingresar para invocar al Agente1?",
+      "questionText": "Tiene una conversación activa de Microsoft 365 Copilot. Debe realizar chat con un agente llamado Agente1 durante esa conversación. ¿Qué debes ingresar para invocar al Agente1?",
       "translation": "",
       "options": [
         "A. [Agente1]",
@@ -132,7 +132,7 @@
         "D. @Agente1"
       ],
       "correctAnswer": "D",
-      "explanation": "Microsoft 365 Copilot usa una mención de arroba para adjuntar un agente disponible a una conversación en curso. Al ingresar @Agent1 se invoca al agente nombrado en ese chat.",
+      "explanation": "Microsoft 365 Copilot usa una mención de arroba para adjuntar un agente disponible a una conversación en curso. Al ingresar @Agent1 se invoca el agente nombrado en ese chat.",
       "learnMore": [
         {
           "text": "Use Microsoft 365 Copilot in model-driven apps",
@@ -149,9 +149,9 @@
       "translation": "",
       "options": [
         "A. el agente analista",
-        "B. Charla",
+        "B. Chat",
         "C. el agente investigador",
-        "D. un cuaderno"
+        "D. Una notebook"
       ],
       "correctAnswer": "A",
       "explanation": "El agente analista está diseñado específicamente para el análisis de datos: puede calcular estadísticas, identificar tendencias y valores atípicos, consolidar datos y producir informes con gráficos y tablas. Eso lo convierte en la mejor opción para comparar el gasto, el rendimiento y el ROI del canal.",
@@ -298,10 +298,10 @@
       ],
       "dropdownOptions": [
         "El agente analista",
-        "Charla",
+        "Chat",
         "El agente investigador."
       ],
-      "explanation": "Analyst está optimizado para consolidar datos de hojas de cálculo, calcular estadísticas y tendencias, y producir gráficos o tablas, por lo que se adapta mejor a Prompt 1. Researcher combina contenido de trabajo y fuentes web confiables para producir informes detallados, estructurados y con fuentes citadas, por lo que se adapta mejor a Prompt 2. Standard Chat está optimizado para la redacción diaria y puede usar un documento de Word adjunto como contexto, por lo que se adapta mejor a Prompt 3.",
+      "explanation": "Analyst está optimizado para consolidar datos de hojas de cálculo, calcular estadísticas y tendencias, y producir gráficos o tablas, por lo que se adapta mejor a Prompt 1. Researcher combina contenido de trabajo y fuentes web confiables para producir informes detallados, estructurados y con fuentes citadas, por lo que se adapta mejor a Prompt 2. El Chat estándar está optimizado para la redacción diaria y puede usar un documento de Word adjunto como contexto, por lo que se adapta mejor a Prompt 3.",
       "learnMore": [
         {
           "text": "Get started with Analyst in Microsoft 365 Copilot",
@@ -318,7 +318,7 @@
     {
       "number": "13",
       "questionType": "mc",
-      "questionText": "Tiene la intención de usar un cuaderno en Microsoft 365 Copilot. ¿Para qué sirve un cuaderno?",
+      "questionText": "You intend to use a notebook in Microsoft 365 Copilot. ¿Para qué sirve un notebook?",
       "translation": "",
       "options": [
         "A. para crear una transcripción de una conversación que pueda enviar fácilmente por correo electrónico a otros usuarios",
@@ -326,7 +326,7 @@
         "C. para generar un resumen de todas las interacciones que tuvo con Copilot durante una conversación específica"
       ],
       "correctAnswer": "B",
-      "explanation": "Un cuaderno de Microsoft 365 Copilot es un espacio de trabajo con alcance que reúne referencias seleccionadas y contenido relacionado para que Copilot pueda proporcionar respuestas enfocadas y contextuales basadas en esos materiales.",
+      "explanation": "Un Microsoft 365 Copilot Notebook es un espacio de trabajo con alcance que reúne referencias seleccionadas y contenido relacionado para que Copilot pueda proporcionar respuestas enfocadas y contextuales basadas en esos materiales.",
       "learnMore": [
         {
           "text": "How Microsoft 365 Copilot Notebooks works",
@@ -466,7 +466,7 @@
           "answer": "No"
         },
         {
-          "text": "Cuando elimina el historial de actividad de Microsoft 365 Copilot, también elimina inmediatamente todos los cuadernos y páginas asociados.",
+          "text": "Cuando elimina el historial de actividad de Microsoft 365 Copilot, también elimina inmediatamente todos los notebooks y las páginas asociadas.",
           "answer": "No"
         },
         {
@@ -474,7 +474,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Para cuentas profesionales o educativas, el portal Mi cuenta proporciona el control para solicitar la eliminación del historial de actividad de Microsoft 365 Copilot; los usuarios revisan el historial de conversaciones en la aplicación Microsoft 365 Copilot. La eliminación puede llevar tiempo y no elimina el contenido guardado en archivos, libretas o páginas. El historial de actividad eliminable incluye el prompts del usuario y las respuestas de Copilot.",
+      "explanation": "Para cuentas profesionales o educativas, el portal Mi cuenta proporciona el control para solicitar la eliminación del historial de actividad de Microsoft 365 Copilot; los usuarios revisan el historial de conversaciones en la aplicación Microsoft 365 Copilot. La eliminación puede llevar tiempo y no elimina el contenido guardado en archivos, notebooks o páginas. El historial de actividad eliminable incluye el prompts del usuario y las respuestas de Copilot.",
       "learnMore": [
         {
           "text": "Delete your Microsoft 365 Copilot activity history",
@@ -525,7 +525,7 @@
       "options": [
         "A. La conversación contiene sólo datos anónimos.",
         "B. La conversación contiene una respuesta verificada.",
-        "C. La conversación se agregó a un cuaderno.",
+        "C. La conversación se agregó a un notebook.",
         "D. La conversación contiene un prompt programado.",
         "E. La conversación fue compartida."
       ],
@@ -680,7 +680,7 @@
           "answer": "No"
         },
         {
-          "text": "Copilot puede proporcionar resúmenes y responder preguntas sobre mensajes de chat, publicaciones de canales y reuniones de Teams.",
+          "text": "Copilot puede proporcionar resúmenes y responder preguntas sobre mensajes chat, publicaciones de canales y reuniones de Teams.",
           "answer": "Yes"
         },
         {
@@ -688,7 +688,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "No: Copilot respeta los permisos existentes de Microsoft 365 y las personas que no fueron invitadas a una reunión no tienen acceso automáticamente a su resumen inteligente ni al contenido de la reunión. Sí: Copilot puede resumir y responder preguntas sobre chats de Teams, conversaciones de canal y transcripciones o chats de reuniones accesibles. Sí: Copilot puede utilizar el calendario accesible y la información de las reuniones para resumir las próximas reuniones para un período solicitado, como la próxima semana.",
+      "explanation": "No: Copilot respeta los permisos existentes de Microsoft 365 y las personas que no fueron invitadas a una reunión no tienen acceso automáticamente a su resumen inteligente ni al contenido de la reunión. Sí: Copilot puede resumir y responder preguntas sobre Teams chats, conversaciones de canal y transcripciones de reuniones accesibles o chats. Sí: Copilot puede utilizar el calendario accesible y la información de las reuniones para resumir las próximas reuniones para un período solicitado, como la próxima semana.",
       "learnMore": [
         {
           "text": "Recap in Microsoft Teams",
@@ -768,7 +768,7 @@
       "correctAnswer": "Yes, No, No",
       "statements": [
         {
-          "text": "Las instrucciones se aplicarán a las nuevas conversaciones de chat.",
+          "text": "Las instrucciones se aplicarán a las nuevas conversaciones chat.",
           "answer": "Yes"
         },
         {
@@ -952,16 +952,16 @@
           "answer": "The Analyst agent"
         },
         {
-          "text": "Prompt 3: Genere un plan de acción estructurado a partir de un chat de reunión en curso, agrupando tareas por área funcional, identificando a los propietarios cuando se mencionen e incluyendo cualquier fecha límite o dependencia implícita.",
+          "text": "Prompt 3: Generar un plan de acción estructurado a partir de una reunión en curso chat, agrupando tareas por área funcional, identificando a los propietarios cuando se mencionen e incluyendo los plazos o dependencias implícitas.",
           "answer": "Chat"
         }
       ],
       "dropdownOptions": [
         "El agente analista",
-        "Charla",
+        "Chat",
         "El agente investigador."
       ],
-      "explanation": "El agente investigador es adecuado para una comparación compleja que requiere una investigación más profunda de múltiples fuentes, citas y un informe estructurado. El agente analista está diseñado para consolidar y analizar datos de hojas de cálculo, calcular tendencias y producir tablas o informes visuales. El chat es la mejor opción para transformar rápidamente el contenido accesible del chat de reuniones en un plan de acción estructurado sin el flujo de trabajo de investigación o análisis de datos más pesado.",
+      "explanation": "El agente investigador es adecuado para una comparación compleja que requiere una investigación más profunda de múltiples fuentes, citas y un informe estructurado. El agente analista está diseñado para consolidar y analizar datos de hojas de cálculo, calcular tendencias y producir tablas o informes visuales. Chat es la mejor opción para transformar rápidamente el contenido accesible de reuniones chat en un plan de acción estructurado sin el flujo de trabajo de investigación o análisis de datos más pesado.",
       "learnMore": [
         {
           "text": "Get started with Researcher agent in Microsoft 365 Copilot",
@@ -978,7 +978,7 @@
     {
       "number": "36",
       "questionType": "mc",
-      "questionText": "Crea un cuaderno de Microsoft 365 Copilot y carga un archivo denominado Process.docx desde una carpeta local. Ayer modificó Process.docx en la carpeta local. ¿Qué pasará cuando charles en el cuaderno?",
+      "questionText": "Crea un copiloto notebook de Microsoft 365 y carga un archivo denominado Process.docx desde una carpeta local. Ayer modificó Process.docx en la carpeta local. ¿Qué pasará cuando chat en el notebook?",
       "translation": "",
       "options": [
         "A. El chat hará referencia a la versión más reciente de Process.docx.",
@@ -986,7 +986,7 @@
         "C. El chat hará referencia únicamente a la versión original de Process.docx."
       ],
       "correctAnswer": "C",
-      "explanation": "Al cargar un archivo local se agrega esa copia cargada como referencia del cuaderno. Un cambio posterior en el archivo separado en la carpeta local no actualiza la referencia cargada, por lo que el chat del cuaderno continúa usando solo la versión cargada original.",
+      "explanation": "La carga de un archivo local agrega esa copia cargada como referencia notebook. Un cambio posterior en el archivo separado en la carpeta local no actualiza la referencia cargada, por lo que notebook chat continúa usando solo la versión cargada original.",
       "learnMore": [
         {
           "text": "Add references to your Microsoft 365 Copilot Notebook",
@@ -1005,7 +1005,7 @@
         "A. Mencionar al colega en la página.",
         "B. Abra la página en Microsoft Word.",
         "C. Compartir el enlace de la página.",
-        "D. Agregue la página a un cuaderno."
+        "D. Agregue la página a una notebook."
       ],
       "correctAnswer": "AC",
       "explanation": "Copilot Pages utiliza el modelo de colaboración Microsoft Loop. Se puede llevar a un colega a la página colaborativa a través de una @mención, que notifica a la persona con un enlace, o compartiendo directamente el enlace de la página para que el colega pueda abrir y editar la página en tiempo real.",
@@ -1116,7 +1116,7 @@
       "questionText": "Tienes una suscripción a Microsoft 365. NO tienes una licencia de Microsoft 365 Copilot. Cuando envía un prompt en Microsoft 365 Copilot Chat, ¿qué tres fuentes utiliza Copilot Chat en su respuesta? Cada respuesta correcta presenta parte de la solución. NOTA: Cada selección correcta vale un punto. Elige tres",
       "translation": "",
       "options": [
-        "A. datos de chat en Microsoft Teams",
+        "A. Datos chat en Microsoft Teams",
         "B. las bases de datos de su organización",
         "C. el contexto prompt",
         "D. datos organizacionales en Microsoft 365",
@@ -1124,7 +1124,7 @@
         "F. el historial de conversaciones"
       ],
       "correctAnswer": "CEF",
-      "explanation": "Sin la licencia complementaria de Microsoft 365 Copilot, Copilot Chat puede usar el contexto y las instrucciones en prompt, los datos de búsqueda web pública y el contexto retenido del historial de conversaciones. No genera automáticamente respuestas en datos organizacionales de Microsoft 365, como chats de Teams o bases de datos de la organización.",
+      "explanation": "Sin la licencia complementaria de Microsoft 365 Copilot, Copilot Chat puede usar el contexto y las instrucciones en prompt, los datos de búsqueda web pública y el contexto retenido del historial de conversaciones. No genera automáticamente respuestas en datos organizacionales de Microsoft 365, como Teams chats o bases de datos de la organización.",
       "learnMore": [
         {
           "text": "How Copilot Chat works with and without a Microsoft 365 Copilot license",
@@ -1167,17 +1167,17 @@
     {
       "number": "43",
       "questionType": "mc",
-      "questionText": "Utiliza el copiloto de Microsoft 365. Con frecuencia subes los mismos cinco archivos a los chats de Copilot. Debe simplificar la referencia a esos archivos en los chats. ¿Qué dos métodos logran el objetivo? Cada respuesta correcta presenta una solución completa. NOTA: Cada selección correcta vale un punto. Elige dos",
+      "questionText": "Utiliza el copiloto de Microsoft 365. Con frecuencia carga los mismos cinco archivos en Copilot chats. Debe simplificar la referencia a esos archivos en chats. ¿Qué dos métodos logran el objetivo? Cada respuesta correcta presenta una solución completa. NOTA: Cada selección correcta vale un punto. Elige dos",
       "translation": "",
       "options": [
         "A. Crear un agente que tenga una fuente de conocimiento.",
         "B. Envíe un prompt que incluya los archivos y luego guarde el prompt.",
-        "C. Cree un cuaderno que haga referencia a los archivos.",
+        "C. Cree un notebook que haga referencia a los archivos.",
         "D. Pida a los ingenieros de datos que creen un modelo ajustado.",
-        "E. Comprime los documentos y sube el archivo ZIP a los chats."
+        "E. Comprima los documentos y cargue el archivo ZIP en el chats."
       ],
       "correctAnswer": "AC",
-      "explanation": "Un agente puede utilizar los archivos como fuentes de conocimiento configuradas, haciendo que ese conocimiento sea reutilizable en todas las interacciones. Un Copilot Notebook también puede conservar los archivos como referencias y basar sus chats en ese conjunto seleccionado sin necesidad de cargar los archivos para cada conversación.",
+      "explanation": "Un agente puede utilizar los archivos como fuentes de conocimiento configuradas, haciendo que ese conocimiento sea reutilizable en todas las interacciones. Un Copilot Notebook también puede conservar los archivos como referencias y basar su chats en ese conjunto seleccionado sin necesidad de cargar los archivos para cada conversación.",
       "learnMore": [
         {
           "text": "Agents admin guide for Microsoft 365",
@@ -1226,7 +1226,7 @@
           "answer": "Yes"
         },
         {
-          "text": "Microsoft 365 Copilot Chat se incluye con Microsoft 365 Empresa Estándar.",
+          "text": "Microsoft 365 Copilot Chat se incluye con Microsoft 365 Business Standard.",
           "answer": "Yes"
         },
         {
@@ -1371,7 +1371,7 @@
         "E. Comparta el prompt guardado con un equipo de Microsoft Teams."
       ],
       "correctAnswer": "BE",
-      "explanation": "Copilot Prompt Gallery admite eliminar un prompt guardado de la colección del usuario y compartir un prompt guardado personalizado con un equipo de Microsoft Teams. La actualización del texto o título de prompt no es una acción de administración local para un prompt ya guardado, y la programación se realiza desde un prompt en Copilot Chat en lugar de desde la entrada prompt guardada.",
+      "explanation": "Copilot Prompt Gallery admite eliminar un prompt guardado de la colección del usuario y compartir un prompt guardado personalizado con un equipo de Microsoft Teams. La actualización del texto o título de prompt no es una acción de administración local para un prompt ya guardado, y la programación se realiza desde un prompt en Copilot Chat en lugar de desde la entrada guardada de prompt.",
       "learnMore": [
         {
           "text": "Save your favorite prompts to use again",
@@ -1471,10 +1471,10 @@
       "options": [
         "A. el agente investigador",
         "B. Páginas copiloto",
-        "C. Cuadernos de copiloto"
+        "C. Copiloto Notebooks"
       ],
       "correctAnswer": "B",
-      "explanation": "Copilot Pages está disponible tanto en Microsoft 365 Copilot como en la experiencia independiente de Microsoft 365 Copilot Chat, lo que permite a los usuarios convertir las respuestas en un lienzo compartido y editable. Las computadoras portátiles y el agente investigador requieren una licencia paga de Microsoft 365 Copilot y no forman parte de la oferta de Copilot Chat.",
+      "explanation": "Copilot Pages está disponible tanto en Microsoft 365 Copilot como en la experiencia independiente Microsoft 365 Copilot Chat, lo que permite a los usuarios convertir las respuestas en un lienzo compartido y editable. Notebooks y el agente investigador requieren una licencia paga de Microsoft 365 Copilot y no forman parte de la oferta de Copilot Chat.",
       "learnMore": [],
       "images": [],
       "topic": "Comprender los fundamentos de la IA generativa"
@@ -1551,13 +1551,13 @@
       "questionText": "Tiene varias conversaciones independientes de Microsoft 365 Copilot. Debe reunir las conversaciones para que sean más fáciles de encontrar y puedan utilizar el mismo material de referencia. ¿Cuál es la mejor solución para alcanzar el objetivo? Más de una opción de respuesta puede cumplir el objetivo. Seleccione la MEJOR respuesta.",
       "translation": "",
       "options": [
-        "A. un cuaderno",
+        "A. Una notebook",
         "B. un agente",
         "C. una aplicación",
         "D. una página"
       ],
       "correctAnswer": "A",
-      "explanation": "Un cuaderno de Copilot reúne los chats de Copilot y el material de referencia relevante en un espacio de trabajo específico. Por lo tanto, sus conversaciones pueden organizarse juntas y basarse en las mismas fuentes seleccionadas.",
+      "explanation": "Un Copilot notebook reúne Copilot chats y material de referencia relevante en un espacio de trabajo con alcance. Por lo tanto, sus conversaciones pueden organizarse juntas y basarse en las mismas fuentes seleccionadas.",
       "learnMore": [
         {
           "text": "Get started with Microsoft 365 Copilot Notebooks",
@@ -1588,7 +1588,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Copilot Chat proporciona una vista de Todas las conversaciones en lugar de limitar el historial a 20 conversaciones, y se pueden eliminar conversaciones individuales. El historial de chat iniciado se puede revisar y continuar a través de Microsoft 365 Copilot, incluso desde el navegador web de otra computadora.",
+      "explanation": "Copilot Chat proporciona una vista de Todas las conversaciones en lugar de limitar el historial a 20 conversaciones, y se pueden eliminar conversaciones individuales. El historial de chat iniciado se puede volver a visitar y continuar a través de Microsoft 365 Copilot, incluso desde el navegador web de otra computadora.",
       "learnMore": [
         {
           "text": "How Microsoft 365 Copilot Chat history works",
@@ -1664,19 +1664,19 @@
       "correctAnswer": "No, Yes, No",
       "statements": [
         {
-          "text": "Puede crear un agente desde un cuaderno.",
+          "text": "Puede crear un agente desde un notebook.",
           "answer": "No"
         },
         {
-          "text": "Puede generar una descripción general en audio de un cuaderno.",
+          "text": "Puede generar una descripción general de audio de un notebook.",
           "answer": "Yes"
         },
         {
-          "text": "Copilot añade continuamente nuevas referencias a los portátiles.",
+          "text": "Copilot agrega continuamente nuevas referencias a notebooks.",
           "answer": "No"
         }
       ],
-      "explanation": "Un cuaderno Copilot es un espacio de trabajo con ámbito en lugar de una fuente de creación de agentes. Admite resúmenes de audio generados. Su fundamento se limita a referencias seleccionadas que agregan los usuarios; Copilot no agrega referencias por sí solo continuamente.",
+      "explanation": "Un Copilot notebook es un espacio de trabajo con alcance en lugar de una fuente de creación de agentes. Admite resúmenes de audio generados. Su fundamento se limita a referencias seleccionadas que agregan los usuarios; Copilot no agrega continuamente referencias por sí solo.",
       "learnMore": [
         {
           "text": "How Microsoft 365 Copilot Notebooks works",
@@ -1769,7 +1769,7 @@
         }
       ],
       "dropdownOptions": [
-        "está en un cuaderno.",
+        "está en un notebook.",
         "tiene una etiqueta de sensibilidad aplicada.",
         "NO es un tipo de archivo compatible.",
         "NO es accesible fuera de su organización."
@@ -1823,7 +1823,7 @@
       "questionText": "Crea un prompt en Microsoft 365 Copilot para ayudar a redactar un informe de proyecto. Necesita que el prompt esté disponible en la Galería Copilot Prompt. ¿Qué deberías hacer primero?",
       "translation": "",
       "options": [
-        "A. Crea un cuaderno.",
+        "A. Cree un notebook.",
         "B. Agregar un agente.",
         "C. Crear una página.",
         "D. Ejecute la prompt."
@@ -1872,12 +1872,12 @@
       "translation": "",
       "options": [
         "A. Crea una historia.",
-        "B. Agrega las páginas a un cuaderno.",
+        "B. Agregue las páginas a una notebook.",
         "C. Agregar las páginas a una conversación.",
         "D. Descargue las páginas localmente."
       ],
       "correctAnswer": "B",
-      "explanation": "Un cuaderno de Copilot es un espacio de trabajo con alcance que puede incluir páginas de Copilot como referencias y respaldar conversaciones repetidas basadas en ese contenido seleccionado. Agregar las páginas a un cuaderno establece primero el conjunto de referencia compartido.",
+      "explanation": "Un Copilot notebook es un espacio de trabajo con alcance que puede incluir páginas de Copilot como referencias y admitir conversaciones repetidas basadas en ese contenido seleccionado. Agregar las páginas a un notebook establece primero el conjunto de referencia compartido.",
       "learnMore": [
         {
           "text": "How Microsoft 365 Copilot Notebooks works",
@@ -1969,7 +1969,7 @@
       "translation": "",
       "options": [],
       "correctAnswer": "generate a recap of what was discussed during the meeting",
-      "explanation": "El copiloto posterior a la reunión puede utilizar la transcripción para recapitular la discusión hablada. Sin transcripción, el texto del chat de la reunión y el contenido adjunto aún pueden estar disponibles a través del chat, y programar una reunión de seguimiento no depende de una transcripción.",
+      "explanation": "El copiloto posterior a la reunión puede utilizar la transcripción para recapitular la discusión hablada. Sin transcripción, el texto de la reunión chat y el contenido adjunto aún pueden estar disponibles a través del chat, y la programación de una reunión de seguimiento no depende de una transcripción.",
       "learnMore": [
         {
           "text": "Catch up on meetings with Microsoft 365 Copilot in Teams",
@@ -1983,7 +1983,7 @@
       "images": [],
       "dropdownOptions": [
         "programar una reunión de seguimiento",
-        "crear un resumen del chat de la reunión",
+        "crear un resumen de la reunión chat",
         "identificar el contenido que se adjuntó a la reunión",
         "generar un resumen de lo discutido durante la reunión"
       ],
@@ -2055,15 +2055,15 @@
       "correctAnswer": "Yes, Yes, Yes",
       "statements": [
         {
-          "text": "Puede chatear con el agente analista desde una conversación existente de Microsoft 365 Copilot.",
+          "text": "Puede chat con el agente del analista desde una conversación existente de Microsoft 365 Copilot.",
           "answer": "Yes"
         },
         {
-          "text": "Puede chatear con el agente Researcher desde una conversación existente de Microsoft 365 Copilot.",
+          "text": "Puede chat con el agente Researcher desde una conversación existente de Microsoft 365 Copilot.",
           "answer": "Yes"
         },
         {
-          "text": "Puede chatear con varios agentes simultáneamente dentro de una conversación existente de Microsoft 365 Copilot.",
+          "text": "Puede chat con varios agentes simultáneamente dentro de una conversación existente de Microsoft 365 Copilot.",
           "answer": "Yes"
         }
       ],
@@ -2140,7 +2140,7 @@
       "correctAnswer": "Yes, No, No",
       "statements": [
         {
-          "text": "Puede agregar un chat de Microsoft Teams como fuente de conocimiento a un agente de Microsoft 365 Copilot.",
+          "text": "Puede agregar un Microsoft Teams chat como fuente de conocimiento a un agente Copilot de Microsoft 365.",
           "answer": "Yes"
         },
         {
@@ -2152,7 +2152,7 @@
           "answer": "No"
         }
       ],
-      "explanation": "Microsoft 365 Copilot Agent Builder admite chats de Teams como conocimiento del agente. Las conversaciones de Copilot no son un tipo de fuente de conocimiento admitido y los tipos de archivos incrustados admitidos no incluyen archivos de imagen JPG.",
+      "explanation": "Microsoft 365 Copilot Agent Builder admite Teams chats como conocimiento del agente. Las conversaciones de Copilot no son un tipo de fuente de conocimiento admitido y los tipos de archivos incrustados admitidos no incluyen archivos de imagen JPG.",
       "learnMore": [
         {
           "text": "Add knowledge sources to your declarative agent in Microsoft 365 Copilot",
@@ -2193,7 +2193,7 @@
         "A. Verificar manualmente las citas en el contenido generado.",
         "B. Utilice Copilot en Word para verificar las citas.",
         "C. Cree un agente que contenga los estándares editoriales de su organización y utilice el agente para verificar las citas.",
-        "D. Cree un cuaderno que contenga todo el material de referencia y utilícelo para verificar las citas."
+        "D. Cree un notebook que contenga todo el material de referencia y utilice el notebook para verificar las citas."
       ],
       "correctAnswer": "A",
       "explanation": "Los resultados de Copilot pueden parecer autoritarios y, al mismo tiempo, ser inexactos o no ser compatibles, y Copilot no puede certificar su propia exactitud. Por lo tanto, la precisión requiere la verificación humana de cada cita con la fuente original de SharePoint antes de que se confíe en la propuesta o se comparta.",
@@ -2215,19 +2215,19 @@
       "correctAnswer": "Yes, Yes, Yes",
       "statements": [
         {
-          "text": "Puede agrupar conversaciones en un cuaderno de Microsoft 365 Copilot.",
+          "text": "Puede agrupar conversaciones en un Microsoft 365 Copilot notebook.",
           "answer": "Yes"
         },
         {
-          "text": "Puede usar un cuaderno de Microsoft 365 Copilot para colaborar con los usuarios de su organización.",
+          "text": "Puede usar un Microsoft 365 Copilot notebook para colaborar con los usuarios de su organización.",
           "answer": "Yes"
         },
         {
-          "text": "Puede agregar instrucciones a un cuaderno de Microsoft 365 Copilot para indicarle a Copilot cómo responder.",
+          "text": "Puede agregar instrucciones a Microsoft 365 Copilot notebook para indicarle a Copilot cómo responder.",
           "answer": "Yes"
         }
       ],
-      "explanation": "Los cuadernos de Copilot pueden recopilar chats de Copilot como referencias, compartirse para la colaboración en equipo en tiempo real y aceptar instrucciones personalizadas que guían cómo responde Copilot.",
+      "explanation": "Copilot Notebooks puede recopilar Copilot chats como referencia, compartirlo para la colaboración en equipo en tiempo real y aceptar instrucciones personalizadas que guían cómo responde Copilot.",
       "learnMore": [
         {
           "text": "Get started with Microsoft 365 Copilot Notebooks",
@@ -2352,7 +2352,7 @@
     {
       "number": "86",
       "questionType": "mc",
-      "questionText": "Crea un cuaderno de Microsoft 365 Copilot y agrega un archivo de SharePoint denominado Process.docx como referencia. Un usuario actualizó Process.docx en el sitio de SharePoint ayer. ¿Qué pasa cuando chateas en el cuaderno?",
+      "questionText": "Crea un copiloto notebook de Microsoft 365 y agrega un archivo de SharePoint denominado Process.docx como referencia. Un usuario actualizó Process.docx en el sitio de SharePoint ayer. ¿Qué sucede cuando chat en el notebook?",
       "translation": "",
       "options": [
         "A. El chat hará referencia únicamente a la versión original de Process.docx.",
@@ -2360,7 +2360,7 @@
         "C. El chat hará referencia a ambas versiones de Process.docx."
       ],
       "correctAnswer": "B",
-      "explanation": "Un archivo en la nube vinculado permanece activo en un Copilot Notebook. Cuando el archivo de SharePoint cambia, Copilot basa las respuestas posteriores del cuaderno en la última versión en lugar de conservar una copia original separada.",
+      "explanation": "Un archivo en la nube vinculado permanece activo en un Copilot Notebook. Cuando el archivo de SharePoint cambia, Copilot basa las respuestas notebook posteriores en la última versión en lugar de conservar una copia original separada.",
       "learnMore": [
         {
           "text": "Compare Microsoft 365 Copilot Notebooks and Microsoft OneNote Notebooks",
@@ -2391,7 +2391,7 @@
       "images": [],
       "dropdownOptions": [
         "el agente analista.",
-        "un cuaderno.",
+        "Una notebook.",
         "una página.",
         "el agente investigador."
       ],
@@ -2412,7 +2412,7 @@
       "correctAnswer": "Yes, Yes, Yes",
       "statements": [
         {
-          "text": "Microsoft 365 Copilot puede mostrar datos de los chats de Microsoft Teams.",
+          "text": "Microsoft 365 Copilot puede mostrar datos de Microsoft Teams chats.",
           "answer": "Yes"
         },
         {
@@ -2424,7 +2424,7 @@
           "answer": "Yes"
         }
       ],
-      "explanation": "Microsoft 365 Copilot puede basar respuestas en hilos de chat de Teams y puede resumir y responder preguntas sobre transcripciones de reuniones de Teams y chats de reuniones. El agente de flujos de trabajo en Microsoft 365 Copilot también puede iniciar acciones según una programación o en respuesta a eventos y admite acciones de Outlook para guardar borradores de correos electrónicos y enviar correos electrónicos.",
+      "explanation": "Microsoft 365 Copilot puede basar respuestas en subprocesos de Teams chat y puede resumir y responder preguntas sobre las transcripciones de reuniones de Teams y la reunión chats. El agente de flujos de trabajo en Microsoft 365 Copilot también puede iniciar acciones según una programación o en respuesta a eventos y admite acciones de Outlook para guardar borradores de correos electrónicos y enviar correos electrónicos.",
       "learnMore": [
         {
           "text": "How to use Microsoft 365 Copilot in Teams chats and channels",
@@ -2455,7 +2455,7 @@
       "images": [],
       "dropdownOptions": [
         "la pestaña Configurar",
-        "un cuaderno copiloto",
+        "un copiloto notebook",
         "una página copiloto",
         "la pestaña Describir"
       ],
@@ -2522,11 +2522,11 @@
     {
       "number": "92",
       "questionType": "multi-dropdown",
-      "questionText": "Si inicia un chat temporal en Microsoft 365 Copilot y luego inicia un chat nuevo, todos los prompts y las respuestas del chat temporal serán [___]",
+      "questionText": "Si inicia un chat temporal en Microsoft 365 Copilot y luego inicia un nuevo chat, todos los prompts y las respuestas del chat temporal serán [___]",
       "translation": "",
       "options": [],
       "correctAnswer": "deleted immediately.",
-      "explanation": "Un chat temporal no aparece en el historial de chat y el usuario o Copilot no pueden hacer referencia a él ni acceder a él más tarde. Por lo tanto, iniciar otro chat finaliza la conversación temporal en lugar de moverla a una computadora portátil o OneDrive.",
+      "explanation": "Un chat temporal no aparece en el historial de chat y el usuario o Copilot no pueden hacer referencia a él ni acceder a él más adelante. Por lo tanto, iniciar otro chat finaliza la conversación temporal en lugar de moverla a un notebook o OneDrive.",
       "learnMore": [
         {
           "text": "Personalize what Microsoft 365 Copilot remembers",
@@ -2537,12 +2537,12 @@
       "dropdownOptions": [
         "eliminado inmediatamente.",
         "eliminado después de una hora.",
-        "movido a un cuaderno privado.",
+        "movido a un notebook privado.",
         "movido a su Microsoft OneDrive."
       ],
       "statements": [
         {
-          "text": "Si inicia un chat temporal en Microsoft 365 Copilot y luego inicia un chat nuevo, todos los prompts y las respuestas del chat temporal serán [___]",
+          "text": "Si inicia un chat temporal en Microsoft 365 Copilot y luego inicia un nuevo chat, todos los prompts y las respuestas del chat temporal serán [___]",
           "answer": "deleted immediately."
         }
       ],
