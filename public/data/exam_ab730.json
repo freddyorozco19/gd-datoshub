@@ -1308,7 +1308,7 @@
     {
       "number": "48",
       "questionType": "mc",
-      "questionText": "A colleague at another company shares a prompt link with you.",
+      "questionText": "A colleague at another company shares a prompt link with you. When you select the link, you receive this response: \"Prompt not found. Sorry, it looks like the prompt is no longer available.\" What is one possible cause of this response?",
       "translation": "",
       "options": [
         "A. The prompt is outdated.",
@@ -1750,7 +1750,7 @@
     {
       "number": "64",
       "questionType": "multi-dropdown",
-      "questionText": "Document1.docx [___]",
+      "questionText": "The following exhibit shows a Microsoft 365 Copilot conversation.",
       "translation": "",
       "options": [],
       "correctAnswer": "has a sensitivity label applied.",
@@ -1761,7 +1761,13 @@
           "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "path": "/data/images/ab730/q64_img0.png",
+          "alt": "Microsoft 365 Copilot conversation about Document1.docx",
+          "inOption": false
+        }
+      ],
       "dropdownOptions": [
         "is in a notebook.",
         "has a sensitivity label applied.",
@@ -1992,7 +1998,7 @@
     {
       "number": "73",
       "questionType": "mc",
-      "questionText": "You are a project coordinator at a small consulting firm.",
+      "questionText": "You are a project coordinator at a small consulting firm. You are responsible for tracking client communications, managing project timelines, and creating weekly status updates for internal stakeholders. You have a Microsoft 365 Copilot license. You create an agent to help monitor project milestones, follow up on client emails, and produce weekly summary reports. With whom are you able to share the agent?",
       "translation": "",
       "options": [
         "A. only the people in your organization",
@@ -2078,7 +2084,7 @@
     {
       "number": "76",
       "questionType": "mc",
-      "questionText": "You sign in to the Microsoft 365 Copilot app with your work account, as shown in the following exhibit.",
+      "questionText": "You sign in to the Microsoft 365 Copilot app with your work account, as shown in the following exhibit. A colleague tells you that the Researcher agent is available when they open the Microsoft 365 Copilot app. You need to gain access to the Researcher agent. What should you do?",
       "translation": "",
       "options": [
         "A. Request a Microsoft 365 Copilot license from an administrator.",
@@ -2285,7 +2291,7 @@
     {
       "number": "84",
       "questionType": "mc",
-      "questionText": "You intend to create an agent in the Microsoft 365 Copilot app to help meeting organizers create and run effe…",
+      "questionText": "You intend to create an agent in the Microsoft 365 Copilot app to help meeting organizers create and run effective meetings. The agent will be used to prepare invitation emails, assign meeting roles, and take meeting notes. You must create the agent as quickly as possible and then perform a basic test of it. The solution must minimize effort. What is the best approach for achieving this goal? More than one answer choice might achieve the goal. Select the BEST answer.",
       "translation": "",
       "options": [
         "A. From the Configure tab, provide a detailed configuration of the agent.",
@@ -2464,7 +2470,7 @@
     {
       "number": "90",
       "questionType": "mc",
-      "questionText": "You use Microsoft 365 Copilot.",
+      "questionText": "You use Microsoft 365 Copilot. Which two factors should be considered when creating an effective prompt? Each correct answer presents a complete solution. NOTE: Each correct selection is worth one point. Choose two",
       "translation": "",
       "options": [
         "A. using a broad range of instructions in the prompt",

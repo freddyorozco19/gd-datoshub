@@ -1308,7 +1308,7 @@
     {
       "number": "48",
       "questionType": "mc",
-      "questionText": "Un colega de otra empresa comparte un enlace rápido con usted.",
+      "questionText": "Un colega de otra empresa comparte con usted un enlace a una indicación (prompt). Cuando selecciona el enlace, recibe esta respuesta: \"Prompt no encontrado. Lo sentimos, parece que el prompt ya no está disponible\". ¿Cuál es una posible causa de esta respuesta?",
       "translation": "",
       "options": [
         "R. El mensaje está desactualizado.",
@@ -1750,7 +1750,7 @@
     {
       "number": "64",
       "questionType": "multi-dropdown",
-      "questionText": "Documento1.docx [___]",
+      "questionText": "La siguiente exhibición muestra una conversación de Microsoft 365 Copilot.",
       "translation": "",
       "options": [],
       "correctAnswer": "has a sensitivity label applied.",
@@ -1761,7 +1761,13 @@
           "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "path": "/data/images/ab730/q64_img0.png",
+          "alt": "Microsoft 365 Copilot conversation about Document1.docx",
+          "inOption": false
+        }
+      ],
       "dropdownOptions": [
         "está en un cuaderno.",
         "tiene una etiqueta de sensibilidad aplicada.",
@@ -1992,7 +1998,7 @@
     {
       "number": "73",
       "questionType": "mc",
-      "questionText": "Eres coordinador de proyectos en una pequeña empresa de consultoría.",
+      "questionText": "Eres coordinador de proyectos en una pequeña empresa de consultoría. Usted es responsable de realizar un seguimiento de las comunicaciones con los clientes, gestionar los cronogramas del proyecto y crear actualizaciones de estado semanales para las partes interesadas internas. Tienes una licencia de Microsoft 365 Copilot. Usted crea un agente para ayudar a monitorear los hitos del proyecto, realizar un seguimiento de los correos electrónicos de los clientes y producir informes resumidos semanales. ¿Con quién puedes compartir el agente?",
       "translation": "",
       "options": [
         "A. solo las personas de su organización",
@@ -2078,7 +2084,7 @@
     {
       "number": "76",
       "questionType": "mc",
-      "questionText": "Inicia sesión en la aplicación Microsoft 365 Copilot con su cuenta profesional, como se muestra en la siguiente exhibición.",
+      "questionText": "Inicia sesión en la aplicación Microsoft 365 Copilot con su cuenta profesional, como se muestra en la siguiente exhibición. Un colega le dice que el agente Researcher está disponible cuando abre la aplicación Microsoft 365 Copilot. Debe obtener acceso al agente Researcher. ¿Qué deberías hacer?",
       "translation": "",
       "options": [
         "A. Solicite una licencia de Microsoft 365 Copilot a un administrador.",
@@ -2285,7 +2291,7 @@
     {
       "number": "84",
       "questionType": "mc",
-      "questionText": "Tiene la intención de crear un agente en la aplicación Microsoft 365 Copilot para ayudar a los organizadores de reuniones a crear y ejecutar effe...",
+      "questionText": "Tiene la intención de crear un agente en la aplicación Microsoft 365 Copilot para ayudar a los organizadores de reuniones a crear y ejecutar reuniones efectivas. El agente se utilizará para preparar correos electrónicos de invitación, asignar roles de reunión y tomar notas de la reunión. Debes crear el agente lo más rápido posible y luego realizar una prueba básica del mismo. La solución debe minimizar el esfuerzo. ¿Cuál es el mejor enfoque para lograr este objetivo? Más de una opción de respuesta podría lograr el objetivo. Seleccione la MEJOR respuesta.",
       "translation": "",
       "options": [
         "A. Desde la pestaña Configurar, proporcione una configuración detallada del agente.",
@@ -2464,7 +2470,7 @@
     {
       "number": "90",
       "questionType": "mc",
-      "questionText": "Utiliza el copiloto de Microsoft 365.",
+      "questionText": "Utiliza el copiloto de Microsoft 365. ¿Qué dos factores se deben considerar al crear un mensaje eficaz? Cada respuesta correcta presenta una solución completa. NOTA: Cada selección correcta vale un punto. Elige dos",
       "translation": "",
       "options": [
         "A. usar una amplia gama de instrucciones en el mensaje",
